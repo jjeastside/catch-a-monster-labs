@@ -883,7 +883,7 @@ export const GENERATED_ACHIEVEMENTS: Achievement[] = [
     "goalAmount": null,
     "rewardStat": "damage",
     "rewardPercent": 8,
-    "requiresPrevious": false,
+    "requiresPrevious": true,
     "description": "Complete the Tideland Pet Quest and all previous Pet Quests."
   },
   {
@@ -896,7 +896,7 @@ export const GENERATED_ACHIEVEMENTS: Achievement[] = [
     "goalAmount": null,
     "rewardStat": "health",
     "rewardPercent": 8,
-    "requiresPrevious": false,
+    "requiresPrevious": true,
     "description": "Complete the Mobius Circus Pet Quest and all previous Pet Quests."
   },
   {
@@ -909,7 +909,7 @@ export const GENERATED_ACHIEVEMENTS: Achievement[] = [
     "goalAmount": null,
     "rewardStat": "damage",
     "rewardPercent": 8,
-    "requiresPrevious": false,
+    "requiresPrevious": true,
     "description": "Complete the Specter Shallows Pet Quest and all previous Pet Quests."
   },
   {
@@ -922,8 +922,21 @@ export const GENERATED_ACHIEVEMENTS: Achievement[] = [
     "goalAmount": null,
     "rewardStat": "health",
     "rewardPercent": 8,
-    "requiresPrevious": false,
+    "requiresPrevious": true,
     "description": "Complete the Shroomvale Pet Quest and all previous Pet Quests."
+  },
+  {
+    "id": "pumpkin-mirage-pet-quest",
+    "category": "pet-quest",
+    "order": 6,
+    "name": "Pumpkin Mirage Pet Quest",
+    "island": "Pumpkin Mirage",
+    "goalType": "Reward Claimed",
+    "goalAmount": null,
+    "rewardStat": "damage",
+    "rewardPercent": 8,
+    "requiresPrevious": true,
+    "description": "Complete the Pumpkin Mirage Pet Quest and all previous Pet Quests."
   },
   {
     "id": "rift-challenger",

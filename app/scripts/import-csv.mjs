@@ -991,7 +991,7 @@ const generatedMonsters = monsters.map(
         name: monster.name,
 
         image:
-            `/monster-artwork/${monster.monster_id}.png`,
+            `/monster-artwork/${monster.monster_id}.${fs.existsSync(path.join(root, "..", "public", "monster-artwork", `${monster.monster_id}.webp`)) ? "webp" : "png"}`,
 
         element: titleCase(monster.element),
         rarity: titleCase(monster.rarity),
@@ -1174,7 +1174,7 @@ const generatedAchievements = achievementRows.map((row) => ({
     goalAmount: number(row.goal_amount),
     rewardStat: row.reward_stat,
     rewardPercent: number(row.reward_percent, 0),
-    requiresPrevious: row.requires_previous === "true",
+    requiresPrevious: row.requires_previous.toLowerCase() === "true",
     description: row.description,
 }));
 

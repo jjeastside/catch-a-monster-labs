@@ -9,7 +9,7 @@ import { HomePageViews } from "./components/home-page-views";
 import { TopNavigation } from "./components/top-navigation";
 import { releases } from "./data/changelog-releases";
 import { gamePatches } from "./data/game-patches";
-import { isNewMonster, NEW_MONSTERS_DATABASE_HREF } from "./data/new-monsters";
+import { NEW_MONSTER_GROUPS, NEW_MONSTERS_DATABASE_HREF } from "./data/new-monsters";
 import { GENERATED_MONSTERS } from "./data/generated/monsters";
 import { GENERATED_SKILLS } from "./data/generated/skills";
 import { assetPath } from "./lib/asset-path";
@@ -78,7 +78,10 @@ const sourceRecordCount = GENERATED_MONSTERS.reduce((total, monster) => total + 
 const latestGamePatch = gamePatches[0];
 const exampleTrackedMonsterCount = 95;
 const exampleIndexCompletion = Math.round((exampleTrackedMonsterCount / GENERATED_MONSTERS.length) * 100);
-const featuredUpdateMonsters = GENERATED_MONSTERS.filter(({ id }) => isNewMonster(id));
+const featuredMonsterGroups = NEW_MONSTER_GROUPS.map(group => ({
+    ...group,
+    monsters: group.monsterIds.flatMap(id => GENERATED_MONSTERS.filter(monster => monster.id === id)),
+}));
 const patchPreviewHighlights = latestGamePatch.sections
     .filter((section) => !/code/i.test(section.title))
     .flatMap((section) => section.changes)
@@ -468,8 +471,8 @@ export default function HomePage() {
                     <div className="mx-auto grid w-full max-w-[1480px] gap-5 rounded-2xl border border-[#225681] bg-[linear-gradient(120deg,#0b2441,#07152a_70%)] p-5 shadow-[0_14px_35px_rgba(0,0,0,.25)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:items-center lg:p-6">
                         <div>
                             <p className="text-xs font-black uppercase tracking-[0.14em] text-[#66d3ff]">Latest game update · {latestGamePatch.date}</p>
-                            <h2 id="latest-update-title" className="mt-2 text-2xl font-black tracking-tight text-white sm:text-3xl">{latestGamePatch.version} · Pumpkin Mirage Rift</h2>
-                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">Find Rhinolith and Ravenclis in Pumpkin Mirage Rift 3 and evolve Violetaegis into Violetaether. The Case Event is live, and Admin Abuse will run twice for different time zones.</p>
+                            <h2 id="latest-update-title" className="mt-2 text-2xl font-black tracking-tight text-white sm:text-3xl">{latestGamePatch.version} · World Boss Event</h2>
+                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">The World Boss event is live! Discover Tidewisp on Pumpkin Mirage, evolve Stormhorn into Tempestrum, and complete the sixth Pet Quest for +8% Damage. Catch up on Update 0.58’s Dungeon boss and Turretor evolutions below.</p>
                             <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-[#bcd0e5]">
                                 <span className="font-bold">Redeem codes</span>
                                 {latestPatchCodes.map((code) => (
@@ -481,18 +484,26 @@ export default function HomePage() {
                                 <a href={assetPath(NEW_MONSTERS_DATABASE_HREF)} className="inline-flex items-center gap-2 rounded-lg border border-[#4678aa] px-4 py-2.5 text-xs font-bold text-[#dcefff] transition hover:bg-[#153859]">Explore New Monsters <Icon name="arrow" className="size-4" /></a>
                             </div>
                         </div>
-                        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3">
-                            {featuredUpdateMonsters.map((monster) => (
-                                <Link key={monster.id} href={`/monster-database/${monster.id}`} className="min-w-0 rounded-xl border border-[#295379] bg-[#07172d]/90 p-2 text-center transition hover:border-[#60c8ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#60c8ff] sm:p-3">
-                                    <div className="mx-auto grid aspect-square max-w-28 place-items-center overflow-hidden rounded-lg bg-[#102b43]">
-                                        {monster.image && <Image src={assetPath(monster.image)} alt="" width={124} height={124} unoptimized className="h-full w-full object-contain" />}
+                        <div className="space-y-5">
+                            {featuredMonsterGroups.map(group => (
+                                <section key={group.version} aria-labelledby={`new-monsters-${group.version}`}>
+                                    <h3 id={`new-monsters-${group.version}`} className="text-base font-black text-white">New Monsters · Update {group.version}</h3>
+                                    <p className="mt-1 text-xs text-[#90afd2]">{group.date}</p>
+                                    <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
+                                        {group.monsters.map(monster => (
+                                            <Link key={monster.id} href={`/monster-database/${monster.id}`} className="min-w-0 rounded-xl border border-[#295379] bg-[#07172d]/90 p-2 text-center transition hover:border-[#60c8ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#60c8ff] sm:p-3">
+                                                <div className="mx-auto grid aspect-square max-w-28 place-items-center overflow-hidden rounded-lg bg-[#102b43]">
+                                                    {monster.image && <Image src={assetPath(monster.image)} alt="" width={124} height={124} unoptimized className="h-full w-full object-contain" />}
+                                                </div>
+                                                <p className="mt-2 flex flex-wrap items-center justify-center gap-1.5 text-xs font-black leading-4 text-white sm:text-sm">
+                                                    {monster.name}
+                                                    <NewMonsterBadge monsterId={monster.id} />
+                                                </p>
+                                                <p className="mt-1 text-xs text-[#90afd2]">{monster.rarity} · {monster.element} · Index {monster.indexPosition}</p>
+                                            </Link>
+                                        ))}
                                     </div>
-                                    <p className="mt-2 flex flex-wrap items-center justify-center gap-1.5 text-xs font-black leading-4 text-white sm:text-sm">
-                                        {monster.name}
-                                        <NewMonsterBadge monsterId={monster.id} />
-                                    </p>
-                                    <p className="mt-1 text-xs text-[#90afd2]">{monster.rarity} · {monster.element} · Index {monster.indexPosition}</p>
-                                </Link>
+                                </section>
                             ))}
                         </div>
                     </div>

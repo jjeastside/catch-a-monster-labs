@@ -14,22 +14,17 @@ describe("Explore New Monsters URL", () => {
         expect(getDatabaseSourceFilter("?source=Egg")).toBe("All");
         expect(getDatabaseSourceFilter("?source=New")).toBe("New");
     });
-    it("includes all three Update 0.57 monsters", () => {
+    it("includes both latest update rosters with their actual sources and evolutions", () => {
         const result = GENERATED_MONSTERS.filter(m => isNewMonster(m.id));
-        expect(result.map(m => m.id)).toEqual(["rhinolith", "ravenclis", "violetaether"]);
-        expect(result.map(m => m.indexPosition)).toEqual([165, 166, 258]);
-
-        for (const monster of result.slice(0, 2)) {
-            expect(monster.sources).toContainEqual({
-                type: "Rift",
-                name: "Pumpkin Mirage Rift 3",
-                location: "Pumpkin Mirage",
-                status: "Current",
-            });
+        expect(result.map(m => m.id).sort()).toEqual(["cinderor", "cryotor", "rookshade", "tempestrum", "territor", "tidewisp"]);
+        expect(isNewMonster("violetaether")).toBe(false);
+        expect(result.find(m => m.id === "tidewisp")?.sources).toContainEqual({
+            type: "Island Special Spawn", name: "Special Spawn", location: "Pumpkin Mirage", status: "Current",
+        });
+        for (const id of ["territor", "cryotor", "cinderor"]) {
+            expect(result.find(m => m.id === id)).toMatchObject({ evolutionSource: "turretor", isEvolved: true });
         }
-
-        expect(result[2]).toMatchObject({ evolutionSource: "violetaegis", isEvolved: true });
-        expect(GENERATED_MONSTERS.find(m => m.id === "violetaegis")).toMatchObject({ hasEvolution: true });
+        expect(result.find(m => m.id === "tempestrum")).toMatchObject({ evolutionSource: "stormhorn", isEvolved: true });
     });
 });
 

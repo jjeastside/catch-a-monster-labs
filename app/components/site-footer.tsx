@@ -167,7 +167,7 @@ export function SiteFooter() {
                         <h2 className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#7182ff]">
                             Project
                         </h2>
-                        <div className="mt-4 inline-flex rounded-lg border border-[#7046c8] bg-[#130c2c] px-6 py-2 text-sm font-bold text-[#a982ff]">
+                         <div className="mt-4 inline-flex rounded-lg border border-[#7046c8] bg-[#130c2c] px-6 py-2 text-sm font-bold text-[#a982ff]">
                             {latestVersion}
                         </div>
                         <p className="mt-4 text-sm text-[#8f99aa]">Created by</p>

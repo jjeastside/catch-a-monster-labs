@@ -13,9 +13,102 @@ export type Patch = {
 
 export const gamePatches: readonly Patch[] = [
     {
+    "version": "Update 0.59",
+    "date": "November 27, 2026",
+    "label": "Latest",
+    "sections": [
+        {
+            "title": "World Boss Event",
+            "changes": [
+                "The World Boss event is now live."
+            ]
+        },
+        {
+            "title": "Stormhorn Evolution",
+            "changes": [
+                "Stormhorn can now evolve into Tempestrum, a Secret Electric monster."
+            ]
+        },
+        {
+            "title": "New Monster — Tidewisp",
+            "changes": [
+                "Tidewisp, a Mythical Water monster, is available as a special spawn on Pumpkin Mirage."
+            ]
+        },
+        {
+            "title": "Pumpkin Mirage Pet Quest",
+            "changes": [
+                "Complete the Pumpkin Mirage Pet Quest after the first five Pet Quests to earn +8% Damage.",
+                "Completing all six Pet Quests grants a total of +24% Health and +24% Damage."
+            ]
+        },
+        {
+            "title": "Admin Abuse",
+            "changes": [
+                "Admin Abuse will be held twice for different time zones."
+            ]
+        },
+        {
+            "title": "Redeem Codes",
+            "changes": [
+                "bossevent",
+                "tidewisp"
+            ]
+        }
+    ]
+},
+    {
+    "version": "Update 0.58",
+    "date": "November 20, 2026",
+    "sections": [
+        {
+            "title": "New Dungeon Boss",
+            "changes": [
+                "A new boss has been added to Apocalypse difficulty in the Dungeon."
+            ]
+        },
+        {
+            "title": "Turretor Evolutions",
+            "changes": [
+                "Turretor can now evolve into Territor (Mythical Ground), Cryotor (Mythical Ice), and Cinderor (Secret Mechanical)."
+            ]
+        },
+        {
+            "title": "New Monster — Rookshade",
+            "changes": [
+                "Rookshade, a Secret Dark monster, is available from Rookshade’s Egg in Cinderclaw Castle on Cataclysm difficulty."
+            ]
+        },
+        {
+            "title": "Trader Event",
+            "changes": [
+                "The Trader Event is now live."
+            ]
+        },
+        {
+            "title": "PvP Season",
+            "changes": [
+                "A new PvP season is now live."
+            ]
+        },
+        {
+            "title": "Admin Abuse",
+            "changes": [
+                "Admin Abuse will be held twice for different time zones."
+            ]
+        },
+        {
+            "title": "Redeem Codes",
+            "changes": [
+                "Turretor"
+            ]
+        }
+    ]
+},
+
+    {
         version: "Update 0.57",
         date: "November 13, 2026",
-        label: "Latest",
         sections: [
             {
                 title: "Pumpkin Mirage Rift 3",

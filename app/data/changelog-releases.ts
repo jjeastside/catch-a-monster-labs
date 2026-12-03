@@ -8,9 +8,30 @@ export type ChangelogRelease = {
 
 export const releases: readonly ChangelogRelease[] = [
     {
+    "version": "v1.0.45",
+    "date": "December 2, 2026",
+    "label": "Latest",
+    "title": "Update 0.59 · World Boss Event, Tempestrum & Pumpkin Mirage Pet Quest",
+    "changes": [
+        "Added Tidewisp and Tempestrum to the homepage’s Update 0.59 monster section and the Monster Database’s New filter.",
+        "Added the sixth Pet Quest on Pumpkin Mirage: +8% Damage after the first five quests, bringing completed Pet Quest totals to +24% Health and +24% Damage.",
+        "Imported the latest monster and achievement CSVs, including updated stats, sources, passives, and the Thaumimp name correction.",
+        "Published November 27 patch notes for the World Boss event, Stormhorn evolution, two Admin Abuse sessions, and codes bossevent and tidewisp."
+    ]
+},
+    {
+    "version": "v1.0.44",
+    "date": "December 2, 2026",
+    "title": "Update 0.58 · Dungeon Boss & Turretor Evolutions",
+    "changes": [
+        "Added Rookshade, Territor, Cryotor, and Cinderor to a dedicated Update 0.58 monster section on the homepage and the Monster Database’s New filter.",
+        "Published November 20 patch notes for the Apocalypse Dungeon boss, Turretor evolutions, Trader Event, new PvP season, two Admin Abuse sessions, and code Turretor."
+    ]
+},
+
+    {
         version: "v1.0.43",
         date: "November 13, 2026",
-        label: "Latest",
         title: "Update 0.57 · Pumpkin Mirage Rift & Violetaether",
         changes: [
             "Added Rhinolith, Ravenclis, and Violetaether to the homepage and the Monster Database’s New filter.",
