@@ -300,8 +300,8 @@ Viroopus,Mythical,Water,6312000,97259000,288990,8904400,0,Beatopus,Standard,Root
 Gelopus,Mythical,Water,7574000,81048000,346750,7420300,0,Beatopus,Standard,Deadly Sonic Wave,Ripple Guard,,,Evolution | Beatopus Evolution |  | Current |  | Evolves from Beatopus.,219
 Thaumimp,Mythical,Grass,9858400,151892000,288990,8904400,0,Rainimp,Standard,Galecut,Grass Tornado,,,Evolution | Rainimp Evolution |  | Current |  | Evolves from Rainimp.,220
 Ignimp,Mythical,Fire,11830000,126586000,346750,7420300,0,Rainimp,Standard,Rallying War Cry (6 sec 50%),Scorching Fireball,,,Evolution | Rainimp Evolution |  | Current |  | Evolves from Rainimp.,221
-Territor,Mythical,Ground,13769000,336640000,231170,11131000,0,Turretor,Standard,Gravel Whirlwind,Earth Smash,,,Evolution | Turretor Evolution |  | Current |  | Evolves from Turretor.,222
-Cryotor,Mythical,Ice,20656000,224420000,346750,7420300,0,Turretor,Standard,Ice Road,Ripple Guard,,,Evolution | Turretor Evolution |  | Current |  | Evolves from Turretor.,223
+Territor,Mythical,Ground,13769000,336640000,462310,22603000,0,Turretor,Standard,Gravel Whirlwind,Earth Smash,,,Evolution | Turretor Evolution |  | Current |  | Evolves from Turretor.,222
+Cryotor,Mythical,Ice,20656000,224420000,693480,15069000,0,Turretor,Standard,Ice Road,Ripple Guard,,,Evolution | Turretor Evolution |  | Current |  | Evolves from Turretor.,223
 Flaragblaze,Secret,Fire,25642,190528,416100,6183400,15,Flaragon,Standard,Inferno Maelstrom,Ex Fireball,Claw Attack,,Evolution | Flaragon Evolution |  | Current |  | Evolves from Flaragon.,224
 GlazadonFroz,Secret,Ice,21360,228630,346750,7420300,15,Glazadon,Standard,Frost Breath,Ice Surge,Ice Road,,Evolution | Glazadon Evolution |  | Current |  | Evolves from Glazadon.,225
 Fire Dragon Cannelloni,Secret,Fire,18450,100740,485420,5300300,0,Dragon Cannelloni,Standard,Dragon's Breath,Fireball,,,Evolution | Dragon Cannelloni Evolution |  | Current |  | Evolves from Dragon Cannelloni.,226
@@ -345,8 +345,8 @@ Lumen Sentinel,Secret,Mechanical,14300000,220260000,288990,8904400,0,Lumen Knigh
 Gravitas,Secret,Dark,6392500,615580000,144480,27829000,0,Gravion,Standard,EX Dark Singularity,Oblivion Beam,,Spire Guard | 35,Evolution | Gravion Evolution |  | Current |  | Evolves from Gravion Knight.,260
 SoulPaladin,Secret,Fire,41845000,447750000,878010,18790000,0,Soulguard,Standard,Fire Dash (2),Soul Slash,Ghost Fireball,Spire Dominance | 50,Evolution | Soulguard Evolution |  | Current |  | Evolves from Soulguard,261
 Violetaether,Secret,Light,33553000,183170000,485460,5300200,0,Violetaegis,Standard,Overvolt Tempest,Void Orb,,Vital Surge | 60 |  | 80,Evolution | Violetaegis Evolution |  | Current |  | Evolves from Violetaegis,262
-Cinderor,Secret,Mechanical,38929000,215790000,1210400,13454000,0,Turretor,Standard,Inferno Blast,Blaze Blast,,Critical Chance | 30,Evolution | Turretor Evolution |  | Current |  | Evolves from Turretor.,263
-Tempestrum,Secret,Electric,45166000,250370000,485420,5300300,0,Stormhorn,Standard,Thunder Stun,Taunt,,Trial Power | 65,Evolution | Stormhorn Evolution |  | Current |  | Evolves from Stormhorn.,264
+Cinderor,Secret,Mechanical,38929000,215790000,1213600,13454000,0,Turretor,Standard,Inferno Blast,Blaze Blast,,Critical Chance | 30,Evolution | Turretor Evolution |  | Current |  | Evolves from Turretor.,263
+Tempestrum,Secret,Electric,45166000,250370000,970840,10764000,0,Stormhorn,Standard,Thunder Stun,Taunt,,Trial Power | 65,Evolution | Stormhorn Evolution |  | Current |  | Evolves from Stormhorn.,264
 Void Noctane,Void,Common,2227000,12158000,485420,5300300,0,,Standard,Air Bullet,Wind Disc,,Fortune Spirit | 35,"Event | Void Jars | Void Event 2025 | Legacy
 Chest | Memory Chest 2 | Abyss Shop | Current",265
 Void Dustwing,Void,Ground,1778100,19029000,346750,7420300,0,,Standard,Barrier,Gravel Scatter Shot,,Mentor Spirit | 35,"Event | Void Jars | Void Event 2025 | Legacy
