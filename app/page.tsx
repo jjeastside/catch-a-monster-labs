@@ -4,12 +4,11 @@ import Link from "next/link";
 
 import { LegacyHashRedirect } from "./components/legacy-hash-redirect";
 import { SiteFooter } from "./components/site-footer";
-import { NewMonsterBadge } from "./components/new-monster-badge";
 import { HomePageViews } from "./components/home-page-views";
 import { TopNavigation } from "./components/top-navigation";
 import { releases } from "./data/changelog-releases";
 import { gamePatches } from "./data/game-patches";
-import { NEW_MONSTER_GROUPS, NEW_MONSTERS_DATABASE_HREF } from "./data/new-monsters";
+import { NEW_MONSTER_IDS, NEW_MONSTERS_DATABASE_HREF } from "./data/new-monsters";
 import { GENERATED_MONSTERS } from "./data/generated/monsters";
 import { GENERATED_SKILLS } from "./data/generated/skills";
 import { assetPath } from "./lib/asset-path";
@@ -78,10 +77,8 @@ const sourceRecordCount = GENERATED_MONSTERS.reduce((total, monster) => total + 
 const latestGamePatch = gamePatches[0];
 const exampleTrackedMonsterCount = 95;
 const exampleIndexCompletion = Math.round((exampleTrackedMonsterCount / GENERATED_MONSTERS.length) * 100);
-const featuredMonsterGroups = NEW_MONSTER_GROUPS.map(group => ({
-    ...group,
-    monsters: group.monsterIds.flatMap(id => GENERATED_MONSTERS.filter(monster => monster.id === id)),
-}));
+const featuredMonsters = NEW_MONSTER_IDS.flatMap(id => GENERATED_MONSTERS.filter(monster => monster.id === id));
+const latestGamePatchTitle = latestGamePatch.sections[0].title;
 const patchPreviewHighlights = latestGamePatch.sections
     .filter((section) => !/code/i.test(section.title))
     .flatMap((section) => section.changes)
@@ -382,7 +379,7 @@ function PatchPreview() {
                 <span className="rounded-md border border-[#3a559c] bg-[#1c3159] px-2 py-1 text-[10px] font-black text-[#b4d6ff]">
                     {latestGamePatch.version}
                 </span>
-                <span className="text-[9px] text-[#8197b5]">{latestGamePatch.date}</span>
+                {latestGamePatch.date && <span className="text-[9px] text-[#8197b5]">{latestGamePatch.date}</span>}
             </div>
             <p className="mt-2 truncate text-[11px] font-black text-white">
                 {latestGamePatch.sections[0]?.title ?? "Latest Game Update"}
@@ -439,7 +436,7 @@ export default function HomePage() {
                             <Link href="/updates" className="mt-4 inline-flex max-w-full flex-wrap items-center gap-x-2 gap-y-1 rounded-full border border-[#367eb7]/70 bg-[#072344]/90 px-3 py-1.5 text-xs font-bold text-[#bfe5ff] shadow-lg shadow-black/30 transition hover:border-[#60c8ff] hover:bg-[#0b3157]">
                                 <span className="text-[#66d8ff]">Game {latestGamePatch.version}</span>
                                 <span aria-hidden="true" className="text-[#5e83a4]">•</span>
-                                <span>Pumpkin Mirage Rift · Violetaether</span>
+                                <span>{latestGamePatchTitle} · Seraphion</span>
                                 <Icon name="arrow" className="size-3.5" />
                             </Link>
                             <h1 className="mt-4 max-w-[650px] text-[clamp(2.8rem,4.2vw,4.65rem)] font-black leading-[1.01] tracking-[-0.04em] text-white drop-shadow-[0_4px_18px_rgba(0,0,0,.7)]">
@@ -468,11 +465,11 @@ export default function HomePage() {
                 </section>
 
                 <section aria-labelledby="latest-update-title" className="border-b border-[#17345b] bg-[#050f20] px-4 py-6 sm:px-6 lg:px-8">
-                    <div className="mx-auto grid w-full max-w-[1480px] gap-5 rounded-2xl border border-[#225681] bg-[linear-gradient(120deg,#0b2441,#07152a_70%)] p-5 shadow-[0_14px_35px_rgba(0,0,0,.25)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:items-center lg:p-6">
+                    <div className="mx-auto grid w-full max-w-[1480px] gap-5 rounded-2xl border border-[#225681] bg-[linear-gradient(120deg,#0b2441,#07152a_70%)] p-5 shadow-[0_14px_35px_rgba(0,0,0,.25)] lg:p-6 xl:grid-cols-[minmax(0,.8fr)_minmax(0,1.35fr)] xl:items-center">
                         <div>
-                            <p className="text-xs font-black uppercase tracking-[0.14em] text-[#66d3ff]">Latest game update · {latestGamePatch.date}</p>
-                            <h2 id="latest-update-title" className="mt-2 text-2xl font-black tracking-tight text-white sm:text-3xl">{latestGamePatch.version} · World Boss Event</h2>
-                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">The World Boss event is live! Discover Tidewisp on Pumpkin Mirage, evolve Stormhorn into Tempestrum, and complete the sixth Pet Quest for +8% Damage. Catch up on Update 0.58’s Dungeon boss and Turretor evolutions below.</p>
+                            <p className="text-xs font-black uppercase tracking-[0.14em] text-[#66d3ff]">Latest game update</p>
+                            <h2 id="latest-update-title" className="mt-2 text-2xl font-black tracking-tight text-white sm:text-3xl">{latestGamePatch.version} · {latestGamePatchTitle}</h2>
+                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">Catch Robbit, Bytebun, and Xenox on Starfall Outpost, look for Stellune as a special spawn, and evolve Celestian into Seraphion.</p>
                             <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-[#bcd0e5]">
                                 <span className="font-bold">Redeem codes</span>
                                 {latestPatchCodes.map((code) => (
@@ -484,28 +481,21 @@ export default function HomePage() {
                                 <a href={assetPath(NEW_MONSTERS_DATABASE_HREF)} className="inline-flex items-center gap-2 rounded-lg border border-[#4678aa] px-4 py-2.5 text-xs font-bold text-[#dcefff] transition hover:bg-[#153859]">Explore New Monsters <Icon name="arrow" className="size-4" /></a>
                             </div>
                         </div>
-                        <div className="space-y-5">
-                            {featuredMonsterGroups.map(group => (
-                                <section key={group.version} aria-labelledby={`new-monsters-${group.version}`}>
-                                    <h3 id={`new-monsters-${group.version}`} className="text-base font-black text-white">New Monsters · Update {group.version}</h3>
-                                    <p className="mt-1 text-xs text-[#90afd2]">{group.date}</p>
-                                    <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
-                                        {group.monsters.map(monster => (
-                                            <Link key={monster.id} href={`/monster-database/${monster.id}`} className="min-w-0 rounded-xl border border-[#295379] bg-[#07172d]/90 p-2 text-center transition hover:border-[#60c8ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#60c8ff] sm:p-3">
-                                                <div className="mx-auto grid aspect-square max-w-28 place-items-center overflow-hidden rounded-lg bg-[#102b43]">
-                                                    {monster.image && <Image src={assetPath(monster.image)} alt="" width={124} height={124} unoptimized className="h-full w-full object-contain" />}
-                                                </div>
-                                                <p className="mt-2 flex flex-wrap items-center justify-center gap-1.5 text-xs font-black leading-4 text-white sm:text-sm">
-                                                    {monster.name}
-                                                    <NewMonsterBadge monsterId={monster.id} />
-                                                </p>
-                                                <p className="mt-1 text-xs text-[#90afd2]">{monster.rarity} · {monster.element} · Index {monster.indexPosition}</p>
-                                            </Link>
-                                        ))}
-                                    </div>
-                                </section>
-                            ))}
-                        </div>
+                        <section aria-labelledby="new-monsters-title">
+                            <h3 id="new-monsters-title" className="text-base font-black text-white">New Monsters</h3>
+                            <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-5 sm:gap-3">
+                                {featuredMonsters.map(monster => (
+                                    <Link key={monster.id} href={`/monster-database/${monster.id}`} className="min-w-0 rounded-xl border border-[#295379] bg-[#07172d]/90 p-2 text-center transition hover:border-[#60c8ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#60c8ff] sm:p-3">
+                                        <div className="mx-auto grid aspect-square max-w-28 place-items-center overflow-hidden rounded-lg bg-[#102b43]">
+                                            {monster.image && <Image src={assetPath(monster.image)} alt="" width={124} height={124} unoptimized className="h-full w-full object-contain" />}
+                                        </div>
+                                        <p className="mt-2 text-xs font-black leading-4 text-white sm:text-sm">{monster.name}</p>
+                                        <p className="mt-1 text-xs text-[#90afd2]">{monster.rarity} · {monster.element}</p>
+                                        <p className="mt-1 text-xs text-[#90afd2]">Index {monster.indexPosition}</p>
+                                    </Link>
+                                ))}
+                            </div>
+                        </section>
                     </div>
                 </section>
 

@@ -8,9 +8,19 @@ export type ChangelogRelease = {
 
 export const releases: readonly ChangelogRelease[] = [
     {
+        version: "v1.0.46",
+        date: "December 6, 2026",
+        label: "Latest",
+        title: "Update 0.60 · Starfall Outpost",
+        changes: [
+            "Featured Robbit, Bytebun, Xenox, Stellune, and Seraphion on the homepage and in the Monster Database’s New filter.",
+            "Added Starfall Outpost to the island filters and listed Seraphion as Celestian’s evolution in the patch notes.",
+            "Published the redeem codes celestian, robbit, and stellune.",
+        ],
+    },
+    {
     "version": "v1.0.45",
     "date": "December 2, 2026",
-    "label": "Latest",
     "title": "Update 0.59 · World Boss Event, Tempestrum & Pumpkin Mirage Pet Quest",
     "changes": [
         "Added Tidewisp and Tempestrum to the homepage’s Update 0.59 monster section and the Monster Database’s New filter.",

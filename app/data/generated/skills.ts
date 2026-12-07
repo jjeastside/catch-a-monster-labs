@@ -675,6 +675,29 @@ export const GENERATED_SKILLS = {
     "notes": "Target: Enemy.",
     "validationStatus": "Ready"
   },
+  "ex-soul-slash": {
+    "id": "ex-soul-slash",
+    "name": "EX Soul Slash",
+    "element": "Dark",
+    "description": "Launch numerous surrounding slashes, deal damage and apply vulnerable to enemies.",
+    "damageInstances": [
+      {
+        "multiplier": 0.22,
+        "hits": 11
+      }
+    ],
+    "cooldown": 8,
+    "statusEffects": [
+      {
+        "type": "vulnerability",
+        "target": "Enemy",
+        "amountPercent": 20,
+        "durationSeconds": 10
+      }
+    ],
+    "notes": "Target: Enemy. Enemy effects: Vulnerability (20%) incoming damage for 10 secs",
+    "validationStatus": "Ready"
+  },
   "ex-water-jet": {
     "id": "ex-water-jet",
     "name": "Ex Water Jet",

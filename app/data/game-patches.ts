@@ -6,16 +6,40 @@ export type PatchSection = {
 
 export type Patch = {
     version: string;
-    date: string;
+    date?: string;
     label?: string;
     sections: PatchSection[];
 };
 
 export const gamePatches: readonly Patch[] = [
     {
+        version: "Update 0.60",
+        label: "Latest",
+        sections: [
+            {
+                title: "Starfall Outpost",
+                changes: [
+                    "Starfall Outpost is now open.",
+                    "Robbit, Bytebun, and Xenox are natural spawns. Stellune is a special spawn.",
+                ],
+            },
+            {
+                title: "Celestian Evolution",
+                changes: ["Celestian can now evolve into Seraphion, a Secret Light monster."],
+            },
+            {
+                title: "Admin Abuse",
+                changes: ["Admin Abuse will be held twice for different time zones."],
+            },
+            {
+                title: "Redeem Codes",
+                changes: ["celestian", "robbit", "stellune"],
+            },
+        ],
+    },
+    {
     "version": "Update 0.59",
     "date": "November 27, 2026",
-    "label": "Latest",
     "sections": [
         {
             "title": "World Boss Event",
