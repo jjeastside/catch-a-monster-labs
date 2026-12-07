@@ -36,7 +36,7 @@ export default function UpdatesPage() {
                                             </span>
                                         )}
                                     </div>
-                                    <p className="mt-1 text-xs text-[#7f8b9e]">{patch.date}</p>
+                                    {patch.date && <p className="mt-1 text-xs text-[#7f8b9e]">{patch.date}</p>}
                                 </div>
                             </div>
 

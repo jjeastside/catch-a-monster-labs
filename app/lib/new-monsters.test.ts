@@ -14,17 +14,22 @@ describe("Explore New Monsters URL", () => {
         expect(getDatabaseSourceFilter("?source=Egg")).toBe("All");
         expect(getDatabaseSourceFilter("?source=New")).toBe("New");
     });
-    it("includes both latest update rosters with their actual sources and evolutions", () => {
+    it("features the Starfall Outpost spawns and Celestian’s evolution for Update 0.60", () => {
         const result = GENERATED_MONSTERS.filter(m => isNewMonster(m.id));
-        expect(result.map(m => m.id).sort()).toEqual(["cinderor", "cryotor", "rookshade", "tempestrum", "territor", "tidewisp"]);
-        expect(isNewMonster("violetaether")).toBe(false);
-        expect(result.find(m => m.id === "tidewisp")?.sources).toContainEqual({
-            type: "Island Special Spawn", name: "Special Spawn", location: "Pumpkin Mirage", status: "Current",
-        });
-        for (const id of ["territor", "cryotor", "cinderor"]) {
-            expect(result.find(m => m.id === id)).toMatchObject({ evolutionSource: "turretor", isEvolved: true });
+        expect(result.map(m => m.id).sort()).toEqual(["bytebun", "robbit", "seraphion", "stellune", "xenox"]);
+        expect(isNewMonster("celestian")).toBe(false);
+        expect(isNewMonster("tidewisp")).toBe(false);
+        expect(isNewMonster("rookshade")).toBe(false);
+
+        for (const id of ["robbit", "bytebun", "xenox"]) {
+            expect(result.find(m => m.id === id)?.sources).toContainEqual({
+                type: "Island Spawn", name: "Natural Spawn", location: "Starfall Outpost", status: "Current",
+            });
         }
-        expect(result.find(m => m.id === "tempestrum")).toMatchObject({ evolutionSource: "stormhorn", isEvolved: true });
+        expect(result.find(m => m.id === "stellune")?.sources).toContainEqual({
+            type: "Island Special Spawn", name: "Special Spawn", location: "Starfall Outpost", status: "Current",
+        });
+        expect(result.find(m => m.id === "seraphion")).toMatchObject({ evolutionSource: "celestian", isEvolved: true });
     });
 });
 

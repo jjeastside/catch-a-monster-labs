@@ -77,6 +77,7 @@ export const ISLANDS = [
   "Shroomvale",
   "Skyheart Isle",
   "Pumpkin Mirage",
+  "Starfall Outpost",
 ] as const;
 
 export type Island = (typeof ISLANDS)[number];

@@ -1423,6 +1423,62 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "indexPosition": 48
   },
   {
+    "id": "robbit",
+    "name": "Robbit",
+    "image": "/monster-artwork/robbit.png",
+    "element": "Mechanical",
+    "rarity": "Epic",
+    "sources": [
+      {
+        "type": "Island Spawn",
+        "name": "Natural Spawn",
+        "location": "Starfall Outpost",
+        "status": "Current"
+      }
+    ],
+    "skillIds": [
+      "electro-nova",
+      "void-orb"
+    ],
+    "passives": [],
+    "hasEvolution": false,
+    "baseDamageELevel1": 20656000,
+    "baseHealthELevel1": 221020000,
+    "pvpBaseDamageELevel1": 346690,
+    "pvpBaseHealthELevel1": 7420600,
+    "baseCritChance": 0,
+    "growthType": "standard",
+    "indexPosition": 49
+  },
+  {
+    "id": "bytebun",
+    "name": "Bytebun",
+    "image": "/monster-artwork/bytebun.png",
+    "element": "Mechanical",
+    "rarity": "Epic",
+    "sources": [
+      {
+        "type": "Island Spawn",
+        "name": "Natural Spawn",
+        "location": "Starfall Outpost",
+        "status": "Current"
+      }
+    ],
+    "skillIds": [
+      "ex-air-bullet",
+      "thunder-stun"
+    ],
+    "passives": [],
+    "hasEvolution": false,
+    "baseDamageELevel1": 23966000,
+    "baseHealthELevel1": 256440000,
+    "pvpBaseDamageELevel1": 346690,
+    "pvpBaseHealthELevel1": 7420600,
+    "baseCritChance": 0,
+    "growthType": "standard",
+    "indexPosition": 50
+  },
+  {
     "id": "santavolf",
     "name": "Santavolf",
     "image": "/monster-artwork/santavolf.png",
@@ -1454,7 +1510,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 49
+    "indexPosition": 51
   },
   {
     "id": "pyrowulf",
@@ -1482,7 +1538,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 50
+    "indexPosition": 52
   },
   {
     "id": "noctane",
@@ -1516,7 +1572,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 51
+    "indexPosition": 53
   },
   {
     "id": "ywendihoofs",
@@ -1544,7 +1600,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 52
+    "indexPosition": 54
   },
   {
     "id": "starshade",
@@ -1572,7 +1628,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 53
+    "indexPosition": 55
   },
   {
     "id": "sproutusk",
@@ -1600,7 +1656,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 54
+    "indexPosition": 56
   },
   {
     "id": "nightclaw",
@@ -1628,7 +1684,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 55
+    "indexPosition": 57
   },
   {
     "id": "floradelle",
@@ -1662,7 +1718,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7445900,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 56
+    "indexPosition": 58
   },
   {
     "id": "hydribbit",
@@ -1690,7 +1746,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 57
+    "indexPosition": 59
   },
   {
     "id": "knockroo",
@@ -1718,7 +1774,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8938700,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 58
+    "indexPosition": 60
   },
   {
     "id": "volcamel",
@@ -1752,7 +1808,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 59
+    "indexPosition": 61
   },
   {
     "id": "mistvolf",
@@ -1782,7 +1838,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8903000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 60
+    "indexPosition": 62
   },
   {
     "id": "flamevolf",
@@ -1812,7 +1868,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6185000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 61
+    "indexPosition": 63
   },
   {
     "id": "floravolf",
@@ -1842,7 +1898,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 62
+    "indexPosition": 64
   },
   {
     "id": "aurobull",
@@ -1876,7 +1932,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 63
+    "indexPosition": 65
   },
   {
     "id": "king-penguin",
@@ -1904,7 +1960,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 64
+    "indexPosition": 66
   },
   {
     "id": "fanglo",
@@ -1951,7 +2007,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8905200,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 65
+    "indexPosition": 67
   },
   {
     "id": "weasplash",
@@ -1979,7 +2035,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 66
+    "indexPosition": 68
   },
   {
     "id": "walrusk",
@@ -2007,7 +2063,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 67
+    "indexPosition": 69
   },
   {
     "id": "deerleaf",
@@ -2035,7 +2091,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 68
+    "indexPosition": 70
   },
   {
     "id": "mintwolf",
@@ -2069,7 +2125,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 69
+    "indexPosition": 71
   },
   {
     "id": "nivisgon",
@@ -2097,7 +2153,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 70
+    "indexPosition": 72
   },
   {
     "id": "tricerasteel",
@@ -2137,7 +2193,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11134000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 71
+    "indexPosition": 73
   },
   {
     "id": "cloveria",
@@ -2165,7 +2221,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 72
+    "indexPosition": 74
   },
   {
     "id": "shadecloak",
@@ -2199,7 +2255,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6659300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 73
+    "indexPosition": 75
   },
   {
     "id": "emberwolf",
@@ -2229,7 +2285,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8639800,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 74
+    "indexPosition": 76
   },
   {
     "id": "jackpotron",
@@ -2257,7 +2313,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 75
+    "indexPosition": 77
   },
   {
     "id": "sleetwolf",
@@ -2287,7 +2343,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 12441000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 76
+    "indexPosition": 78
   },
   {
     "id": "rexie",
@@ -2321,7 +2377,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 77
+    "indexPosition": 79
   },
   {
     "id": "stumpfox",
@@ -2368,7 +2424,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 78
+    "indexPosition": 80
   },
   {
     "id": "strum-bones",
@@ -2396,7 +2452,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 79
+    "indexPosition": 81
   },
   {
     "id": "bone-guard",
@@ -2424,7 +2480,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 80
+    "indexPosition": 82
   },
   {
     "id": "meowl",
@@ -2488,7 +2544,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22622000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 81
+    "indexPosition": 83
   },
   {
     "id": "snoozepink",
@@ -2516,7 +2572,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 82
+    "indexPosition": 84
   },
   {
     "id": "froxy",
@@ -2544,7 +2600,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 83
+    "indexPosition": 85
   },
   {
     "id": "lynxgear",
@@ -2572,7 +2628,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 84
+    "indexPosition": 86
   },
   {
     "id": "bulbwarden",
@@ -2600,7 +2656,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 85
+    "indexPosition": 87
   },
   {
     "id": "grimveil",
@@ -2628,7 +2684,35 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 86
+    "indexPosition": 88
+  },
+  {
+    "id": "xenox",
+    "name": "Xenox",
+    "image": "/monster-artwork/xenox.png",
+    "element": "Dark",
+    "rarity": "Legendary",
+    "sources": [
+      {
+        "type": "Island Spawn",
+        "name": "Natural Spawn",
+        "location": "Starfall Outpost",
+        "status": "Current"
+      }
+    ],
+    "skillIds": [
+      "wind-disc-purple",
+      "dark-singularity"
+    ],
+    "passives": [],
+    "hasEvolution": false,
+    "baseDamageELevel1": 27806000,
+    "baseHealthELevel1": 297520000,
+    "pvpBaseDamageELevel1": 346690,
+    "pvpBaseHealthELevel1": 7420600,
+    "baseCritChance": 0,
+    "growthType": "standard",
+    "indexPosition": 89
   },
   {
     "id": "flaragon",
@@ -2656,7 +2740,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8935600,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 87
+    "indexPosition": 90
   },
   {
     "id": "glazadon",
@@ -2684,7 +2768,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7421340,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 88
+    "indexPosition": 91
   },
   {
     "id": "mountusk",
@@ -2712,7 +2796,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904500,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 89
+    "indexPosition": 92
   },
   {
     "id": "frostbun",
@@ -2740,7 +2824,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 90
+    "indexPosition": 93
   },
   {
     "id": "flarecrest",
@@ -2780,7 +2864,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6184100,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 91
+    "indexPosition": 94
   },
   {
     "id": "aquilune",
@@ -2814,7 +2898,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 4920700,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 92
+    "indexPosition": 95
   },
   {
     "id": "frost-floradelle",
@@ -2849,7 +2933,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6184060,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 93
+    "indexPosition": 96
   },
   {
     "id": "puffmora",
@@ -2884,7 +2968,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904700,
     "baseCritChance": 20,
     "growthType": "standard",
-    "indexPosition": 94
+    "indexPosition": 97
   },
   {
     "id": "pinecarol",
@@ -2920,7 +3004,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 95
+    "indexPosition": 98
   },
   {
     "id": "gingerjoy",
@@ -2954,7 +3038,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6184100,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 96
+    "indexPosition": 99
   },
   {
     "id": "rudolphin",
@@ -2989,7 +3073,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11130400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 97
+    "indexPosition": 100
   },
   {
     "id": "shadeknight",
@@ -3017,7 +3101,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 98
+    "indexPosition": 101
   },
   {
     "id": "gildron",
@@ -3045,7 +3129,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 99
+    "indexPosition": 102
   },
   {
     "id": "flamespike",
@@ -3073,7 +3157,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 100
+    "indexPosition": 103
   },
   {
     "id": "dustwing",
@@ -3113,7 +3197,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 101
+    "indexPosition": 104
   },
   {
     "id": "mistwing",
@@ -3143,7 +3227,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 102
+    "indexPosition": 105
   },
   {
     "id": "emberwing",
@@ -3173,7 +3257,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 103
+    "indexPosition": 106
   },
   {
     "id": "fernwing",
@@ -3203,7 +3287,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 104
+    "indexPosition": 107
   },
   {
     "id": "snowwing",
@@ -3233,7 +3317,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904500,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 105
+    "indexPosition": 108
   },
   {
     "id": "iceplate",
@@ -3280,7 +3364,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904500,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 106
+    "indexPosition": 109
   },
   {
     "id": "voltgator",
@@ -3333,7 +3417,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11134000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 107
+    "indexPosition": 110
   },
   {
     "id": "undine",
@@ -3373,7 +3457,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 108
+    "indexPosition": 111
   },
   {
     "id": "tidevex",
@@ -3401,7 +3485,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8295400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 109
+    "indexPosition": 112
   },
   {
     "id": "woolhorn",
@@ -3448,7 +3532,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904500,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 110
+    "indexPosition": 113
   },
   {
     "id": "mechavolt",
@@ -3495,7 +3579,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 111
+    "indexPosition": 114
   },
   {
     "id": "cobaltwing",
@@ -3535,7 +3619,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5106800,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 112
+    "indexPosition": 115
   },
   {
     "id": "frostwyrm",
@@ -3563,7 +3647,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 113
+    "indexPosition": 116
   },
   {
     "id": "liodan",
@@ -3603,7 +3687,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6417700,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 114
+    "indexPosition": 117
   },
   {
     "id": "kitsunine",
@@ -3656,7 +3740,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8579800,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 115
+    "indexPosition": 118
   },
   {
     "id": "thunderjet",
@@ -3703,7 +3787,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 116
+    "indexPosition": 119
   },
   {
     "id": "psyber",
@@ -3750,7 +3834,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 117
+    "indexPosition": 120
   },
   {
     "id": "dracospike",
@@ -3778,7 +3862,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14300000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 118
+    "indexPosition": 121
   },
   {
     "id": "ignisraptor",
@@ -3807,7 +3891,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6625100,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 119
+    "indexPosition": 122
   },
   {
     "id": "mintgloom",
@@ -3854,7 +3938,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6888900,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 120
+    "indexPosition": 123
   },
   {
     "id": "netherdemon",
@@ -3901,7 +3985,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14983400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 121
+    "indexPosition": 124
   },
   {
     "id": "toucan-birdman",
@@ -3948,7 +4032,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 122
+    "indexPosition": 125
   },
   {
     "id": "primothorn",
@@ -3983,7 +4067,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 123
+    "indexPosition": 126
   },
   {
     "id": "abyssaldrake",
@@ -4031,7 +4115,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 124
+    "indexPosition": 127
   },
   {
     "id": "berrybun",
@@ -4090,7 +4174,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 125
+    "indexPosition": 128
   },
   {
     "id": "bladetooth",
@@ -4124,7 +4208,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 13911000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 126
+    "indexPosition": 129
   },
   {
     "id": "thunderclaw",
@@ -4152,7 +4236,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 127
+    "indexPosition": 130
   },
   {
     "id": "burrowbun",
@@ -4193,7 +4277,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 128
+    "indexPosition": 131
   },
   {
     "id": "aetherpanther",
@@ -4240,7 +4324,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 4995500,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 129
+    "indexPosition": 132
   },
   {
     "id": "crystalfae",
@@ -4282,7 +4366,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 130
+    "indexPosition": 133
   },
   {
     "id": "magma-tortoise",
@@ -4330,7 +4414,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11131000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 131
+    "indexPosition": 134
   },
   {
     "id": "stellar-sentinel",
@@ -4364,7 +4448,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 132
+    "indexPosition": 135
   },
   {
     "id": "lampyr",
@@ -4392,7 +4476,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 12443600,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 133
+    "indexPosition": 136
   },
   {
     "id": "umbra-reaver",
@@ -4439,7 +4523,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 9968400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 134
+    "indexPosition": 137
   },
   {
     "id": "lumen-knight",
@@ -4486,7 +4570,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14841000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 135
+    "indexPosition": 138
   },
   {
     "id": "jokaire",
@@ -4533,7 +4617,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 10759000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 136
+    "indexPosition": 139
   },
   {
     "id": "bull-lord",
@@ -4567,7 +4651,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 137
+    "indexPosition": 140
   },
   {
     "id": "scareaper",
@@ -4601,7 +4685,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 138
+    "indexPosition": 141
   },
   {
     "id": "magmorus",
@@ -4648,7 +4732,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 12917000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 139
+    "indexPosition": 142
   },
   {
     "id": "gravion",
@@ -4695,7 +4779,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14843000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 140
+    "indexPosition": 143
   },
   {
     "id": "runegolem",
@@ -4743,7 +4827,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 141
+    "indexPosition": 144
   },
   {
     "id": "crabblaze",
@@ -4795,7 +4879,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 142
+    "indexPosition": 145
   },
   {
     "id": "capshark",
@@ -4842,7 +4926,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 143
+    "indexPosition": 146
   },
   {
     "id": "beatopus",
@@ -4870,7 +4954,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 4920700,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 144
+    "indexPosition": 147
   },
   {
     "id": "stormhorn",
@@ -4917,7 +5001,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22261000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 145
+    "indexPosition": 148
   },
   {
     "id": "solgryph",
@@ -4964,7 +5048,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 146
+    "indexPosition": 149
   },
   {
     "id": "violetaegis",
@@ -5006,7 +5090,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 4637800,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 147
+    "indexPosition": 150
   },
   {
     "id": "venofrog",
@@ -5034,7 +5118,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 148
+    "indexPosition": 151
   },
   {
     "id": "rainimp",
@@ -5062,7 +5146,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 149
+    "indexPosition": 152
   },
   {
     "id": "vorturion",
@@ -5109,7 +5193,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8295200,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 150
+    "indexPosition": 153
   },
   {
     "id": "sylvaris",
@@ -5156,7 +5240,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5925300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 151
+    "indexPosition": 154
   },
   {
     "id": "plaguecannon",
@@ -5184,7 +5268,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22261000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 152
+    "indexPosition": 155
   },
   {
     "id": "turretor",
@@ -5212,7 +5296,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 153
+    "indexPosition": 156
   },
   {
     "id": "stellawulf",
@@ -5253,7 +5337,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14843000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 154
+    "indexPosition": 157
   },
   {
     "id": "nexil",
@@ -5294,7 +5378,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 155
+    "indexPosition": 158
   },
   {
     "id": "twirly-bird",
@@ -5322,7 +5406,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 156
+    "indexPosition": 159
   },
   {
     "id": "berserkor",
@@ -5350,7 +5434,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 19186000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 157
+    "indexPosition": 160
   },
   {
     "id": "thornewarden",
@@ -5384,7 +5468,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 9272000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 158
+    "indexPosition": 161
   },
   {
     "id": "cernunnos",
@@ -5425,7 +5509,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 159
+    "indexPosition": 162
   },
   {
     "id": "anubael",
@@ -5466,7 +5550,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14843000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 160
+    "indexPosition": 163
   },
   {
     "id": "lunaron",
@@ -5520,7 +5604,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 161
+    "indexPosition": 164
   },
   {
     "id": "palejack",
@@ -5548,7 +5632,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6629000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 162
+    "indexPosition": 165
   },
   {
     "id": "capejack",
@@ -5600,7 +5684,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 163
+    "indexPosition": 166
   },
   {
     "id": "bonewraith",
@@ -5628,7 +5712,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5503900,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 164
+    "indexPosition": 167
   },
   {
     "id": "rhinolith",
@@ -5669,7 +5753,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11131000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 165
+    "indexPosition": 168
   },
   {
     "id": "ravenclis",
@@ -5710,7 +5794,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 166
+    "indexPosition": 169
   },
   {
     "id": "tidewisp",
@@ -5763,7 +5847,35 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 9278100,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 167
+    "indexPosition": 170
+  },
+  {
+    "id": "stellune",
+    "name": "Stellune",
+    "image": "/monster-artwork/stellune.png",
+    "element": "Light",
+    "rarity": "Mythical",
+    "sources": [
+      {
+        "type": "Island Special Spawn",
+        "name": "Special Spawn",
+        "location": "Starfall Outpost",
+        "status": "Current"
+      }
+    ],
+    "skillIds": [
+      "grass-tornado",
+      "holy-aura-luminara"
+    ],
+    "passives": [],
+    "hasEvolution": false,
+    "baseDamageELevel1": 88162000,
+    "baseHealthELevel1": 481290000,
+    "pvpBaseDamageELevel1": 606810,
+    "pvpBaseHealthELevel1": 6629000,
+    "baseCritChance": 0,
+    "growthType": "standard",
+    "indexPosition": 171
   },
   {
     "id": "dragon-cannelloni",
@@ -5791,7 +5903,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 2447600,
     "baseCritChance": 0,
     "growthType": "dragon-cannelloni",
-    "indexPosition": 168
+    "indexPosition": 172
   },
   {
     "id": "flaragflora",
@@ -5821,7 +5933,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 169
+    "indexPosition": 173
   },
   {
     "id": "flaragfrost",
@@ -5851,7 +5963,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 170
+    "indexPosition": 174
   },
   {
     "id": "flaragaqua",
@@ -5881,7 +5993,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 171
+    "indexPosition": 175
   },
   {
     "id": "glazadonbloom",
@@ -5911,7 +6023,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6637900,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 172
+    "indexPosition": 176
   },
   {
     "id": "glazadonwave",
@@ -5941,7 +6053,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 173
+    "indexPosition": 177
   },
   {
     "id": "glazadonflare",
@@ -5971,7 +6083,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5531400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 174
+    "indexPosition": 178
   },
   {
     "id": "frostvolf",
@@ -6007,7 +6119,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 175
+    "indexPosition": 179
   },
   {
     "id": "frostusk",
@@ -6037,7 +6149,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 176
+    "indexPosition": 180
   },
   {
     "id": "volctusk",
@@ -6067,7 +6179,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 177
+    "indexPosition": 181
   },
   {
     "id": "terratops",
@@ -6097,7 +6209,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 178
+    "indexPosition": 182
   },
   {
     "id": "frostbound-knight",
@@ -6127,7 +6239,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 179
+    "indexPosition": 183
   },
   {
     "id": "flame-knight",
@@ -6157,7 +6269,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 180
+    "indexPosition": 184
   },
   {
     "id": "verdant-knight",
@@ -6187,7 +6299,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 181
+    "indexPosition": 185
   },
   {
     "id": "stoneward-knight",
@@ -6217,7 +6329,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 182
+    "indexPosition": 186
   },
   {
     "id": "leafane",
@@ -6247,7 +6359,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 183
+    "indexPosition": 187
   },
   {
     "id": "glacane",
@@ -6277,7 +6389,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 184
+    "indexPosition": 188
   },
   {
     "id": "folirabbit",
@@ -6307,7 +6419,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 185
+    "indexPosition": 189
   },
   {
     "id": "mudbit",
@@ -6337,7 +6449,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 186
+    "indexPosition": 190
   },
   {
     "id": "inferron",
@@ -6367,7 +6479,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 187
+    "indexPosition": 191
   },
   {
     "id": "mossron",
@@ -6397,7 +6509,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 188
+    "indexPosition": 192
   },
   {
     "id": "glaciron",
@@ -6427,7 +6539,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 189
+    "indexPosition": 193
   },
   {
     "id": "blazevex",
@@ -6457,7 +6569,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 190
+    "indexPosition": 194
   },
   {
     "id": "bramblevex",
@@ -6487,7 +6599,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 191
+    "indexPosition": 195
   },
   {
     "id": "geogator",
@@ -6517,7 +6629,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 192
+    "indexPosition": 196
   },
   {
     "id": "glacigator",
@@ -6560,7 +6672,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 193
+    "indexPosition": 197
   },
   {
     "id": "blazewyrm",
@@ -6590,7 +6702,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 194
+    "indexPosition": 198
   },
   {
     "id": "spinewyrm",
@@ -6620,7 +6732,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 195
+    "indexPosition": 199
   },
   {
     "id": "marigon",
@@ -6668,7 +6780,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 196
+    "indexPosition": 200
   },
   {
     "id": "cinderine",
@@ -6698,7 +6810,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 3575600,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 197
+    "indexPosition": 201
   },
   {
     "id": "tellurine",
@@ -6728,7 +6840,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11442500,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 198
+    "indexPosition": 202
   },
   {
     "id": "dracovine",
@@ -6758,7 +6870,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8113600,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 199
+    "indexPosition": 203
   },
   {
     "id": "dracosleet",
@@ -6788,7 +6900,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6291100,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 200
+    "indexPosition": 204
   },
   {
     "id": "nightveil",
@@ -6831,7 +6943,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 201
+    "indexPosition": 205
   },
   {
     "id": "diabvok",
@@ -6861,7 +6973,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 202
+    "indexPosition": 206
   },
   {
     "id": "terravok",
@@ -6891,7 +7003,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 203
+    "indexPosition": 207
   },
   {
     "id": "rubywing",
@@ -6921,7 +7033,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 204
+    "indexPosition": 208
   },
   {
     "id": "lazuliwing",
@@ -6951,7 +7063,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 205
+    "indexPosition": 209
   },
   {
     "id": "hornrexie",
@@ -6994,7 +7106,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 10345700,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 206
+    "indexPosition": 210
   },
   {
     "id": "glacierclaw",
@@ -7024,7 +7136,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 15601300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 207
+    "indexPosition": 211
   },
   {
     "id": "mossclaw",
@@ -7054,7 +7166,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 13001300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 208
+    "indexPosition": 212
   },
   {
     "id": "ignilampyr",
@@ -7084,7 +7196,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 9657700,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 209
+    "indexPosition": 213
   },
   {
     "id": "terrampyr",
@@ -7114,7 +7226,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11584000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 210
+    "indexPosition": 214
   },
   {
     "id": "dumplorer",
@@ -7164,7 +7276,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 9275200,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 211
+    "indexPosition": 215
   },
   {
     "id": "psyflora",
@@ -7194,7 +7306,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 212
+    "indexPosition": 216
   },
   {
     "id": "glaciber",
@@ -7224,7 +7336,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 213
+    "indexPosition": 217
   },
   {
     "id": "scarevine",
@@ -7254,7 +7366,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11131000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 214
+    "indexPosition": 218
   },
   {
     "id": "scarewraith",
@@ -7284,7 +7396,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 215
+    "indexPosition": 219
   },
   {
     "id": "vivisdrake",
@@ -7314,7 +7426,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 216
+    "indexPosition": 220
   },
   {
     "id": "terraldrake",
@@ -7344,7 +7456,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 217
+    "indexPosition": 221
   },
   {
     "id": "viroopus",
@@ -7374,7 +7486,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 218
+    "indexPosition": 222
   },
   {
     "id": "gelopus",
@@ -7404,7 +7516,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 219
+    "indexPosition": 223
   },
   {
     "id": "thaumimp",
@@ -7434,7 +7546,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 220
+    "indexPosition": 224
   },
   {
     "id": "ignimp",
@@ -7464,7 +7576,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 221
+    "indexPosition": 225
   },
   {
     "id": "territor",
@@ -7494,7 +7606,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22603000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 222
+    "indexPosition": 226
   },
   {
     "id": "cryotor",
@@ -7524,7 +7636,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 15069000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 223
+    "indexPosition": 227
   },
   {
     "id": "flaragblaze",
@@ -7555,7 +7667,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 224
+    "indexPosition": 228
   },
   {
     "id": "glazadonfroz",
@@ -7586,7 +7698,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 225
+    "indexPosition": 229
   },
   {
     "id": "fire-dragon-cannelloni",
@@ -7616,7 +7728,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 226
+    "indexPosition": 230
   },
   {
     "id": "necro-dragon-cannelloni",
@@ -7646,7 +7758,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 227
+    "indexPosition": 231
   },
   {
     "id": "titanusk",
@@ -7677,7 +7789,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 228
+    "indexPosition": 232
   },
   {
     "id": "eclipse-knight",
@@ -7708,7 +7820,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 229
+    "indexPosition": 233
   },
   {
     "id": "lunavox",
@@ -7739,7 +7851,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14300000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 230
+    "indexPosition": 234
   },
   {
     "id": "hydrolope",
@@ -7782,7 +7894,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 231
+    "indexPosition": 235
   },
   {
     "id": "solron",
@@ -7825,7 +7937,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 232
+    "indexPosition": 236
   },
   {
     "id": "scythewing",
@@ -7855,7 +7967,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 233
+    "indexPosition": 237
   },
   {
     "id": "celestide",
@@ -7898,7 +8010,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 234
+    "indexPosition": 238
   },
   {
     "id": "doomgator",
@@ -7941,7 +8053,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 235
+    "indexPosition": 239
   },
   {
     "id": "frostiel",
@@ -7989,7 +8101,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 16591000,
     "baseCritChance": 20,
     "growthType": "standard",
-    "indexPosition": 236
+    "indexPosition": 240
   },
   {
     "id": "steamforge",
@@ -8037,7 +8149,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 237
+    "indexPosition": 241
   },
   {
     "id": "mentawolf",
@@ -8080,7 +8192,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11131000,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 238
+    "indexPosition": 242
   },
   {
     "id": "avalanchewyrm",
@@ -8123,7 +8235,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 4637800,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 239
+    "indexPosition": 243
   },
   {
     "id": "poseidine",
@@ -8166,7 +8278,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 240
+    "indexPosition": 244
   },
   {
     "id": "armored-dracospike",
@@ -8209,7 +8321,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14252000,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 241
+    "indexPosition": 245
   },
   {
     "id": "soulguard",
@@ -8257,7 +8369,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300500,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 242
+    "indexPosition": 246
   },
   {
     "id": "motovok",
@@ -8300,7 +8412,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 4637600,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 243
+    "indexPosition": 247
   },
   {
     "id": "crystalwing",
@@ -8343,7 +8455,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22261000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 244
+    "indexPosition": 248
   },
   {
     "id": "divineclaw",
@@ -8390,7 +8502,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 4637800,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 245
+    "indexPosition": 249
   },
   {
     "id": "djinn-lampyr",
@@ -8433,7 +8545,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 12070000,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 246
+    "indexPosition": 250
   },
   {
     "id": "necro-hydra-tortelloni",
@@ -8482,7 +8594,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 4637700,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 247
+    "indexPosition": 251
   },
   {
     "id": "psyberion-x",
@@ -8525,7 +8637,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22261000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 248
+    "indexPosition": 252
   },
   {
     "id": "celestian",
@@ -8560,14 +8672,14 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
         ]
       }
     ],
-    "hasEvolution": false,
+    "hasEvolution": true,
     "baseDamageELevel1": 13225000,
     "baseHealthELevel1": 141510000,
     "pvpBaseDamageELevel1": 346750,
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 249
+    "indexPosition": 253
   },
   {
     "id": "scareharvest",
@@ -8610,7 +8722,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 250
+    "indexPosition": 254
   },
   {
     "id": "obliviondrake",
@@ -8653,7 +8765,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 251
+    "indexPosition": 255
   },
   {
     "id": "veloros",
@@ -8695,7 +8807,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183400,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 252
+    "indexPosition": 256
   },
   {
     "id": "corsairopus",
@@ -8738,7 +8850,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14840600,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 253
+    "indexPosition": 257
   },
   {
     "id": "plasmapanther",
@@ -8781,7 +8893,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14840600,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 254
+    "indexPosition": 258
   },
   {
     "id": "marimp",
@@ -8824,7 +8936,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11131000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 255
+    "indexPosition": 259
   },
   {
     "id": "luminara",
@@ -8866,7 +8978,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 6183600,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 256
+    "indexPosition": 260
   },
   {
     "id": "rookshade",
@@ -8895,7 +9007,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 9278100,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 257
+    "indexPosition": 261
   },
   {
     "id": "umbra-sentinel",
@@ -8938,7 +9050,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 258
+    "indexPosition": 262
   },
   {
     "id": "lumen-sentinel",
@@ -8981,7 +9093,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 259
+    "indexPosition": 263
   },
   {
     "id": "gravitas",
@@ -9024,7 +9136,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 27829000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 260
+    "indexPosition": 264
   },
   {
     "id": "soulpaladin",
@@ -9068,7 +9180,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 18790000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 261
+    "indexPosition": 265
   },
   {
     "id": "violetaether",
@@ -9112,7 +9224,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300200,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 262
+    "indexPosition": 266
   },
   {
     "id": "cinderor",
@@ -9155,7 +9267,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 13454000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 263
+    "indexPosition": 267
   },
   {
     "id": "tempestrum",
@@ -9198,7 +9310,50 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 10764000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 264
+    "indexPosition": 268
+  },
+  {
+    "id": "seraphion",
+    "name": "Seraphion",
+    "image": "/monster-artwork/seraphion.png",
+    "element": "Light",
+    "rarity": "Secret",
+    "sources": [
+      {
+        "type": "Evolution",
+        "name": "Celestian Evolution",
+        "status": "Current",
+        "notes": "Evolves from Celestian."
+      }
+    ],
+    "skillIds": [
+      "ex-soul-slash",
+      "holy-aura-luminara"
+    ],
+    "passives": [
+      {
+        "id": "criticalDamage",
+        "effects": [
+          {
+            "stat": "critDamage",
+            "value": 75
+          }
+        ],
+        "values": [
+          75
+        ]
+      }
+    ],
+    "hasEvolution": false,
+    "isEvolved": true,
+    "evolutionSource": "celestian",
+    "baseDamageELevel1": 33483000,
+    "baseHealthELevel1": 363780000,
+    "pvpBaseDamageELevel1": 433410,
+    "pvpBaseHealthELevel1": 9418000,
+    "baseCritChance": 0,
+    "growthType": "standard",
+    "indexPosition": 269
   },
   {
     "id": "void-noctane",
@@ -9245,7 +9400,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 265
+    "indexPosition": 270
   },
   {
     "id": "void-dustwing",
@@ -9292,7 +9447,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 266
+    "indexPosition": 271
   },
   {
     "id": "void-lunavox",
@@ -9327,7 +9482,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22261000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 267
+    "indexPosition": 272
   },
   {
     "id": "void-iceplate",
@@ -9374,7 +9529,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11131000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 268
+    "indexPosition": 273
   },
   {
     "id": "void-scythewing",
@@ -9409,7 +9564,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 269
+    "indexPosition": 274
   },
   {
     "id": "void-shadecloak",
@@ -9437,7 +9592,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 270
+    "indexPosition": 275
   },
   {
     "id": "void-strum-bones",
@@ -9490,7 +9645,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14843000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 271
+    "indexPosition": 276
   },
   {
     "id": "void-nightveil",
@@ -9533,7 +9688,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 272
+    "indexPosition": 277
   },
   {
     "id": "void-scareaper",
@@ -9580,7 +9735,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22261000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 273
+    "indexPosition": 278
   },
   {
     "id": "icearia",
@@ -9607,6 +9762,6 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 274
+    "indexPosition": 279
   }
 ];

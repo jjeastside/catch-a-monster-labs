@@ -90,6 +90,9 @@ ex-rock-toss,Ex Rock Toss,Ground,"[
 ex-seed-grenade,Ex Seed Grenade,Grass,"[
   { multiplier: 1.2, hits: 3 },
 ]",3,Launches three explosive seed.,Target: Enemy.,Ready
+ex-soul-slash,EX Soul Slash,Dark,"[
+  { multiplier: 0.22, hits: 11 },
+]",8,"Launch numerous surrounding slashes, deal damage and apply vulnerable to enemies.",Target: Enemy. Enemy effects: Vulnerability (20%) incoming damage for 10 secs,Ready
 ex-water-jet,Ex Water Jet,Water,"[
   { multiplier: 1.2, hits: 4 },
 ]",6,Cast four water jet at the enemy.,Target: Enemy.,Ready

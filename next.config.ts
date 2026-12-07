@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
     output: "export",
     trailingSlash: true,
     basePath,
+    experimental: {
+        agentUpgrade: "security",
+    },
     images: {
         unoptimized: true,
     },
