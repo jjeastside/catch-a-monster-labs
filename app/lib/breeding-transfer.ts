@@ -13,7 +13,6 @@ export const BREEDING_MODEL = {
     evolutionMultiplier: 2.1984,
     gravitasEvolutionMultiplier: 2.2,
     dumplorerExtraMultiplier: 1.25,
-    gravitasExtraMultiplier: 1.25,
 } as const;
 
 export function effectiveBreedingFactor(monster: GeneratedMonster): number | null {
@@ -24,8 +23,8 @@ export function effectiveBreedingFactor(monster: GeneratedMonster): number | nul
     const evolution = monster.isEvolved
         ? monster.id === "gravitas" ? BREEDING_MODEL.gravitasEvolutionMultiplier : BREEDING_MODEL.evolutionMultiplier
         : 1;
-    const special = monster.id === "dumplorer" ? BREEDING_MODEL.dumplorerExtraMultiplier
-        : monster.id === "gravitas" ? BREEDING_MODEL.gravitasExtraMultiplier : 1;
+    // Gravitas's corrected PvP stats already account for its extra multiplier.
+    const special = monster.id === "dumplorer" ? BREEDING_MODEL.dumplorerExtraMultiplier : 1;
     return normalizedPower * evolution * special;
 }
 

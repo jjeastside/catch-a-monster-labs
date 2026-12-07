@@ -256,51 +256,13 @@ Glazadonbloom,Mythical,Grass,13180,141040,310160,6637900,0,Glazadon,Standard,Sol
 GlazadonWave,Mythical,Water,12280,189210,288990,8904400,0,Glazadon,Standard,Water Breath,Ex Water Jet,,,Evolution | Glazadon Evolution |  | Current |  | Evolves from Glazadon.,177
 Glazadonflare,Mythical,Fire,15820,117530,372240,5531400,0,Glazadon,Standard,Flame Breath,Ex Fireball,,,Evolution | Glazadon Evolution |  | Current |  | Evolves from Glazadon.,178
 Frostvolf,Mythical,Ice,41706,446240,346750,7420300,0,,Standard,Holy Aura (Frostvolf),Ice Road,Ex Iceball,,"Chest | Memory Chest 2 | Abyss Shop | Current
-<<<<<<< HEAD
-Event | New Year Event Task | New Year Event 2025 | Legacy |  | Final reward for completing icevolf's mission.",175
-Frostusk,Mythical,Ice,21370,228630,346750,7420300,0,Mountusk,Standard,Ice Road,Ex Iceball,,,Evolution | Mountusk Evolution |  | Current |  | Evolves from Mountusk.,176
-Volctusk,Mythical,Fire,25642,190526,416100,6183400,0,Mountusk,Standard,Inferno Maelstrom,Ex Fireball,,,Evolution | Mountusk Evolution |  | Current |  | Evolves from Mountusk.,177
-Terratops,Mythical,Ground,17804,274353,288990,8904400,0,Mountusk,Standard,Barrier,Earth Smash,,,Evolution | Mountusk Evolution |  | Current |  | Evolves from Mountusk.,178
-Frostbound Knight,Mythical,Ice,113344,842200,416100,6183400,0,ShadeKnight,Standard,Ice Road,Ex Iceball,,,Evolution | ShadeKnight Evolution |  | Current |  | Evolves from ShadeKnight.,179
-Flame Knight,Mythical,Fire,132230,721900,485474,5300300,0,ShadeKnight,Standard,Ex Fireball,Rallying War Cry (3 sec 50%),,,Evolution | ShadeKnight Evolution |  | Current |  | Evolves from ShadeKnight.,180
-Verdant Knight,Mythical,Grass,94452,1010600,346750,7420300,0,ShadeKnight,Standard,Root Spike,Galecut,,,Evolution | ShadeKnight Evolution |  | Current |  | Evolves from ShadeKnight.,181
-Stoneward Knight,Mythical,Ground,78700,1212700,288990,8904400,0,ShadeKnight,Standard,Ex Rock Toss,Barrier,,,Evolution | ShadeKnight Evolution |  | Current |  | Evolves from ShadeKnight.,182
-Leafane,Mythical,Grass,136480,1014100,416100,6183400,0,Noctane,Standard,Root Spike,Healing Pulse,,,Evolution | Noctane Evolution |  | Current |  | Evolves from Noctane.,183
-Glacane,Mythical,Ice,94800,1460000,288990,8904400,0,Noctane,Standard,Ex Iceball,Ice Surge,,,Evolution | Noctane Evolution |  | Current |  | Evolves from Noctane.,184
-Folirabbit,Mythical,Grass,205393,1526200,416100,6183400,0,Hydribbit,Standard,Galecut,Leaf Surge,,,Evolution | Hydribbit Evolution |  | Current |  | Evolves from Hydribbit.,185
-Mudbit,Mythical,Ground,142635,2197840,288990,8904400,0,Hydribbit,Standard,Gravel Scatter Shot,Barrier,,,Evolution | Hydribbit Evolution |  | Current |  | Evolves from Hydribbit.,186
-Inferron,Mythical,Fire,158900,1700200,346750,7420300,0,Gildron,Standard,Inferno Maelstrom,Inferno Smash,,,Evolution | Gildron Evolution |  | Current |  | Evolves from Gildron.,187
-Mossron,Mythical,Grass,190680,1416900,416100,6183400,0,Gildron,Standard,Root Spike,Root Slam,,,Evolution | Gildron Evolution |  | Current |  | Evolves from Gildron.,188
-Glaciron,Mythical,Ice,222463,1214500,485474,5300300,0,Gildron,Standard,Glacial Smash,Ex Iceball,,,Evolution | Gildron Evolution |  | Current |  | Evolves from Gildron.,189
-BlazeVex,Mythical,Fire,309110,2296800,416100,6183400,0,TideVex,Standard,Fire Dash (1.2),Inferno Maelstrom,,,Evolution | TideVex Evolution |  | Current |  | Evolves from TideVex.,190
-Bramblevex,Mythical,Grass,214650,3307100,288990,8904400,0,TideVex,Standard,Root Spike,Healing Pulse,,,Evolution | TideVex Evolution |  | Current |  | Evolves from TideVex.,191
-Geogator,Mythical,Ground,418410,2284100,485474,5300300,0,Voltgator,Standard,Earth Smash,Ex Rock Toss,,,Evolution | Voltgator Evolution |  | Current |  | Evolves from voltgator.,192
-Glacigator,Mythical,Ice,298850,3197700,346750,7420300,0,Voltgator,Standard,Frost Beam,Ex Iceball,,Spire Dominance | 50,Evolution | Voltgator Evolution |  | Current |  | Evolves from voltgator.,193
-Blazewyrm,Mythical,Fire,521800,5583000,346750,7420300,0,Frostwyrm,Standard,Inferno Maelstrom,Ex Fireball,,,Evolution | Frostwyrm Evolution |  | Current |  | Evolves from Frostwyrm.,194
-Spinewyrm,Mythical,Grass,730500,3987800,485474,5300300,0,Frostwyrm,Standard,Healing Pulse,Galecut,,,Evolution | Frostwyrm Evolution |  | Current |  | Evolves from Frostwyrm.,195
-Marigon,Mythical,Water,1373930,7500500,485474,5300300,15,Nivisgon,Standard,Mighty Water Shuriken,Healing Water Ball,,Marigon Fortune Spirit | 20 | 50,Evolution | Nivisgon Evolution |  | Current |  | Evolves from Nivisgon.,196
-Cinderine,Mythical,Fire,1303900,5450200,427760,3575600,0,Undine,Standard,Fire Tornado,Fire Dash (1.2),,,Evolution | Undine Evolution |  | Current |  | Evolves from Undine.,197
-Tellurine,Mythical,Ground,407500,17441000,133660,11442500,0,Undine,Standard,Rock Road,Barrier,,,Evolution | Undine Evolution |  | Current |  | Evolves from Undine.,198
-Dracovine,Mythical,Grass,1057130,12368000,346750,8113600,0,Dracospike,Standard,Healing Pulse,Leaf Surge,,,Evolution | Dracospike Evolution |  | Current |  | Evolves from Dracospike.,199
-Dracosleet,Mythical,Ice,1480000,9589000,485474,6291100,0,Dracospike,Standard,Ice Road,Frozen Nova,,,Evolution | Dracospike Evolution |  | Current |  | Evolves from Dracospike.,200
-Nightveil,Mythical,Dark,2490000,13590000,485474,5300300,15,Shadecloak,Standard,The Ring,Soul Reap Chain (Vulnerability),,Trial Power | 50,Evolution | Shadecloak Evolution |  | Current |  | Evolves from Shadecloak.,201
-Diabvok,Mythical,Fire,2145900,11715000,485474,5300300,0,Mechavolt,Standard,Rallying War Cry (6 sec 50%),Fire Dragon Flame Blast,,,Evolution | Mechavolt Evolution |  | Current |  | Evolves from Mechavolt.,202
-Terravok,Mythical,Ground,1532800,16401000,346750,7420300,0,Mechavolt,Standard,Rock Road,Barrier,,,Evolution | Mechavolt Evolution |  | Current |  | Evolves from Mechavolt.,203
-Rubywing,Mythical,Fire,2667100,19817600,416100,6183400,0,Cobaltwing,Standard,Ex Fireball,Inferno Maelstrom,,,Evolution | Cobaltwing Evolution |  | Current |  | Evolves from Cobaltwing.,204
-Lazuliwing,Mythical,Water,1852200,28537700,288990,8904400,0,Cobaltwing,Standard,Tsunami,Ex Water Shuriken,,,Evolution | Cobaltwing Evolution |  | Current |  | Evolves from Cobaltwing.,205
-Hornrexie,Mythical,Dragon,4511500,24630000,947580,10345700,0,Rexie,Standard,Mighty Rock Toss,Rallying War Cry (6 sec 40% self 70%),,Spire Dominance | 50,Evolution | Rexie Evolution |  | Current |  | Evolves from Rexie.,206
-Glacierclaw,Mythical,Ground,2676000,28635000,729020,15601300,0,Thunderclaw,Standard,Ice Road,Ex Iceball,,,Evolution | Thunderclaw Evolution |  | Current |  | Evolves from Thunderclaw.,207
-Mossclaw,Mythical,Ground,3211000,23860000,874840,13001300,0,Thunderclaw,Standard,Healing Pulse,Galecut,,,Evolution | Thunderclaw Evolution |  | Current |  | Evolves from Thunderclaw.,208
-Ignilampyr,Mythical,Fire,4013000,29825000,649890,9657700,0,Lampyr,Standard,Rallying War Cry (6 sec 50%),Fire Tornado,,,Evolution | Lampyr Evolution |  | Current |  | Evolves from Lampyr.,209
-Terrampyr,Mythical,Ground,3344800,35788000,541590,11584000,0,Lampyr,Standard,Gravel Whirlwind,Earth Smash,,,Evolution | Lampyr Evolution |  | Current |  | Evolves from Lampyr.,210
-=======
 Event | New Year Event Task | New Year Event 2025 | Legacy |  | Final reward for completing icevolf's mission.",179
 Frostusk,Mythical,Ice,21370,228630,346750,7420300,0,Mountusk,Standard,Ice Road,Ex Iceball,,,Evolution | Mountusk Evolution |  | Current |  | Evolves from Mountusk.,180
 Volctusk,Mythical,Fire,25642,190526,416100,6183400,0,Mountusk,Standard,Inferno Maelstrom,Ex Fireball,,,Evolution | Mountusk Evolution |  | Current |  | Evolves from Mountusk.,181
 Terratops,Mythical,Ground,17804,274353,288990,8904400,0,Mountusk,Standard,Barrier,Earth Smash,,,Evolution | Mountusk Evolution |  | Current |  | Evolves from Mountusk.,182
 Frostbound Knight,Mythical,Ice,113344,842200,416100,6183400,0,ShadeKnight,Standard,Ice Road,Ex Iceball,,,Evolution | ShadeKnight Evolution |  | Current |  | Evolves from ShadeKnight.,183
 Flame Knight,Mythical,Fire,132230,721900,485474,5300300,0,ShadeKnight,Standard,Ex Fireball,Rallying War Cry (3 sec 50%),,,Evolution | ShadeKnight Evolution |  | Current |  | Evolves from ShadeKnight.,184
-Verdant Knight,Mythical,Grass,94451,1010000,346750,7420300,0,ShadeKnight,Standard,Root Spike,Galecut,,,Evolution | ShadeKnight Evolution |  | Current |  | Evolves from ShadeKnight.,185
+Verdant Knight,Mythical,Grass,94452,1010600,346750,7420300,0,ShadeKnight,Standard,Root Spike,Galecut,,,Evolution | ShadeKnight Evolution |  | Current |  | Evolves from ShadeKnight.,185
 Stoneward Knight,Mythical,Ground,78700,1212700,288990,8904400,0,ShadeKnight,Standard,Ex Rock Toss,Barrier,,,Evolution | ShadeKnight Evolution |  | Current |  | Evolves from ShadeKnight.,186
 Leafane,Mythical,Grass,136480,1014100,416100,6183400,0,Noctane,Standard,Root Spike,Healing Pulse,,,Evolution | Noctane Evolution |  | Current |  | Evolves from Noctane.,187
 Glacane,Mythical,Ice,94800,1460000,288990,8904400,0,Noctane,Standard,Ex Iceball,Ice Surge,,,Evolution | Noctane Evolution |  | Current |  | Evolves from Noctane.,188
@@ -330,7 +292,6 @@ Glacierclaw,Mythical,Ground,2676000,28635000,729020,15601300,0,Thunderclaw,Stand
 Mossclaw,Mythical,Ground,3211000,23860000,874840,13001300,0,Thunderclaw,Standard,Healing Pulse,Galecut,,,Evolution | Thunderclaw Evolution |  | Current |  | Evolves from Thunderclaw.,212
 Ignilampyr,Mythical,Fire,4013000,29825000,649890,9657700,0,Lampyr,Standard,Rallying War Cry (6 sec 50%),Fire Tornado,,,Evolution | Lampyr Evolution |  | Current |  | Evolves from Lampyr.,213
 Terrampyr,Mythical,Ground,3344800,35788000,541590,11584000,0,Lampyr,Standard,Gravel Whirlwind,Earth Smash,,,Evolution | Lampyr Evolution |  | Current |  | Evolves from Lampyr.,214
->>>>>>> dev
 Dumplorer,Mythical,Common,4502400,48175610,433450,9275200,10,Dummee,Standard,Egg Blast,Joker's Trick,,"Capturer's Boon | 45
 Potential Seeker | 20",Evolution | Dummee Evolution |  | Current |  | Evolves from Dummee.,215
 Psyflora,Mythical,Grass,4487200,33340500,416100,6183400,0,Psyber,Standard,Grass Tornado,Root Spike,,,Evolution | Psyber Evolution |  | Current |  | Evolves from Psyber.,216
@@ -372,26 +333,6 @@ Crystalwing,Secret,Ice,859500,82776000,115593,22261000,10,Cobaltwing,Standard,Gl
 Divineclaw,Secret,Light,5351300,22367000,554790,4637800,15,Thunderclaw,Standard,Divine Energy Blast,Rock Road,,Sacred Beetle | 35,Evolution | Thunderclaw Evolution |  | Current |  | Evolves from Thunderclaw.,249
 Djinn Lampyr,Secret,Electric,5016000,37271000,812170,12070000,15,Lampyr,Standard,Holy Aura (Djinn Lampyr),Thunder Stun,,Last Blessing | 80,Evolution | Lampyr Evolution |  | Current |  | Evolves from Lampyr.,250
 Necro Hydra Tortelloni,Secret,Dragon,10064800,42066000,554800,4637700,15,Necro Dragon Cannelloni,Standard,Dragon's Rage,,,"Dragon's Curse | 15
-<<<<<<< HEAD
-Trial Power | 50",Evolution | Necro Dragon Cannelloni Evolution |  | Current |  | Evolves from Necro Dragon Cannelloni.,247
-Psyberion X,Secret,Mechanical,1677800,161568500,115583,22261000,10,Psyber,Standard,Violet Core Burst (Psyberion X),Lightning Thrust (Psyberion X),,Spire Guard | 35,Evolution | Psyber Evolution |  | Current |  | Evolves from Psyber.,248
-Celestian,Secret,Light,13225000,141510000,346750,7420300,15,,Standard,Soul Slash,Holy Aura (Frostvolf),,Critical Damage | 60,Egg | Celestian's Egg | Cinderclaw Castle | Current |  | Cataclysm Difficulty,249
-Scareharvest,Secret,Dark,9139800,49896000,485420,5300300,0,Scareaper,Standard,Reaper's Crescents (Scareharvest),Soul Reap Chain (Scareharvest),,Critical Chance | 30,Evolution | Scareaper Evolution |  | Current |  | Evolves from Scareaper.,250
-OblivionDrake,Secret,Fire,10604000,57892000,485420,5300300,0,AbyssalDrake,Standard,Fire Dash (2),Earthshatter,,Spire Dominance | 50,Evolution | AbyssalDrake Evolution |  | Current |  | Evolves from AbyssalDrake.,251
-Veloros,Secret,Dark,23883000,177470000,416100,6183400,15,,Standard,Crimson Burst,Soul Reap Chain (Scareharvest),,Critical Chance | 30,Egg | Veloro's Egg | Cinderclaw Castle | Current |  | Cataclysm Difficulty,252
-Corsairopus,Secret,Water,4912000,210240000,173375,14840600,0,Beatopus,Standard,Tsunami,Hydro Cannon,,Critical Damage | 60,Evolution | Beatopus Evolution |  | Current |  | Evolves from Beatopus.,253
-Plasmapanther,Secret,Dark,5915300,253100000,173375,14840600,0,Aetherpanther,Standard,Siphon Breath,Thunder Stun,,Spire Dominance | 50,Evolution | Aetherpanther Evolution |  | Current |  | Evolves from Aetherpanther.,254
-Marimp,Secret,Water,9497100,228643000,231170,11131000,0,Rainimp,Standard,Tsunami,Soul Reap Chain (Vulnerability),,Spire Guard | 35,Evolution | Rainimp Evolution |  | Current |  | Evolves from Rainimp.,255
-Luminara,Secret,Light,24787000,184188000,416080,6183600,15,,Standard,Void Collapse,Holy Aura (Luminara),,Critical Damage | 60,Egg | Luminara's Egg | Cinderclaw Castle | Current |  | Apocalypse Difficulty,256
-Rookshade,Secret,Dark,54276000,580760000,433440,9278100,15,,Standard,Dark Singularity,Soul Reap Chain,,,Egg | Rookshade's Egg | Cinderclaw Castle | Current |  | Cataclysm Difficulty,257
-Umbra Sentinel,Secret,Dark,17151000,183550000,346750,7420300,0,Umbra Reaver,Standard,Overvolt Tempest,Lightning Thrust,,Spire Dominance | 50,Evolution | Umbra Reaver Evolution |  | Current |  | Evolves from Umbra Reaver.,258
-Lumen Sentinel,Secret,Mechanical,14300000,220260000,288990,8904400,0,Lumen Knight,Standard,Overvolt Tempest,Lightning Thrust,,Critical Chance | 30,Evolution | Lumen Knight Evolution |  | Current |  | Evolves from Lumen Knight.,259
-Gravitas,Secret,Dark,6392500,615580000,115584,22263200,0,Gravion,Standard,EX Dark Singularity,Oblivion Beam,,Spire Guard | 35,Evolution | Gravion Evolution |  | Current |  | Evolves from Gravion Knight.,260
-SoulPaladin,Secret,Fire,41845000,447750000,702408,15032000,0,Soulguard,Standard,Fire Dash (2),Soul Slash,Ghost Fireball,Spire Dominance | 50,Evolution | Soulguard Evolution |  | Current |  | Evolves from Soulguard,261
-Violetaether,Secret,Light,33553000,183170000,485460,5300200,0,Violetaegis,Standard,Overvolt Tempest,Void Orb,,Vital Surge | 60 |  | 80,Evolution | Violetaegis Evolution |  | Current |  | Evolves from Violetaegis,262
-Cinderor,Secret,Mechanical,38929000,215790000,1213600,13454000,0,Turretor,Standard,Inferno Blast,Blaze Blast,,Critical Chance | 30,Evolution | Turretor Evolution |  | Current |  | Evolves from Turretor.,263
-Tempestrum,Secret,Electric,45166000,250370000,970840,10764000,0,Stormhorn,Standard,Thunder Stun,Taunt,,Trial Power | 65,Evolution | Stormhorn Evolution |  | Current |  | Evolves from Stormhorn.,264
-=======
 Trial Power | 50",Evolution | Necro Dragon Cannelloni Evolution |  | Current |  | Evolves from Necro Dragon Cannelloni.,251
 Psyberion X,Secret,Mechanical,1677800,161568500,115583,22261000,10,Psyber,Standard,Violet Core Burst (Psyberion X),Lightning Thrust (Psyberion X),,Spire Guard | 35,Evolution | Psyber Evolution |  | Current |  | Evolves from Psyber.,252
 Celestian,Secret,Light,13225000,141510000,346750,7420300,15,,Standard,Soul Slash,Holy Aura (Frostvolf),,Critical Damage | 60,Egg | Celestian's Egg | Cinderclaw Castle | Current |  | Cataclysm Difficulty,253
@@ -405,13 +346,12 @@ Luminara,Secret,Light,24787000,184188000,416080,6183600,15,,Standard,Void Collap
 Rookshade,Secret,Dark,54276000,580760000,433440,9278100,15,,Standard,Dark Singularity,Soul Reap Chain,,,Egg | Rookshade's Egg | Cinderclaw Castle | Current |  | Cataclysm Difficulty,261
 Umbra Sentinel,Secret,Dark,17151000,183550000,346750,7420300,0,Umbra Reaver,Standard,Overvolt Tempest,Lightning Thrust,,Spire Dominance | 50,Evolution | Umbra Reaver Evolution |  | Current |  | Evolves from Umbra Reaver.,262
 Lumen Sentinel,Secret,Mechanical,14300000,220260000,288990,8904400,0,Lumen Knight,Standard,Overvolt Tempest,Lightning Thrust,,Critical Chance | 30,Evolution | Lumen Knight Evolution |  | Current |  | Evolves from Lumen Knight.,263
-Gravitas,Secret,Dark,6392500,615580000,144480,27829000,0,Gravion,Standard,EX Dark Singularity,Oblivion Beam,,Spire Guard | 35,Evolution | Gravion Evolution |  | Current |  | Evolves from Gravion Knight.,264
-SoulPaladin,Secret,Fire,41845000,447750000,878010,18790000,0,Soulguard,Standard,Fire Dash (2),Soul Slash,Ghost Fireball,Spire Dominance | 50,Evolution | Soulguard Evolution |  | Current |  | Evolves from Soulguard,265
+Gravitas,Secret,Dark,6392500,615580000,115584,22263200,0,Gravion,Standard,EX Dark Singularity,Oblivion Beam,,Spire Guard | 35,Evolution | Gravion Evolution |  | Current |  | Evolves from Gravion Knight.,264
+SoulPaladin,Secret,Fire,41845000,447750000,702408,15032000,0,Soulguard,Standard,Fire Dash (2),Soul Slash,Ghost Fireball,Spire Dominance | 50,Evolution | Soulguard Evolution |  | Current |  | Evolves from Soulguard,265
 Violetaether,Secret,Light,33553000,183170000,485460,5300200,0,Violetaegis,Standard,Overvolt Tempest,Void Orb,,Vital Surge | 60 |  | 80,Evolution | Violetaegis Evolution |  | Current |  | Evolves from Violetaegis,266
 Cinderor,Secret,Mechanical,38929000,215790000,1213600,13454000,0,Turretor,Standard,Inferno Blast,Blaze Blast,,Critical Chance | 30,Evolution | Turretor Evolution |  | Current |  | Evolves from Turretor.,267
 Tempestrum,Secret,Electric,45166000,250370000,970840,10764000,0,Stormhorn,Standard,Thunder Stun,Taunt,,Trial Power | 65,Evolution | Stormhorn Evolution |  | Current |  | Evolves from Stormhorn.,268
 Seraphion,Secret,Light,33483000,363780000,433410,9418000,0,Celestian,Standard,Ex-Soul Slash,Holy Aura (Luminara),,Critical Damage | 75,Evolution | Celestian Evolution |  | Current |  | Evolves from Celestian.,269
->>>>>>> dev
 Void Noctane,Void,Common,2227000,12158000,485420,5300300,0,,Standard,Air Bullet,Wind Disc,,Fortune Spirit | 35,"Event | Void Jars | Void Event 2025 | Legacy
 Chest | Memory Chest 2 | Abyss Shop | Current",270
 Void Dustwing,Void,Ground,1778100,19029000,346750,7420300,0,,Standard,Barrier,Gravel Scatter Shot,,Mentor Spirit | 35,"Event | Void Jars | Void Event 2025 | Legacy
