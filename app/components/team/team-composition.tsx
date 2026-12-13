@@ -8,7 +8,7 @@ import { useCombatMode } from "../../lib/combat-mode";
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
-import { GearShieldEffectCards, SkillEffectCards } from "../calculator-results";
+import { GearEffectCards, SkillEffectCards } from "../calculator-results";
 import { AccountMultipliers } from "../account-multipliers";
 import { BUILD_RANK_VISUALS, EvolutionMultiplierEditor } from "../build-editor";
 import { getMonsterStatData } from "../../data/monster-stats";
@@ -2177,7 +2177,7 @@ export function TeamComposition() {
                       const regeneration = calculateSkillAttributeEffects(item.build, "Common").maxHpRegenPerSecond;
                       return <>
                         {regeneration > 0 && <p className={styles.sustainEffect}>Healing Pulse · Self · {formatStatNumber(item.stats.health * regeneration / 100)} HP/s ({regeneration}% max HP per second)</p>}
-                        <GearShieldEffectCards build={item.build} maxHealth={item.stats.health} />
+                        <GearEffectCards build={item.build} maxHealth={item.stats.health} />
                       </>;
                     })()}
                     <div className={styles.skillList}>

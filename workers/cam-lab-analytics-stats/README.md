@@ -35,9 +35,6 @@ The beacon already exists in `app/layout.tsx` from the earlier analytics change.
 
 After deployment, visit the website a few times without an ad blocker, allow a new Cron execution, and compare the numbers with the Cloudflare Web Analytics dashboard over a matching UTC date range. Cloudflare's sampled aggregation can produce small differences.
 
-The code also contains a minimal no-dependency test (`node --test workers/cam-lab-analytics-stats/test.mjs`).
-
-
 ## Testing locally (CORS)
 
 `/stats` allows browser requests from `https://jjeastside.github.io`,

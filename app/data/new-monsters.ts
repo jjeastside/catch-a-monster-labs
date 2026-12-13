@@ -1,5 +1,5 @@
 // Featured monsters for the latest game update.
-export const NEW_MONSTER_IDS: readonly string[] = ["robbit", "bytebun", "xenox", "stellune", "seraphion"];
+export const NEW_MONSTER_IDS: readonly string[] = ["solarius", "arborwarden", "emberwarden", "rimewarden"];
 export const NEW_MONSTERS_DATABASE_HREF = "/monster-database/?source=new";
 
 export function isNewMonster(id: string): boolean {

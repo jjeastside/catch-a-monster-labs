@@ -228,5 +228,17 @@ export const GENERATED_EQUIPMENT: Equipment[] = [
       "random",
       "random"
     ]
+  },
+  {
+    "id": "yuletide-jammer",
+    "name": "Yuletide Jammer",
+    "rarity": "Secret",
+    "type": "weapon",
+    "percentage": 30,
+    "attributes": [
+      "interference-pulse",
+      "random",
+      "random"
+    ]
   }
 ];

@@ -8,9 +8,19 @@ export type ChangelogRelease = {
 
 export const releases: readonly ChangelogRelease[] = [
     {
+        version: "v1.0.47",
+        date: "December 12, 2026",
+        label: "Latest",
+        title: "Update 0.61 · Solarius & Thornewarden Evolutions",
+        changes: [
+            "Refreshed PvE and PvP base stats and Index positions. Added Solarius, Arborwarden, Emberwarden, and Rimewarden to the homepage and Monster Database.",
+            "Added Yuletide Jammer, a Secret weapon with +30% Damage, two selectable attribute slots, and the fixed Interference Pulse effect.",
+            "Published the Christmas Battle Pass patch notes and redeem codes solarius, warden, and xmas.",
+        ],
+    },
+    {
         version: "v1.0.46",
         date: "December 6, 2026",
-        label: "Latest",
         title: "Update 0.60 · Starfall Outpost",
         changes: [
             "Featured Robbit, Bytebun, Xenox, Stellune, and Seraphion on the homepage and in the Monster Database’s New filter.",

@@ -639,7 +639,7 @@ const passiveEffects = {
 const gearRows = parseCsv("gear.csv");
 const attributeRows = parseCsv("attributes.csv");
 const rarities = new Set(["Rare", "Epic", "Legendary", "Mythical", "Secret"]);
-const effectTypes = new Set(["skill_damage", "skill_resistance", "shield_damage", "heal_effectiveness", "shield_effectiveness", "life_steal", "cooldown_skip", "damage_redirect", "damage_immunity", "max_hp_regen", "damage_double", "stun_shield"]);
+const effectTypes = new Set(["skill_damage", "skill_resistance", "shield_damage", "heal_effectiveness", "shield_effectiveness", "life_steal", "cooldown_skip", "damage_redirect", "damage_immunity", "max_hp_regen", "damage_double", "stun_shield", "enemy_cooldown_increase"]);
 function validateCatalog(rows, file, idColumn, columns) {
     assertCsvColumns(file, rows, columns);
     const ids = new Set();
@@ -655,13 +655,30 @@ const generatedAttributes = attributeRows.map((row) => {
     const effectType = row.effect_type === "healing_pulse" ? "max_hp_regen" : row.effect_type === "stun-aegis" ? "stun_shield" : row.effect_type;
     if (!effectTypes.has(effectType) || !["weapon", "armor"].includes(row.gear_type)) throw new Error(`attributes.csv: invalid type for ${row.attribute_id}`);
     const value = number(row.value);
-    if (value === null || value < 0 || (effectType === "damage_double" && value > 100)) throw new Error(`attributes.csv: invalid value for ${row.attribute_id}`);
+    const chanceEffect = effectType === "damage_double" || effectType === "enemy_cooldown_increase";
+    if (value === null || value < 0 || (chanceEffect && value > 100)) throw new Error(`attributes.csv: invalid value for ${row.attribute_id}`);
     const tier = number(row.Tier);
     if (tier !== null && (!Number.isInteger(tier) || tier < 1)) throw new Error(`attributes.csv: invalid tier for ${row.attribute_id}`);
     if (row.hp_condition && !/^[<>]\d+(?:\.\d+)?$/.test(row.hp_condition)) throw new Error(`attributes.csv: invalid HP condition for ${row.attribute_id}`);
     const skillElement = row.skill_element.toLowerCase();
     if (skillElement && !["earth", "ground", "ice", "grass", "water", "fire", "dragon", "mechanical", "dark", "light", "electric"].includes(skillElement)) throw new Error(`attributes.csv: invalid element for ${row.attribute_id}`);
-    return { id: row.attribute_id, rarity: row.rarity, name: row.name, gearType: row.gear_type, tier, effectType, value, skillElement: skillElement || null, hpCondition: row.hp_condition || null, ...(effectType === "stun_shield" ? { description: `When Stunned, gain a shield equal to ${value}% of your max Health.` } : {}) };
+    const attribute = {
+        id: row.attribute_id, rarity: row.rarity, name: row.name, gearType: row.gear_type,
+        tier, effectType, value, skillElement: skillElement || null, hpCondition: row.hp_condition || null,
+    };
+    if (effectType === "stun_shield") {
+        return { ...attribute, description: `When Stunned, gain a shield equal to ${value}% of your max Health.` };
+    }
+    if (effectType === "enemy_cooldown_increase") {
+        const enemyCooldownIncrease = { percent: 20, durationSeconds: 4 };
+        const { percent, durationSeconds } = enemyCooldownIncrease;
+        return {
+            ...attribute,
+            enemyCooldownIncrease,
+            description: `On cast, ${value}% chance to increase engaged monsters’ skill cooldowns by ${percent}% for ${durationSeconds}s.`,
+        };
+    }
+    return attribute;
 });
 validateCatalog(gearRows, "gear.csv", "equipment_id", ["equipment_id", "rarity", "name", "type", "percentage", "attributes"]);
 const attributesById = new Map(generatedAttributes.map((attribute) => [attribute.id, attribute]));

@@ -469,7 +469,7 @@ export default function HomePage() {
                         <div>
                             <p className="text-xs font-black uppercase tracking-[0.14em] text-[#66d3ff]">Latest game update</p>
                             <h2 id="latest-update-title" className="mt-2 text-2xl font-black tracking-tight text-white sm:text-3xl">{latestGamePatch.version} · {latestGamePatchTitle}</h2>
-                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">Catch Robbit, Bytebun, and Xenox on Starfall Outpost, look for Stellune as a special spawn, and evolve Celestian into Seraphion.</p>
+                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">Challenge Solarius at Starfall Outpost, evolve Thornewarden into Arborwarden, Emberwarden, or Rimewarden, and play the Christmas Battle Pass.</p>
                             <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-[#bcd0e5]">
                                 <span className="font-bold">Redeem codes</span>
                                 {latestPatchCodes.map((code) => (
@@ -483,7 +483,7 @@ export default function HomePage() {
                         </div>
                         <section aria-labelledby="new-monsters-title">
                             <h3 id="new-monsters-title" className="text-base font-black text-white">New Monsters</h3>
-                            <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-5 sm:gap-3">
+                            <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
                                 {featuredMonsters.map(monster => (
                                     <Link key={monster.id} href={`/monster-database/${monster.id}`} className="min-w-0 rounded-xl border border-[#295379] bg-[#07172d]/90 p-2 text-center transition hover:border-[#60c8ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#60c8ff] sm:p-3">
                                         <div className="mx-auto grid aspect-square max-w-28 place-items-center overflow-hidden rounded-lg bg-[#102b43]">

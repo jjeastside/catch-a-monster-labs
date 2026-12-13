@@ -8,7 +8,7 @@ import { getMonsterStatData } from "../data/monster-stats";
 import { createDefaultBuild } from "../types/build";
 import { calculateStats } from "./calculations/stats";
 import { calculateSkillAttributeEffects, calculateStunAegisShield, getActiveAttributeIds, getAttributeSlotCount } from "./calculations/attributes";
-import { GearShieldEffectCards } from "../components/calculator-results";
+import { GearEffectCards } from "../components/calculator-results";
 
 const fusionBuild = () => ({ ...createDefaultBuild({ monsterId: "dummee" }), armorId: "fusion-core" });
 
@@ -45,12 +45,12 @@ describe("Fusion Core and Stun Aegis", () => {
     });
 
     it("renders the shared shield card with its trigger, amount and icon, without inventing a duration", () => {
-        const html = renderToStaticMarkup(createElement(GearShieldEffectCards, { build: fusionBuild(), maxHealth: 10000 }));
+        const html = renderToStaticMarkup(createElement(GearEffectCards, { build: fusionBuild(), maxHealth: 10000 }));
         expect(html).toContain("Stun Aegis");
         expect(html).toContain("When Stunned, gain a shield equal to 10% of your max Health.");
         expect(html).toContain("/icons/attribute-resistance.png");
         expect(html).toContain("shield");
         expect(html).not.toContain("2s");
-        expect(renderToStaticMarkup(createElement(GearShieldEffectCards, { build: createDefaultBuild(), maxHealth: 10000 }))).toBe("");
+        expect(renderToStaticMarkup(createElement(GearEffectCards, { build: createDefaultBuild(), maxHealth: 10000 }))).toBe("");
     });
 });

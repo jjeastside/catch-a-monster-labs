@@ -98,6 +98,10 @@ export function calculateSkillAttributeEffects(
         shieldEffectiveness: total("shield_effectiveness"),
         lifeSteal: total("life_steal"),
         cooldownSkipChance: total("cooldown_skip"),
+        enemyCooldownProc: applicable.find((attribute) =>
+            attribute.effectType === "enemy_cooldown_increase" && attribute.value > 0 &&
+            attribute.enemyCooldownIncrease !== undefined
+        ) ?? null,
         damageRedirect: total("damage_redirect"),
         damageImmunitySeconds: total("damage_immunity"),
         maxHpRegenPerSecond: total("max_hp_regen"),

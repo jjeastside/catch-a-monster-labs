@@ -615,14 +615,38 @@ function ShieldEffect({ effect, shieldAmount, title = "Shield" }: { effect: Skil
     );
 }
 
-/** Render gear-triggered shields once per build, separately from monster skills. */
-export function GearShieldEffectCards({ build, maxHealth, className = "" }: { build: Build; maxHealth: number; className?: string }) {
+/** Render fixed gear effects once per build. */
+export function GearEffectCards({ build, maxHealth, className = "" }: { build: Build; maxHealth: number; className?: string }) {
     const shield = calculateStunAegisShield(build, maxHealth);
-    if (!shield) return null;
-    return <div className={`space-y-1 ${className}`}><ShieldEffect title="Stun Aegis" shieldAmount={shield.amount} effect={{
-        type: "shield", target: "Self", scaling: "MaxHealth", amountPercent: shield.percent,
-        condition: "When Stunned",
-    }} /><p className="text-[10px] leading-4 text-[#9fc5dc]">When Stunned, gain a shield equal to {formatNumber(shield.percent)}% of your max Health.</p></div>;
+    const pulse = calculateSkillAttributeEffects(build, "Common").enemyCooldownProc;
+    if (!shield && !pulse) return null;
+
+    return (
+        <div className={`space-y-1 ${className}`}>
+            {shield && <>
+                <ShieldEffect title="Stun Aegis" shieldAmount={shield.amount} effect={{
+                    type: "shield", target: "Self", scaling: "MaxHealth", amountPercent: shield.percent,
+                    condition: "When Stunned",
+                }} />
+                <p className="text-[10px] leading-4 text-[#9fc5dc]">When Stunned, gain a shield equal to {formatNumber(shield.percent)}% of your max Health.</p>
+            </>}
+            {pulse && (
+                <div className="flex min-w-0 items-center gap-2 rounded-lg border border-[#e46d50]/45 bg-[#4b231c]/45 px-3 py-2">
+                    <div className="relative size-10 shrink-0 overflow-hidden rounded-md" aria-hidden="true">
+                        <img
+                            src={assetPath(`/attributes/${pulse.id}.png`)}
+                            alt=""
+                            className="absolute -left-[3%] -top-[14%] w-[367%] max-w-none"
+                        />
+                    </div>
+                    <div className="min-w-0">
+                        <p className="text-[10px] font-bold uppercase tracking-[0.1em] text-[#ff977e]">{pulse.name}</p>
+                        <p className="mt-0.5 text-xs leading-4 text-[#f3d5cb]">{pulse.description}</p>
+                    </div>
+                </div>
+            )}
+        </div>
+    );
 }
 
 /** Reuse the calculator's effect cards in Compare, including its healing
@@ -3033,7 +3057,7 @@ function BuildResultsPanel({
                 />
             </div>
 
-            {stats && <GearShieldEffectCards build={build} maxHealth={stats.health} className="px-4 pb-3" />}
+            {stats && <GearEffectCards build={build} maxHealth={stats.health} className="px-4 pb-3" />}
 
             {gearHealingPerSecond !== null && (
                 <div className="px-4 pb-4">
