@@ -13,8 +13,32 @@ export type Patch = {
 
 export const gamePatches: readonly Patch[] = [
     {
-        version: "Update 0.60",
+        version: "Update 0.61",
         label: "Latest",
+        sections: [
+            {
+                title: "Solarius & the Christmas Battle Pass",
+                changes: [
+                    "Solarius is the new Starfall Outpost boss.",
+                    "The Christmas Battle Pass is live.",
+                ],
+            },
+            {
+                title: "Thornewarden Evolutions",
+                changes: ["Thornewarden can now evolve into Arborwarden, Emberwarden, or Rimewarden."],
+            },
+            {
+                title: "Admin Abuse",
+                changes: ["Admin Abuse will be held twice for different time zones."],
+            },
+            {
+                title: "Redeem Codes",
+                changes: ["solarius", "warden", "xmas"],
+            },
+        ],
+    },
+    {
+        version: "Update 0.60",
         sections: [
             {
                 title: "Starfall Outpost",

@@ -14,22 +14,20 @@ describe("Explore New Monsters URL", () => {
         expect(getDatabaseSourceFilter("?source=Egg")).toBe("All");
         expect(getDatabaseSourceFilter("?source=New")).toBe("New");
     });
-    it("features the Starfall Outpost spawns and Celestian’s evolution for Update 0.60", () => {
-        const result = GENERATED_MONSTERS.filter(m => isNewMonster(m.id));
-        expect(result.map(m => m.id).sort()).toEqual(["bytebun", "robbit", "seraphion", "stellune", "xenox"]);
-        expect(isNewMonster("celestian")).toBe(false);
-        expect(isNewMonster("tidewisp")).toBe(false);
-        expect(isNewMonster("rookshade")).toBe(false);
+    it("features the Starfall Outpost boss and Thornewarden’s evolutions for Update 0.61", () => {
+        const result = GENERATED_MONSTERS.filter(monster => isNewMonster(monster.id));
+        expect(result.map(monster => monster.id).sort()).toEqual(["arborwarden", "emberwarden", "rimewarden", "solarius"]);
+        expect(isNewMonster("thornewarden")).toBe(false);
+        expect(isNewMonster("seraphion")).toBe(false);
 
-        for (const id of ["robbit", "bytebun", "xenox"]) {
-            expect(result.find(m => m.id === id)?.sources).toContainEqual({
-                type: "Island Spawn", name: "Natural Spawn", location: "Starfall Outpost", status: "Current",
+        expect(result.find(monster => monster.id === "solarius")?.sources).toContainEqual({
+            type: "Egg", name: "Solarius's Egg", location: "Starfall Outpost", status: "Current",
+        });
+        for (const id of ["arborwarden", "emberwarden", "rimewarden"]) {
+            expect(result.find(monster => monster.id === id)).toMatchObject({
+                evolutionSource: "thornewarden", isEvolved: true,
             });
         }
-        expect(result.find(m => m.id === "stellune")?.sources).toContainEqual({
-            type: "Island Special Spawn", name: "Special Spawn", location: "Starfall Outpost", status: "Current",
-        });
-        expect(result.find(m => m.id === "seraphion")).toMatchObject({ evolutionSource: "celestian", isEvolved: true });
     });
 });
 

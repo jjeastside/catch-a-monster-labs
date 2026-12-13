@@ -530,5 +530,21 @@ export const GENERATED_ATTRIBUTES: GearAttribute[] = [
     "skillElement": null,
     "hpCondition": null,
     "description": "When Stunned, gain a shield equal to 10% of your max Health."
+  },
+  {
+    "id": "interference-pulse",
+    "rarity": "Secret",
+    "name": "Interference Pulse",
+    "gearType": "weapon",
+    "tier": null,
+    "effectType": "enemy_cooldown_increase",
+    "value": 25,
+    "skillElement": null,
+    "hpCondition": null,
+    "enemyCooldownIncrease": {
+      "percent": 20,
+      "durationSeconds": 4
+    },
+    "description": "On cast, 25% chance to increase engaged monsters’ skill cooldowns by 20% for 4s."
   }
 ];
