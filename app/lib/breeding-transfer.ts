@@ -1,18 +1,16 @@
 import type { GeneratedMonster } from "../types/monster";
 import { hasFixedBreeding } from "./breeding-limits";
 
-/** Empirical trait-transfer model from controlled in-game tests (October 2026).
+/** Empirical trait-transfer model, recalibrated against December 2026 in-game observations.
  * P is the effective breeding factor; Transfer Power = P^(decay / ln(ratioLogBase)).
- * Dumplorer and Gravitas have additional empirically fitted modifiers.
+ * The December PvP normalization absorbs both former species-specific adjustments. Every evolved monster, including Dumplorer and Gravitas, uses the same 4.3968 fit.
  */
 export const BREEDING_MODEL = {
     genesisCap: 25,
     superCap: 50,
     ratioLogBase: 1.45,
     decay: 0.7,
-    evolutionMultiplier: 2.1984,
-    gravitasEvolutionMultiplier: 2.2,
-    dumplorerExtraMultiplier: 1.25,
+    evolutionMultiplier: 4.3968,
 } as const;
 
 export function effectiveBreedingFactor(monster: GeneratedMonster): number | null {
@@ -20,12 +18,8 @@ export function effectiveBreedingFactor(monster: GeneratedMonster): number | nul
         pvpBaseDamageELevel1: pvpDamage, pvpBaseHealthELevel1: pvpHealth } = monster;
     if (![damage, health, pvpDamage, pvpHealth].every((value) => typeof value === "number" && Number.isFinite(value) && value > 0)) return null;
     const normalizedPower = Math.sqrt((damage / pvpDamage!) * (health / pvpHealth!));
-    const evolution = monster.isEvolved
-        ? monster.id === "gravitas" ? BREEDING_MODEL.gravitasEvolutionMultiplier : BREEDING_MODEL.evolutionMultiplier
-        : 1;
-    // Gravitas's corrected PvP stats already account for its extra multiplier.
-    const special = monster.id === "dumplorer" ? BREEDING_MODEL.dumplorerExtraMultiplier : 1;
-    return normalizedPower * evolution * special;
+    const evolution = monster.isEvolved ? BREEDING_MODEL.evolutionMultiplier : 1;
+    return normalizedPower * evolution;
 }
 
 /** A relative comparison score, not a percentage. Never round before calculating odds. */

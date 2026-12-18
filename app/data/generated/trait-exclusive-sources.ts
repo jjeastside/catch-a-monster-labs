@@ -26,12 +26,20 @@ export const GENERATED_TRAIT_EXCLUSIVE_SOURCES: Record<string, { id: string; nam
     {
       "id": "corsairopus",
       "name": "Corsairopus"
+    },
+    {
+      "id": "rookshade",
+      "name": "Rookshade"
     }
   ],
   "scorch": [
     {
       "id": "stormhorn",
       "name": "Stormhorn"
+    },
+    {
+      "id": "tempestrum",
+      "name": "Tempestrum"
     }
   ],
   "rebirth": [
@@ -72,6 +80,10 @@ export const GENERATED_TRAIT_EXCLUSIVE_SOURCES: Record<string, { id: string; nam
     {
       "id": "veloros",
       "name": "Veloros"
+    },
+    {
+      "id": "seraphion",
+      "name": "Seraphion"
     }
   ],
   "vital-barrier": [

@@ -6,7 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import { GENERATED_MONSTERS } from "../data/generated/monsters";
 import { getSkill, getSkillDisplayName } from "../data/skills";
 import { assetPath } from "../lib/asset-path";
-import { calculateSkillTransfer, atLeastOneSuccess, displayTransferChance, transferPower } from "../lib/breeding-transfer";
+import { BREEDING_MODEL, calculateSkillTransfer, atLeastOneSuccess, displayTransferChance, transferPower } from "../lib/breeding-transfer";
 import { hasFixedBreeding } from "../lib/breeding-limits";
 import { PageHeading } from "./page-heading";
 import { TOOL_PAGE_CONTAINER } from "./tool-page-layout";
@@ -135,8 +135,8 @@ export function BreedingCalculator() {
                     <div className="flex justify-between gap-3"><span className="text-[#afc6dd]">Super Breed transfer</span><strong className="tabular-nums text-rose-300">{traitPercent(result.superChance)}</strong></div>
                 </div> : <p className="mt-3 text-sm text-amber-200">Missing valid PvE/PvP base-stat data. Transfer chance cannot be determined for this pair.</p>}
                 <div className="mt-4 rounded-lg border border-[#294761] bg-[#06182a] p-3 text-xs leading-relaxed text-[#a8c2dd]">
-                    <p>Base factor = √[(PvE Damage / PvP Damage) × (PvE Health / PvP Health)]. Evolved monsters receive a 2.1984× modifier (2.2× for Gravitas). Transfer Power = effective factor ^ (0.7 / ln(1.45)).</p>
-                    <p className="mt-2">Dumplorer and Gravitas receive an additional 1.25× modifier (2.748× and 2.75× total, respectively). These modifiers are empirical fits.</p>
+                    <p>Base factor = √[(PvE Damage / PvP Damage) × (PvE Health / PvP Health)]. All evolved monsters receive a {BREEDING_MODEL.evolutionMultiplier}× modifier, including Dumplorer and Gravitas. Transfer Power = effective factor ^ (0.7 / ln(1.45)).</p>
+                    <p className="mt-2">The evolution modifier is an empirical fit to the normalized December base stats; no extra species-specific factor is applied to Dumplorer or Gravitas.</p>
                     <p className="mt-2">Genesis % = min(25, 25 × exp(0.7) × donor Transfer Power / target Transfer Power). Super Breed doubles the full-precision Genesis percentage, up to 50%; displayed trait rates are truncated to two decimals.</p>
                 </div>
             </section>

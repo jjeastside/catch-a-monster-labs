@@ -13,8 +13,33 @@ export type Patch = {
 
 export const gamePatches: readonly Patch[] = [
     {
-        version: "Update 0.61",
+        version: "Update 0.62",
+        date: "December 18, 2026",
         label: "Latest",
+        sections: [
+            {
+                title: "Christmas Event Part 1",
+                changes: [
+                    "Christmas Event Part 1 is now live.",
+                    "The Christmas Boss has arrived.",
+                ],
+            },
+            {
+                title: "New Rift — Starfall Outpost",
+                changes: ["Starfall Outpost Rift 3 is now available, featuring Clockward and Frostag."],
+            },
+            {
+                title: "Admin Abuse",
+                changes: ["Admin Abuse will be held twice for different time zones."],
+            },
+            {
+                title: "Redeem Codes",
+                changes: ["clockward", "frostag", "gingolem", "xmasgift"],
+            },
+        ],
+    },
+    {
+        version: "Update 0.61",
         sections: [
             {
                 title: "Solarius & the Christmas Battle Pass",

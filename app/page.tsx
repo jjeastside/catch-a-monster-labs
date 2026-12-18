@@ -374,7 +374,7 @@ function TeamBuilderPreview() {
 
 function PatchPreview() {
     return (
-        <div className="mt-5 flex h-[174px] flex-col overflow-hidden rounded-xl border border-[#214a79] bg-[#081322] p-3 shadow-inner shadow-black/40">
+        <div className="mt-5 flex min-h-[174px] flex-col overflow-hidden rounded-xl border border-[#214a79] bg-[#081322] p-3 shadow-inner shadow-black/40">
             <div className="flex items-center justify-between gap-2">
                 <span className="rounded-md border border-[#3a559c] bg-[#1c3159] px-2 py-1 text-[10px] font-black text-[#b4d6ff]">
                     {latestGamePatch.version}
@@ -393,7 +393,7 @@ function PatchPreview() {
                 ))}
             </ul>
             {latestPatchCodes.length > 0 ? (
-                <div className="mt-auto flex items-center gap-2 border-t border-[#1d3859] pt-1.5 text-[9px]">
+                <div className="mt-auto flex flex-wrap items-center gap-x-2 gap-y-1 border-t border-[#1d3859] pt-1.5 text-[9px]">
                     <span className="font-bold text-[#a2b4cd]">Codes</span>
                     {latestPatchCodes.map((code) => (
                         <code key={code} className="rounded bg-[#172c3f] px-1.5 py-0.5 font-black text-[#ffd764]">{code}</code>
@@ -436,7 +436,7 @@ export default function HomePage() {
                             <Link href="/updates" className="mt-4 inline-flex max-w-full flex-wrap items-center gap-x-2 gap-y-1 rounded-full border border-[#367eb7]/70 bg-[#072344]/90 px-3 py-1.5 text-xs font-bold text-[#bfe5ff] shadow-lg shadow-black/30 transition hover:border-[#60c8ff] hover:bg-[#0b3157]">
                                 <span className="text-[#66d8ff]">Game {latestGamePatch.version}</span>
                                 <span aria-hidden="true" className="text-[#5e83a4]">•</span>
-                                <span>{latestGamePatchTitle} · Seraphion</span>
+                                <span>{latestGamePatchTitle}</span>
                                 <Icon name="arrow" className="size-3.5" />
                             </Link>
                             <h1 className="mt-4 max-w-[650px] text-[clamp(2.8rem,4.2vw,4.65rem)] font-black leading-[1.01] tracking-[-0.04em] text-white drop-shadow-[0_4px_18px_rgba(0,0,0,.7)]">
@@ -468,8 +468,8 @@ export default function HomePage() {
                     <div className="mx-auto grid w-full max-w-[1480px] gap-5 rounded-2xl border border-[#225681] bg-[linear-gradient(120deg,#0b2441,#07152a_70%)] p-5 shadow-[0_14px_35px_rgba(0,0,0,.25)] lg:p-6 xl:grid-cols-[minmax(0,.8fr)_minmax(0,1.35fr)] xl:items-center">
                         <div>
                             <p className="text-xs font-black uppercase tracking-[0.14em] text-[#66d3ff]">Latest game update</p>
-                            <h2 id="latest-update-title" className="mt-2 text-2xl font-black tracking-tight text-white sm:text-3xl">{latestGamePatch.version} · {latestGamePatchTitle}</h2>
-                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">Challenge Solarius at Starfall Outpost, evolve Thornewarden into Arborwarden, Emberwarden, or Rimewarden, and play the Christmas Battle Pass.</p>
+                            <h2 id="latest-update-title" className="mt-2 text-balance text-2xl font-black tracking-tight text-white sm:text-3xl">{latestGamePatch.version} · {latestGamePatchTitle}</h2>
+                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">Explore the new Rift at Starfall Outpost, challenge the Christmas Boss, and discover Clockward, Frostag, and Gingolem in Christmas Event Part 1.</p>
                             <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-[#bcd0e5]">
                                 <span className="font-bold">Redeem codes</span>
                                 {latestPatchCodes.map((code) => (
@@ -483,7 +483,7 @@ export default function HomePage() {
                         </div>
                         <section aria-labelledby="new-monsters-title">
                             <h3 id="new-monsters-title" className="text-base font-black text-white">New Monsters</h3>
-                            <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
+                            <div className="mt-3 grid grid-cols-2 gap-2 min-[380px]:grid-cols-3 sm:gap-3">
                                 {featuredMonsters.map(monster => (
                                     <Link key={monster.id} href={`/monster-database/${monster.id}`} className="min-w-0 rounded-xl border border-[#295379] bg-[#07172d]/90 p-2 text-center transition hover:border-[#60c8ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#60c8ff] sm:p-3">
                                         <div className="mx-auto grid aspect-square max-w-28 place-items-center overflow-hidden rounded-lg bg-[#102b43]">
