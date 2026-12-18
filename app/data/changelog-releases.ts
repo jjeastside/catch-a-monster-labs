@@ -8,9 +8,41 @@ export type ChangelogRelease = {
 
 export const releases: readonly ChangelogRelease[] = [
     {
+        version: "v1.0.50",
+        date: "December 18, 2026",
+        label: "Latest",
+        title: "Universal Breeding Evolution Multiplier",
+        changes: [
+            "Removed Dumplorer’s additional 1.25× modifier after Runegolem → Dumplorer matched 18.63% Normal and 37.26% Super Breed using the universal 4.3968× evolution modifier.",
+            "Verified evolved-to-evolved and non-evolved-to-non-evolved pairings; 21 of 22 measured rate displays match exactly, with one 0.01 percentage-point display discrepancy for Corsairopus → Gravitas.",
+            "Simplified the shared transfer-power model and formula explanations. Combat stats and other breeding settings remain unchanged.",
+        ],
+    },
+    {
+        version: "v1.0.49",
+        date: "December 18, 2026",
+        title: "Breeding Transfer Power Normalization Fix",
+        changes: [
+            "Corrected the universal breeding evolution multiplier to 4.3968× to account for the doubled evolved PvP base stats, including Gravitas.",
+            "Matched all 14 displayed Normal and Super Breed percentages across seven measured pairings. Updated the Pet Hatch and Breeding Calculator formula explanations.",
+            "Kept Dumplorer’s additional 1.25× modifier provisional pending a targeted in-game confirmation.",
+        ],
+    },
+    {
+        version: "v1.0.48",
+        date: "December 18, 2026",
+        title: "Update 0.62 · Christmas Event Part 1",
+        changes: [
+            "Added Clockward, Frostag, and Gingolem to the homepage, Monster Database, and New filter with their artwork, stats, skills, passives, and Index positions.",
+            "Updated Memory Chest 1 sources from the latest monster data; Twirly Bird is now obtainable through the Abyss Shop.",
+            "Updated exclusive trait sources for breeding: Rookshade (Fortify IV), Seraphion (Fragility — Burn/Poison Damage), and Tempestrum (Scorch).",
+            "Published the Christmas Event Part 1 patch notes and redeem codes clockward, frostag, gingolem, and xmasgift.",
+            "Flagged Pet Hatch trait-transfer estimates as under review pending updated probability data.",
+        ],
+    },
+    {
         version: "v1.0.47",
         date: "December 12, 2026",
-        label: "Latest",
         title: "Update 0.61 · Solarius & Thornewarden Evolutions",
         changes: [
             "Refreshed PvE and PvP base stats and Index positions. Added Solarius, Arborwarden, Emberwarden, and Rimewarden to the homepage and Monster Database.",
