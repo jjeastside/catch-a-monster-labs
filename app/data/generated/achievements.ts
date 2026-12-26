@@ -861,6 +861,32 @@ export const GENERATED_ACHIEVEMENTS: Achievement[] = [
     "description": "Complete Shroomvale and claim its Path of Progress reward."
   },
   {
+    "id": "pumpkin-mirage",
+    "category": "path-of-progress",
+    "order": 16,
+    "name": "Pumpkin Mirage",
+    "island": "Pumpkin Mirage",
+    "goalType": "Reward Claimed",
+    "goalAmount": null,
+    "rewardStat": "health",
+    "rewardPercent": 2,
+    "requiresPrevious": false,
+    "description": "Complete Pumpkin Mirage and claim its Path of Progress reward."
+  },
+  {
+    "id": "starfall-outpost",
+    "category": "path-of-progress",
+    "order": 17,
+    "name": "Starfall Outpost",
+    "island": "Starfall Outpost",
+    "goalType": "Reward Claimed",
+    "goalAmount": null,
+    "rewardStat": "health",
+    "rewardPercent": 2,
+    "requiresPrevious": false,
+    "description": "Complete all three Starfall Outpost objectives and claim the group reward for +2% HP."
+  },
+  {
     "id": "duneveil-isle-pet-quest",
     "category": "pet-quest",
     "order": 1,

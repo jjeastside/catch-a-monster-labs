@@ -10,6 +10,7 @@ import {
 } from "../../data/skills";
 import { calculateSkillAttributeEffects } from "./attributes";
 import { calculateCombatDamage } from "./combat";
+import { getPassiveEffectTotals } from "./passive-effects";
 import { getMutationCooldownMultiplier } from "./mutations";
 import {
   getTraitDamageMultiplier,
@@ -81,6 +82,7 @@ export function calculateSkillSummary(
     critMultiplier: stats.critMultiplier,
     combatContext: build.combatContext,
     targetIsBoss: build.targetIsBoss,
+    targetStatused: build.targetStatused,
     currentHpPercent: build.currentHpPercent,
     passives: effectivePassives,
   });
@@ -100,7 +102,11 @@ export function calculateSkillSummary(
   ) * getSkillExpectedProcMultiplier(skill);
 
   const damaging = skill.damageInstances.length > 0;
-  const healingMultiplier = 1 + (attributeEffects.healEffectiveness + getTraitEffectValue(build.traitId, "healingEffectiveness")) / 100;
+  const traitHealing = getTraitEffectValue(build.traitId, "healingEffectiveness");
+  const healingMultiplier = 1 + (attributeEffects.healEffectiveness + traitHealing) / 100;
+  // Combine life steal sources once, then apply Grace to the resulting healing.
+  const passiveLifeSteal = getPassiveEffectTotals(effectivePassives, build).lifeSteal;
+  const lifeStealPercent = damaging ? (attributeEffects.lifeSteal + passiveLifeSteal) * (1 + traitHealing / 100) : 0;
   // Damage/Health scaling is the caster's raw stat, without skill-damage or
   // crit multipliers. Target Max-HP restoration stays percentage-based when
   // the healed ally's HP is unknown, matching Calculator Results.
@@ -117,6 +123,9 @@ export function calculateSkillSummary(
     normalDamage: damaging ? combatDamage.normalDamage : null,
     criticalDamage: damaging ? combatDamage.criticalDamage : null,
     cooldown: displayedCooldown,
+    lifeStealPercent,
+    normalLifeSteal: combatDamage.normalDamage * lifeStealPercent / 100,
+    criticalLifeSteal: combatDamage.criticalDamage * lifeStealPercent / 100,
     healingAmount,
     healingPerSecond: healingAmount != null && displayedCooldown != null && displayedCooldown > 0 ? healingAmount / displayedCooldown : null,
     dps:

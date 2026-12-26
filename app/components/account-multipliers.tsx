@@ -46,6 +46,9 @@ function formatBonusPercent(percent: number): string {
 }
 
 function achievementGoal(achievement: Achievement): string {
+    if (achievement.category === "path-of-progress" && achievement.island === achievement.name) {
+        return achievement.description;
+    }
     if (achievement.goalAmount !== null) {
         return `${achievement.goalType}: ${achievement.goalAmount.toLocaleString()}`;
     }

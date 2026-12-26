@@ -6,6 +6,11 @@ export type PassiveDefinition = {
 };
 
 export const PASSIVE_DEFINITIONS: Record<Passive, PassiveDefinition> = {
+    crimsonSiphon: {
+        id: "crimsonSiphon",
+        name: "Crimson Siphon",
+    },
+
     vitalSurge: {
         id: "vitalSurge",
         name: "Vital Surge",
@@ -111,6 +116,7 @@ export const PASSIVE_DEFINITIONS: Record<Passive, PassiveDefinition> = {
 
 const TEAM_EXCLUDED_PASSIVE_IDS = new Set<Passive>([
     // Self-only passives: these belong only to the monster that owns them.
+    "crimsonSiphon",
     "lastBlessing",
     "dragonsCurse",
     "hardCarapace",
@@ -172,6 +178,7 @@ export function getPassiveImagePath(
     passive: MonsterPassive,
 ): string | null {
     const files: Partial<Record<Passive, string>> = {
+        crimsonSiphon: "crimson-siphon.png",
         vitalSurge: "vital-surge.png",
 
         criticalChance: "critical-damage.png",

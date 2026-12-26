@@ -8,9 +8,21 @@ export type ChangelogRelease = {
 
 export const releases: readonly ChangelogRelease[] = [
     {
+        version: "v1.0.51",
+        date: "December 26, 2026",
+        label: "Latest",
+        title: "Update 0.63 · Christmas Event Part 2",
+        changes: [
+            "Added Starfall Outpost and the missing Pumpkin Mirage reward to Path of Progress. Each grants +2% HP, bringing the total to +34% HP for all 17 islands.",
+            "Added Snowboxer, Starbelle, Santayeti, and Vampbloom to the Monster Database and Index Tracker. The three Ice monsters can pass on Fortify IV.",
+            "Vampbloom’s Crimson Siphon restores 25% of damage dealt as HP. Enable Target is Burning or Poisoned to apply its +40% damage bonus.",
+            "Shared builds now keep all Path of Progress and Pet Quest selections, including the latest rewards.",
+            "Added patch notes for the new dungeon, Veloros evolution, Christmas Event Part 2, and the xmas1 and xmas2 codes.",
+        ],
+    },
+    {
         version: "v1.0.50",
         date: "December 18, 2026",
-        label: "Latest",
         title: "Universal Breeding Evolution Multiplier",
         changes: [
             "Removed Dumplorer’s additional 1.25× modifier after Runegolem → Dumplorer matched 18.63% Normal and 37.26% Super Breed using the universal 4.3968× evolution modifier.",

@@ -84,7 +84,8 @@ const patchPreviewHighlights = latestGamePatch.sections
     .flatMap((section) => section.changes)
     .slice(0, 4);
 const latestPatchCodes = latestGamePatch.sections
-    .find((section) => /code/i.test(section.title))?.changes ?? [];
+    .filter((section) => /code/i.test(section.title))
+    .flatMap((section) => section.changes);
 
 const featureCards = [
     {
@@ -469,7 +470,7 @@ export default function HomePage() {
                         <div>
                             <p className="text-xs font-black uppercase tracking-[0.14em] text-[#66d3ff]">Latest game update</p>
                             <h2 id="latest-update-title" className="mt-2 text-balance text-2xl font-black tracking-tight text-white sm:text-3xl">{latestGamePatch.version} · {latestGamePatchTitle}</h2>
-                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">Explore the new Rift at Starfall Outpost, challenge the Christmas Boss, and discover Clockward, Frostag, and Gingolem in Christmas Event Part 1.</p>
+                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">Explore Snowman’s Workshop, evolve Veloros into Vampbloom, and claim the Starfall Outpost group reward for +2% HP. Select it under Account Multipliers → Path of Progress after you claim it.</p>
                             <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-[#bcd0e5]">
                                 <span className="font-bold">Redeem codes</span>
                                 {latestPatchCodes.map((code) => (
@@ -483,7 +484,7 @@ export default function HomePage() {
                         </div>
                         <section aria-labelledby="new-monsters-title">
                             <h3 id="new-monsters-title" className="text-base font-black text-white">New Monsters</h3>
-                            <div className="mt-3 grid grid-cols-2 gap-2 min-[380px]:grid-cols-3 sm:gap-3">
+                            <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
                                 {featuredMonsters.map(monster => (
                                     <Link key={monster.id} href={`/monster-database/${monster.id}`} className="min-w-0 rounded-xl border border-[#295379] bg-[#07172d]/90 p-2 text-center transition hover:border-[#60c8ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#60c8ff] sm:p-3">
                                         <div className="mx-auto grid aspect-square max-w-28 place-items-center overflow-hidden rounded-lg bg-[#102b43]">

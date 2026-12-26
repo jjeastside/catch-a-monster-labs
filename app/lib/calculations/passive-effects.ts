@@ -7,6 +7,7 @@ import type {
 export type PassiveCalculationContext = {
     combatContext?: CombatContext;
     targetIsBoss?: boolean;
+    targetStatused?: boolean;
     currentHpPercent?: number;
 };
 
@@ -26,6 +27,8 @@ export type PassiveEffectTotals = {
     coinGain: number;
     xpGain: number;
     rankLuck: number;
+    lifeSteal: number;
+    statusDamage: number;
     healthRestore: number;
     mutationRate: number;
     stunImmunity: boolean;
@@ -47,6 +50,8 @@ export const DEFAULT_PASSIVE_EFFECT_TOTALS: PassiveEffectTotals = {
     coinGain: 0,
     xpGain: 0,
     rankLuck: 0,
+    lifeSteal: 0,
+    statusDamage: 0,
     healthRestore: 0,
     mutationRate: 0,
     stunImmunity: false,
@@ -66,7 +71,7 @@ export function getPassiveEffectTotals(
         }
 
         for (const effect of passive.effects) {
-            if (!effectMatchesCombatConditions(effect.stat, context.combatContext ?? "standard", context.targetIsBoss ?? false)) {
+            if (!effectMatchesCombatConditions(effect.stat, context)) {
                 continue;
             }
             applyPassiveEffect(totals, effect.stat, effect.value);
@@ -106,9 +111,9 @@ function passiveConditionMatches(passive: MonsterPassive, currentHpPercent: numb
 
 function effectMatchesCombatConditions(
     stat: PassiveEffectStat,
-    context: CombatContext,
-    targetIsBoss: boolean,
+    { combatContext = "standard", targetIsBoss = false, targetStatused = false }: PassiveCalculationContext,
 ): boolean {
+    if (stat === "statusDamage") return targetStatused;
     if (stat === "bossDamage" || stat === "bossIncomingDamage") {
         return targetIsBoss;
     }
@@ -122,7 +127,7 @@ function effectMatchesCombatConditions(
         dungeonIncomingDamage: "dungeon",
     };
 
-    return requiredContext[stat] === undefined || requiredContext[stat] === context;
+    return requiredContext[stat] === undefined || requiredContext[stat] === combatContext;
 }
 
 export function getPassiveDamageMultipliers(
@@ -132,6 +137,7 @@ export function getPassiveDamageMultipliers(
     const active: Array<{ passive: MonsterPassive; stat: PassiveEffectStat; multiplier: number }> = [];
     const damageStats = new Set<PassiveEffectStat>([
         "damage",
+        "statusDamage",
         "bossDamage",
         "spireDamage",
         "riftDamage",
@@ -143,7 +149,7 @@ export function getPassiveDamageMultipliers(
 
         for (const effect of passive.effects) {
             if (!damageStats.has(effect.stat) || typeof effect.value !== "number") continue;
-            if (!effectMatchesCombatConditions(effect.stat, context.combatContext ?? "standard", context.targetIsBoss ?? false)) continue;
+            if (!effectMatchesCombatConditions(effect.stat, context)) continue;
 
             active.push({ passive, stat: effect.stat, multiplier: 1 + effect.value / 100 });
         }

@@ -30,6 +30,18 @@ export const GENERATED_TRAIT_EXCLUSIVE_SOURCES: Record<string, { id: string; nam
     {
       "id": "rookshade",
       "name": "Rookshade"
+    },
+    {
+      "id": "snowboxer",
+      "name": "Snowboxer"
+    },
+    {
+      "id": "starbelle",
+      "name": "Starbelle"
+    },
+    {
+      "id": "santayeti",
+      "name": "Santayeti"
     }
   ],
   "scorch": [

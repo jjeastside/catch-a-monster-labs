@@ -12,6 +12,7 @@ export type Mutation =
     | "fairy"
     | "fairy-x";
 export type Passive =
+    | "crimsonSiphon"
     | "vitalSurge"
     | "criticalChance"
     | "criticalDamage"
@@ -35,6 +36,8 @@ export type Passive =
     | "mutationCatalyst";
 
 export type PassiveEffectStat =
+    | "lifeSteal"
+    | "statusDamage"
     | "damage"
     | "incomingDamage"
     | "critChance"

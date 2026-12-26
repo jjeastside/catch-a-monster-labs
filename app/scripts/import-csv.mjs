@@ -116,6 +116,7 @@ function splitPipeLine(line, maximumFields, context) {
 }
 
 const passiveIdsByName = {
+    "Crimson Siphon": "crimsonSiphon",
     "Vital Surge": "vitalSurge",
     "Critical Chance": "criticalChance",
     "Critical Damage": "criticalDamage",
@@ -548,6 +549,16 @@ function parseSkillStatusEffects(notes) {
 }
 
 const passiveEffects = {
+    crimsonSiphon: (healing, damage) => {
+        if (healing <= 0 || damage == null || damage <= 0) {
+            throw new Error("Crimson Siphon requires life steal and conditional damage percentages.");
+        }
+        return [
+            { stat: "lifeSteal", value: healing },
+            { stat: "statusDamage", value: damage },
+        ];
+    },
+
     fortuneSpirit: (a) => [
         { stat: "coinGain", value: a },
     ],

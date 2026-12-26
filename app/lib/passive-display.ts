@@ -17,6 +17,7 @@ export function getPassiveUiName(passive: MonsterPassive): string {
     }
 
     const names: Partial<Record<MonsterPassive["id"], string>> = {
+        crimsonSiphon: "Crimson Siphon",
         vitalSurge: "Vital Surge",
         criticalChance: "Critical Chance",
         criticalDamage: "Critical Damage",
@@ -87,6 +88,10 @@ export function formatPassiveEffectDescription(
             return `Increases XP gained by ${amount}%`;
         case "rankLuck":
             return `Increases Rank Luck by ${amount}%`;
+        case "lifeSteal":
+            return `Restores HP equal to ${amount}% of damage dealt`;
+        case "statusDamage":
+            return `Deals ${amount}% more damage to burning or poisoned enemies`;
         case "healthRestore":
             return `Restores ${amount}% Health`;
         case "mutationRate":
@@ -99,6 +104,10 @@ export function formatPassiveEffectDescription(
 export function getPassiveConditionDescription(
     passive: MonsterPassive,
 ): string | null {
+    if (passive.id === "crimsonSiphon") {
+        return "Healing always active · Damage requires burn or poison";
+    }
+
     if (passive.id === "vitalSurge" && typeof passive.condition === "number") {
         return `Active while above ${passive.condition}% HP`;
     }

@@ -87,6 +87,11 @@ const ACHIEVEMENT_SHARE_IDS = [
     "strive-for-perfection",
     "splash-isle",
     "coilwork-city",
+    "shroomvale",
+    "shroomvale-pet-quest",
+    "pumpkin-mirage-pet-quest",
+    "pumpkin-mirage",
+    "starfall-outpost",
 ] as const;
 
 const ACHIEVEMENT_MASK_ALPHABET = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_";

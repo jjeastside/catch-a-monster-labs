@@ -61,7 +61,8 @@ export function getMonsterComparisonStats(
 
     const passiveDamageBonus = includedPassiveEffects.reduce(
         (total, effect) =>
-            effect.stat === "damage" && typeof effect.value === "number"
+            (effect.stat === "damage" || (passiveMode === "conditional" && effect.stat === "statusDamage")) &&
+            typeof effect.value === "number"
                 ? total + effect.value
                 : total,
         0,

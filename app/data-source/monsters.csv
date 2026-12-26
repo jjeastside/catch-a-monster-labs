@@ -361,19 +361,24 @@ Tempestrum,Secret,Electric,45167000,246570000,970920,10600400,0,Stormhorn,Standa
 Seraphion,Secret,Light,33483000,358280000,693500,14840600,0,Celestian,Standard,Ex-Soul Slash,Holy Aura (Luminara),,Critical Damage | 75,Evolution | Celestian Evolution |  | Current |  | Evolves from Celestian.,275
 Arborwarden,Secret,Ground,19424000,831350000,433430,37101000,0,Thornewarden,Standard,Titan Slam,Gravel Whirlwind,,Spire Guard | 40,Evolution | Thornewarden Evolution |  | Current |  | Evolves from Thornewarden.,276
 Void Noctane,Void,Common,2227000,12158000,485420,5300300,0,,Standard,Air Bullet,Wind Disc,,Fortune Spirit | 35,"Event | Void Jars | Void Event 2025 | Legacy
-Chest | Memory Chest 2 | Abyss Shop | Current",277
-Void Dustwing,Void,Ground,1778100,19029000,346750,7420300,0,,Standard,Barrier,Gravel Scatter Shot,,Mentor Spirit | 35,"Event | Void Jars | Void Event 2025 | Legacy
-Chest | Memory Chest 2 | Abyss Shop | Current",278
-Void Lunavox,Void,Common,687740,66232000,115583,22261000,0,,Standard,Barrier,Lunar Taunt,Lunar Heal,,"Event | Void Jars | Void Event 2025 | Legacy
-Chest | Memory Chest 2 | Abyss Shop | Current",279
-Void Iceplate,Void,Ice,1482000,35672000,231170,11131000,0,,Standard,Ice Road,Ex Iceball,,Capturer's Boon | 25,"Event | Void Jars | Void Event 2025 | Legacy
-Chest | Memory Chest 2 | Abyss Shop | Current",280
-Void Scythewing,Void,Ground,2484000,26585000,346740,7420300,0,,Standard,GaleMoon Blade,Crimson Burst,Barrier,,"Event | Void Jars | Void Event 2025 | Legacy
 Chest | Memory Chest 2 | Abyss Shop | Current",281
-Void Shadecloak,Void,Common,1057070,11311000,346740,7420300,0,,Standard,Barrier,Soul Reap Chain,,,Egg | Void Purple Egg | Blossom Haven | Current,282
+Void Dustwing,Void,Ground,1778100,19029000,346750,7420300,0,,Standard,Barrier,Gravel Scatter Shot,,Mentor Spirit | 35,"Event | Void Jars | Void Event 2025 | Legacy
+Chest | Memory Chest 2 | Abyss Shop | Current",282
+Void Lunavox,Void,Common,687740,66232000,115583,22261000,0,,Standard,Barrier,Lunar Taunt,Lunar Heal,,"Event | Void Jars | Void Event 2025 | Legacy
+Chest | Memory Chest 2 | Abyss Shop | Current",283
+Void Iceplate,Void,Ice,1482000,35672000,231170,11131000,0,,Standard,Ice Road,Ex Iceball,,Capturer's Boon | 25,"Event | Void Jars | Void Event 2025 | Legacy
+Chest | Memory Chest 2 | Abyss Shop | Current",284
+Void Scythewing,Void,Ground,2484000,26585000,346740,7420300,0,,Standard,GaleMoon Blade,Crimson Burst,Barrier,,"Event | Void Jars | Void Event 2025 | Legacy
+Chest | Memory Chest 2 | Abyss Shop | Current",285
+Void Shadecloak,Void,Common,1057070,11311000,346740,7420300,0,,Standard,Barrier,Soul Reap Chain,,,Egg | Void Purple Egg | Blossom Haven | Current,286
 Void Strum Bones,Void,Common,2090000,89450000,173370,14843000,10,,Standard,Demonic Lullaby,Healing Pulse,,"Mentor Spirit | 35
-Fortune Spirit | 35",Island Special Spawn | Special Spawn | Specter Shallows | Current,283
-Void Nightveil,Void,Dark,3350000,18300000,970840,10600600,15,Void Shadecloak,Standard,The Ring,Soul Reap Chain,,Trial Power | 60,Evolution | Void Shadecloak Evolution |  | Current |  | Evolves from Void Shadecloak.,284
+Fortune Spirit | 35",Island Special Spawn | Special Spawn | Specter Shallows | Current,287
+Void Nightveil,Void,Dark,3350000,18300000,970840,10600600,15,Void Shadecloak,Standard,The Ring,Soul Reap Chain,,Trial Power | 60,Evolution | Void Shadecloak Evolution |  | Current |  | Evolves from Void Shadecloak.,288
 Void Scareaper,Void,Dark,1741000,167690000,115583,22261000,0,,Standard,Fear Taunt,Reaper's Crescents,,Capturer's Boon | 25,"Egg | Scareaper's Egg | Specter Shallows | Current
-Chest | Memory Chest 1 | Abyss Shop | Current",285
-Icearia,Mythical,Ice,880854,13570492,288990,8904400,10,,Standard,Icicle Prison,Frosty Dart,,,Contest | Art Contest |  | Unavailable,286
+Chest | Memory Chest 1 | Abyss Shop | Current",289
+Icearia,Mythical,Ice,880854,13570492,288990,8904400,10,,Standard,Icicle Prison,Frosty Dart,,,Contest | Art Contest |  | Unavailable,290
+Snowboxer,Secret,Ice,45655000,1954000000,216710,18550000,15,,Standard,Glacial Wall,Glacial Smash,,Dungeon Guard | 35,Egg | Snowboxer's Egg | Cinderclaw Castle | Current |  | Snowman's Workshop (Christmas Event 2026),277
+Starbelle,Secret,Ice,94768000,1014000000,756780,16195000,0,,Standard,Holy Aura (Djinn Lampyr),The Ring,,Mutation Catalyst | 25,Egg | Evergreen Star Egg | Christmas Event 2026 | Current,278
+Santayeti,Secret,Ice,94768000,1014000000,756780,16195000,0,,Standard,Ex Ice Surge,Icicle Prison,,Trial Power | 60,Egg | Evergreen Star Egg | Christmas Event 2026 | Current,279
+Vampbloom,Secret,Dark,54087000,401900000,1040200,15458000,0,Veloros,Standard,Crimson Burst,Soul Reap Chain (Scareharvest),,"Crimson Siphon | 25 | 40
+Critical Chance | 35",Evolution | Veloros Evolution |  | Current |  | Evolves from Veloros.,280

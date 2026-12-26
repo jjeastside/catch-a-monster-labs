@@ -22,6 +22,7 @@ export function getTeamCombatOptions(builds: Build[]) {
       vulnerabilityPercentages.add(vulnerability * (1 + getTraitEffectValue(build.traitId, "vulnerabilityEffectiveness") / 100));
     }
     hasStatusCondition ||= !!getTrait(build.traitId)?.effects.some(effect => effect.condition === "targetStatused")
+      || !!monster.passives?.some(passive => passive.effects.some(effect => effect.stat === "statusDamage"))
       || monster.skillIds.some(id => getSkill(id)?.statusEffects?.some(effect => effect.type === "burn" || effect.type === "poison"));
     hasBossCondition ||= !!monster.passives?.some(passive => passive.effects.some(effect => effect.stat === "bossDamage" || effect.stat === "bossIncomingDamage"));
   }
