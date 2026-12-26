@@ -711,6 +711,8 @@ const passiveEffectLabels: Record<PassiveEffectStat, string> = {
     coinGain: "Coins",
     xpGain: "XP",
     rankLuck: "Rank Luck",
+    lifeSteal: "Life Steal",
+    statusDamage: "Damage vs. Burning or Poisoned Targets",
     healthRestore: "Health Restore",
     mutationRate: "Mutation Rate",
     stunImmunity: "Stun Immunity",
@@ -728,6 +730,14 @@ function getPassiveActivation(
     passive: MonsterPassive,
     build: Build,
 ): { active: boolean; label: string } {
+    if (passive.id === "crimsonSiphon") {
+        return {
+            active: true,
+            label: build.targetStatused
+                ? "Life Steal and bonus damage active"
+                : "Life Steal active · Bonus damage requires burn or poison",
+        };
+    }
     if (
         passive.id === "vitalSurge" &&
         typeof passive.condition === "number"
@@ -1229,13 +1239,13 @@ function SkillDamagePanel({
     const effectiveMonsterVulnerability = monsterVulnerability * (1 + getTraitEffectValue(build.traitId, "vulnerabilityEffectiveness") / 100);
     const vulnerabilityMultiplier = build.vulnerabilityActive ? 1 + effectiveActiveVulnerability / 100 : 1;
     const notes = skill.notes?.toLowerCase() ?? "";
-    const dragonRemainsLifeSiphonActive =
-        build.weaponId === "dragon-remains-staff" && isDamagingSkill;
+    const skillSummary = calculateSkillSummary(monster, skill, stats, build, effectivePassives);
+    const effectiveLifeSteal = skillSummary.lifeStealPercent;
     const skillHasHealing =
         (skill.statusEffects ?? []).some((effect) => effect.type === "healing") ||
         getDamageHealingPercent(skill.notes) !== null ||
         getHealthHealingPercent(skill.notes) !== null ||
-        dragonRemainsLifeSiphonActive;
+        effectiveLifeSteal > 0;
     const skillHasCooldown = skill.cooldown !== null && skill.cooldown > 0;
     const appliesAttackReduction =
         (skill.statusEffects ?? []).some((effect) => effect.type === "damageDecrease") ||
@@ -1288,7 +1298,6 @@ function SkillDamagePanel({
                 ? { color: hastenCooldownColor }
                 : { color: "#e3e8f1" };
 
-    const skillSummary = calculateSkillSummary(monster, skill, stats, build, effectivePassives);
     const combatDamage = skillSummary.combatDamage;
     const monsterDamageIncrease = getMonsterDamageIncrease(monster.skillIds);
     const damageIncreaseCombatDamage = isDamagingSkill && monsterDamageIncrease > 0
@@ -1305,6 +1314,7 @@ function SkillDamagePanel({
             critMultiplier: stats.critMultiplier,
             combatContext: build.combatContext,
             targetIsBoss: build.targetIsBoss,
+            targetStatused: build.targetStatused,
             currentHpPercent: build.currentHpPercent,
             passives: effectivePassives,
         })
@@ -1323,6 +1333,7 @@ function SkillDamagePanel({
             critMultiplier: stats.critMultiplier,
             combatContext: build.combatContext,
             targetIsBoss: build.targetIsBoss,
+            targetStatused: build.targetStatused,
             currentHpPercent: build.currentHpPercent,
             passives: effectivePassives,
         })
@@ -1349,6 +1360,7 @@ function SkillDamagePanel({
             critMultiplier: stats.critMultiplier,
             combatContext: build.combatContext,
             targetIsBoss: build.targetIsBoss,
+            targetStatused: build.targetStatused,
             currentHpPercent: build.currentHpPercent,
             passives: effectivePassives,
         });
@@ -1358,9 +1370,6 @@ function SkillDamagePanel({
     const traitHealingEffectiveness = getTraitEffectValue(build.traitId, "healingEffectiveness");
     const totalHealingEffectiveness = attributeEffects.healEffectiveness + traitHealingEffectiveness;
     const healingEffectivenessMultiplier = 1 + totalHealingEffectiveness / 100;
-    // Grace increases Life Siphon healing by its +30% healing effectiveness,
-    // turning the base 10% Life Siphon into 13% while Grace is equipped.
-    const effectiveLifeSteal = attributeEffects.lifeSteal * (1 + traitHealingEffectiveness / 100);
     // Damage-based healing scales from the monster's base Damage stat,
     // not the skill's post-multiplier damage result.
     const healingDamageBase = stats.damage;
@@ -1374,8 +1383,8 @@ function SkillDamagePanel({
     const healingAmount = hasCalculatedHealing
         ? (damageHealingAmount + healthHealingAmount) * healingEffectivenessMultiplier
         : null;
-    const lifeStealAmount = combatDamage.normalDamage * (effectiveLifeSteal / 100);
-    const criticalLifeStealAmount = combatDamage.criticalDamage * (effectiveLifeSteal / 100);
+    const lifeStealAmount = skillSummary.normalLifeSteal;
+    const criticalLifeStealAmount = skillSummary.criticalLifeSteal;
 
     const damagePassiveDetails = combatDamage.activePassiveEffects.map((effect) => ({
         name: PASSIVE_DEFINITIONS[effect.name].name,
@@ -2234,7 +2243,7 @@ function SkillDamagePanel({
                                             <p className="text-sm font-bold text-[#e7edf8]">Per-Hit Breakdown</p>
                                             <p className="text-[11px] text-[#8e9db4]">
                                                 {effectiveLifeSteal > 0
-                                                    ? `Damage and Life Siphon healing per hit at ${formatNumber(effectiveLifeSteal)}%`
+                                                    ? `Damage and Life Steal healing per hit at ${formatNumber(effectiveLifeSteal)}%`
                                                     : skill.damageInstances.length === 1
                                                         ? `${totalHits} identical hits at ${formatNumber(skill.damageInstances[0].multiplier * 100)}% of Attack each`
                                                         : `${totalHits} hits with different Attack multipliers`}
@@ -2276,6 +2285,7 @@ function SkillDamagePanel({
                                                         critMultiplier: stats.critMultiplier,
                                                         combatContext: build.combatContext,
                                                         targetIsBoss: build.targetIsBoss,
+                                                        targetStatused: build.targetStatused,
                                                         currentHpPercent: build.currentHpPercent,
                                                         passives: effectivePassives,
                                                     });

@@ -54,6 +54,7 @@ export function getDatabaseStats(monster: GeneratedMonster, evolutionPercent: nu
     const build: Build = {
         ...createDefaultBuild({ monsterId: monster.id }),
         combatMode,
+        targetStatused: passiveMode === "conditional",
         evolutionPercent: monster.isEvolved ? evolutionPercent : 100,
         healthGeneticPotential: hasFixedBreeding(monster.id) ? 6 : options.maxStats ? 60 : 0,
         damageGeneticPotential: hasFixedBreeding(monster.id) ? 6 : options.maxStats ? 60 : 0,
@@ -73,7 +74,7 @@ export function getDatabaseStats(monster: GeneratedMonster, evolutionPercent: nu
         DATABASE_TEAM_PASSIVES.filter(passive => options.teamPassives?.includes(passive.id)));
     const stats = calculateStats(getMonsterStatData(monster.id), build, passives);
     if (!stats) return { damage: NaN, health: NaN, dps: NaN, expectedCritMultiplier: NaN };
-    const damage = calculateCombatDamage({ monster, baseDamage: stats.damage, critMultiplier: stats.critMultiplier, passives }).normalDamage;
+    const damage = calculateCombatDamage({ monster, baseDamage: stats.damage, critMultiplier: stats.critMultiplier, targetStatused: build.targetStatused, passives }).normalDamage;
     const dps = monster.skillIds.reduce((total, id) => {
         const skill = getSkill(id);
         return total + (skill ? calculateSkillSummary(monster, skill, stats, build, passives).dps ?? 0 : 0);

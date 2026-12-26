@@ -19,8 +19,22 @@ describe("Explore New Monsters URL", () => {
         expect(getDatabaseSourceFilter("?source=Egg")).toBe("All");
         expect(getDatabaseSourceFilter("?source=New")).toBe("New");
     });
-    it("features the three Mythical Ice monsters for Update 0.62", () => {
-        const result = GENERATED_MONSTERS.filter(monster => isNewMonster(monster.id));
+    it("features all four Update 0.63 monsters with artwork and valid skills", () => {
+        const latest = GENERATED_MONSTERS.filter(monster => isNewMonster(monster.id));
+        expect(latest.map(monster => monster.id).sort()).toEqual(["santayeti", "snowboxer", "starbelle", "vampbloom"]);
+        for (const monster of latest) {
+            expect(monster.rarity).toBe("Secret");
+            expect(existsSync("public" + monster.image)).toBe(true);
+            expect(monster.skillIds).toHaveLength(2);
+            for (const id of monster.skillIds) expect(getSkill(id)).toBeTruthy();
+            if (monster.element === "Ice") {
+                expect(getBreedingTraits(monster.id).map(trait => trait.id)).toContain("fortify-4");
+            }
+        }
+    });
+    it("preserves the three Mythical Ice monsters for Update 0.62", () => {
+        const result = GENERATED_MONSTERS.filter(monster => ["clockward", "frostag", "gingolem"].includes(monster.id));
+        expect(result.some(monster => isNewMonster(monster.id))).toBe(false);
         expect(result.map(monster => monster.id).sort()).toEqual(["clockward", "frostag", "gingolem"]);
         for (const id of ["solarius", "arborwarden", "emberwarden", "rimewarden", "seraphion"]) {
             expect(isNewMonster(id)).toBe(false);
@@ -53,12 +67,15 @@ describe("Explore New Monsters URL", () => {
             });
         }
     });
-    it("publishes the Christmas Event Part 1 patch and four codes", () => {
-        expect(gamePatches[0]).toMatchObject({ version: "Update 0.62", label: "Latest" });
-        expect(gamePatches[0].sections.find(section => section.title === "Redeem Codes")?.changes)
+    it("publishes Christmas Event Part 2 and retains the Part 1 codes", () => {
+        const latest = gamePatches[0];
+        expect(latest).toMatchObject({ version: "Update 0.63", label: "Latest" });
+        expect(latest.sections.find(section => section.title === "Redeem Codes")?.changes).toEqual(["xmas1", "xmas2"]);
+        const previous = gamePatches.find(patch => patch.version === "Update 0.62");
+        expect(previous?.sections.find(section => section.title === "Redeem Codes")?.changes)
             .toEqual(["clockward", "frostag", "gingolem", "xmasgift"]);
         expect(gamePatches.filter(patch => patch.label === "Latest")).toHaveLength(1);
-        expect(releases[0]).toMatchObject({ version: "v1.0.50", label: "Latest" });
+        expect(releases[0]).toMatchObject({ version: "v1.0.51", label: "Latest" });
         expect(releases.some(release => release.version === "v1.0.48")).toBe(true);
         expect(releases.filter(release => release.label === "Latest")).toHaveLength(1);
     });

@@ -9022,7 +9022,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
         ]
       }
     ],
-    "hasEvolution": false,
+    "hasEvolution": true,
     "baseDamageELevel1": 23883000,
     "baseHealthELevel1": 177470000,
     "pvpBaseDamageELevel1": 416100,
@@ -9665,7 +9665,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 5300300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 277
+    "indexPosition": 281
   },
   {
     "id": "void-dustwing",
@@ -9712,7 +9712,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 278
+    "indexPosition": 282
   },
   {
     "id": "void-lunavox",
@@ -9747,7 +9747,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22261000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 279
+    "indexPosition": 283
   },
   {
     "id": "void-iceplate",
@@ -9794,7 +9794,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 11131000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 280
+    "indexPosition": 284
   },
   {
     "id": "void-scythewing",
@@ -9829,7 +9829,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 281
+    "indexPosition": 285
   },
   {
     "id": "void-shadecloak",
@@ -9857,7 +9857,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 7420300,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 282
+    "indexPosition": 286
   },
   {
     "id": "void-strum-bones",
@@ -9910,7 +9910,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 14843000,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 283
+    "indexPosition": 287
   },
   {
     "id": "void-nightveil",
@@ -9953,7 +9953,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 10600600,
     "baseCritChance": 15,
     "growthType": "standard",
-    "indexPosition": 284
+    "indexPosition": 288
   },
   {
     "id": "void-scareaper",
@@ -10000,7 +10000,7 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 22261000,
     "baseCritChance": 0,
     "growthType": "standard",
-    "indexPosition": 285
+    "indexPosition": 289
   },
   {
     "id": "icearia",
@@ -10027,6 +10027,190 @@ export const GENERATED_MONSTERS: GeneratedMonster[] = [
     "pvpBaseHealthELevel1": 8904400,
     "baseCritChance": 10,
     "growthType": "standard",
-    "indexPosition": 286
+    "indexPosition": 290
+  },
+  {
+    "id": "snowboxer",
+    "name": "Snowboxer",
+    "image": "/monster-artwork/snowboxer.png",
+    "element": "Ice",
+    "rarity": "Secret",
+    "sources": [
+      {
+        "type": "Egg",
+        "name": "Snowboxer's Egg",
+        "location": "Cinderclaw Castle",
+        "status": "Current",
+        "notes": "Snowman's Workshop (Christmas Event 2026)"
+      }
+    ],
+    "skillIds": [
+      "glacial-wall",
+      "glacial-smash"
+    ],
+    "passives": [
+      {
+        "id": "dungeonGuard",
+        "effects": [
+          {
+            "stat": "dungeonIncomingDamage",
+            "value": -35
+          }
+        ],
+        "values": [
+          35
+        ]
+      }
+    ],
+    "hasEvolution": false,
+    "baseDamageELevel1": 45655000,
+    "baseHealthELevel1": 1954000000,
+    "pvpBaseDamageELevel1": 216710,
+    "pvpBaseHealthELevel1": 18550000,
+    "baseCritChance": 15,
+    "growthType": "standard",
+    "indexPosition": 277
+  },
+  {
+    "id": "starbelle",
+    "name": "Starbelle",
+    "image": "/monster-artwork/starbelle.png",
+    "element": "Ice",
+    "rarity": "Secret",
+    "sources": [
+      {
+        "type": "Egg",
+        "name": "Evergreen Star Egg",
+        "location": "Christmas Event 2026",
+        "status": "Current"
+      }
+    ],
+    "skillIds": [
+      "holy-aura-djinn-lampyr",
+      "the-ring"
+    ],
+    "passives": [
+      {
+        "id": "mutationCatalyst",
+        "effects": [
+          {
+            "stat": "mutationRate",
+            "value": 25
+          }
+        ],
+        "values": [
+          25
+        ]
+      }
+    ],
+    "hasEvolution": false,
+    "baseDamageELevel1": 94768000,
+    "baseHealthELevel1": 1014000000,
+    "pvpBaseDamageELevel1": 756780,
+    "pvpBaseHealthELevel1": 16195000,
+    "baseCritChance": 0,
+    "growthType": "standard",
+    "indexPosition": 278
+  },
+  {
+    "id": "santayeti",
+    "name": "Santayeti",
+    "image": "/monster-artwork/santayeti.png",
+    "element": "Ice",
+    "rarity": "Secret",
+    "sources": [
+      {
+        "type": "Egg",
+        "name": "Evergreen Star Egg",
+        "location": "Christmas Event 2026",
+        "status": "Current"
+      }
+    ],
+    "skillIds": [
+      "ex-ice-surge",
+      "icicle-prison"
+    ],
+    "passives": [
+      {
+        "id": "trialPower",
+        "effects": [
+          {
+            "stat": "dungeonDamage",
+            "value": 60
+          }
+        ],
+        "values": [
+          60
+        ]
+      }
+    ],
+    "hasEvolution": false,
+    "baseDamageELevel1": 94768000,
+    "baseHealthELevel1": 1014000000,
+    "pvpBaseDamageELevel1": 756780,
+    "pvpBaseHealthELevel1": 16195000,
+    "baseCritChance": 0,
+    "growthType": "standard",
+    "indexPosition": 279
+  },
+  {
+    "id": "vampbloom",
+    "name": "Vampbloom",
+    "image": "/monster-artwork/vampbloom.png",
+    "element": "Dark",
+    "rarity": "Secret",
+    "sources": [
+      {
+        "type": "Evolution",
+        "name": "Veloros Evolution",
+        "status": "Current",
+        "notes": "Evolves from Veloros."
+      }
+    ],
+    "skillIds": [
+      "crimson-burst",
+      "soul-reap-chain-scareharvest"
+    ],
+    "passives": [
+      {
+        "id": "crimsonSiphon",
+        "effects": [
+          {
+            "stat": "lifeSteal",
+            "value": 25
+          },
+          {
+            "stat": "statusDamage",
+            "value": 40
+          }
+        ],
+        "values": [
+          25,
+          40
+        ]
+      },
+      {
+        "id": "criticalChance",
+        "effects": [
+          {
+            "stat": "critChance",
+            "value": 35
+          }
+        ],
+        "values": [
+          35
+        ]
+      }
+    ],
+    "hasEvolution": false,
+    "isEvolved": true,
+    "evolutionSource": "veloros",
+    "baseDamageELevel1": 54087000,
+    "baseHealthELevel1": 401900000,
+    "pvpBaseDamageELevel1": 1040200,
+    "pvpBaseHealthELevel1": 15458000,
+    "baseCritChance": 0,
+    "growthType": "standard",
+    "indexPosition": 280
   }
 ];

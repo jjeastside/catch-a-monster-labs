@@ -767,6 +767,8 @@ function formatTeamPassiveEffect(effect: PassiveEffect): string {
         coinGain: "Coins",
         xpGain: "XP",
         rankLuck: "Rank Luck",
+        lifeSteal: "Life Steal",
+        statusDamage: "Damage vs. Burning or Poisoned Targets",
         healthRestore: "Health Restore",
         mutationRate: "Mutation Rate",
         stunImmunity: "Stun Immunity",

@@ -79,9 +79,8 @@ export function evaluateRecommendation(monster: Monster, original: Build): Build
         }
         // Vital Barrier does not stack; use the fastest cast for its six-second uptime.
         shieldUptime = Math.max(shieldUptime, Math.min(1, 6 / summary.cooldown));
-        // Life Siphon uses normal-hit damage, as in Calculator Results. Healing Pulse
-        // is added once below and is deliberately unaffected by Grace.
-        if (summary.normalDamage != null) healing += summary.normalDamage * attributes.lifeSteal / 100 * (1 + trait("healingEffectiveness") / 100) / summary.cooldown;
+        // Match the normal-hit life steal shown in Calculator Results.
+        healing += summary.normalLifeSteal / summary.cooldown;
     }
     const attributes = calculateSkillAttributeEffects(build, "Common");
     healing += stats.health * attributes.maxHpRegenPerSecond / 100;

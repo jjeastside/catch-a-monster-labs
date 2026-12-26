@@ -65,6 +65,8 @@ nova-coast,path-of-progress,12,Nova Coast,Nova Coast,Reward Claimed,,health,2,FA
 splash-isle,path-of-progress,13,Splash Isle,Splash Isle,Reward Claimed,,health,2,FALSE,Complete Splash Isle and claim its Path of Progress reward.
 coilwork-city,path-of-progress,14,Coilwork City,Coilwork City,Reward Claimed,,health,2,FALSE,Complete Coilwork City and claim its Path of Progress reward.
 shroomvale,path-of-progress,15,Shroomvale,Shroomvale,Reward Claimed,,health,2,FALSE,Complete Shroomvale and claim its Path of Progress reward.
+pumpkin-mirage,path-of-progress,16,Pumpkin Mirage,Pumpkin Mirage,Reward Claimed,,health,2,FALSE,Complete Pumpkin Mirage and claim its Path of Progress reward.
+starfall-outpost,path-of-progress,17,Starfall Outpost,Starfall Outpost,Reward Claimed,,health,2,FALSE,Complete all three Starfall Outpost objectives and claim the group reward for +2% HP.
 duneveil-isle-pet-quest,pet-quest,1,Duneveil Isle Pet Quest,Duneveil Isle,Reward Claimed,,health,8,FALSE,Complete the Duneveil Isle Pet Quest.
 tideland-pet-quest,pet-quest,2,Tideland Pet Quest,Tideland,Reward Claimed,,damage,8,TRUE,Complete the Tideland Pet Quest and all previous Pet Quests.
 mobius-circus-pet-quest,pet-quest,3,Mobius Circus Pet Quest,Mobius Circus,Reward Claimed,,health,8,TRUE,Complete the Mobius Circus Pet Quest and all previous Pet Quests.

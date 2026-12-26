@@ -88,7 +88,6 @@ function getMonsterShareHash(monster: Monster): string {
 
 export function AppShell() {
     const [combatMode, setCombatMode] = useCombatMode();
-    const hasInitializedAccountStorage = useRef(false);
     const hasInitializedFavoriteStorage = useRef(false);
     const [hasLoadedActiveBuild, setHasLoadedActiveBuild] = useState(false);
     const [savedBuildsMode, setSavedBuildsMode] = useState<"save" | "load" | null>(null);
@@ -156,16 +155,14 @@ export function AppShell() {
     }, []);
 
     useEffect(() => {
-        if (!hasInitializedAccountStorage.current) {
-            hasInitializedAccountStorage.current = true;
-            return;
-        }
+        // The initial render precedes the storage reads scheduled for the first frame.
+        if (!hasLoadedActiveBuild) return;
 
         window.localStorage.setItem(
             "monster-lab-account-multipliers",
             JSON.stringify(build.accountMultipliers),
         );
-    }, [build.accountMultipliers]);
+    }, [build.accountMultipliers, hasLoadedActiveBuild]);
 
     const [favoriteMonsterIds, setFavoriteMonsterIds] = useState<string[]>([]);
 

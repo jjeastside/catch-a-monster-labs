@@ -17,6 +17,7 @@ type CalculateCombatDamageInput = {
     critMultiplier: number;
     combatContext?: CombatContext;
     targetIsBoss?: boolean;
+    targetStatused?: boolean;
     currentHpPercent?: number;
     passives?: MonsterPassive[];
 };
@@ -27,12 +28,14 @@ export function calculateCombatDamage({
                                           critMultiplier,
                                           combatContext = "standard",
                                           targetIsBoss = false,
+                                          targetStatused = false,
                                           currentHpPercent = 100,
                                           passives,
                                       }: CalculateCombatDamageInput): CombatDamageResult {
     const passiveDamage = getPassiveDamageMultipliers(passives ?? monster?.passives, {
         combatContext,
         targetIsBoss,
+        targetStatused,
         currentHpPercent,
     });
     const passiveDamageMultiplier = passiveDamage.total;

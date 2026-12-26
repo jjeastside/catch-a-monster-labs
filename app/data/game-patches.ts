@@ -13,9 +13,42 @@ export type Patch = {
 
 export const gamePatches: readonly Patch[] = [
     {
+        version: "Update 0.63",
+        date: "December 25, 2026",
+        label: "Latest",
+        sections: [
+            {
+                title: "Christmas Event Part 2",
+                changes: ["Hatch Starbelle and Santayeti from the Evergreen Star Egg."],
+            },
+            {
+                title: "New Dungeon",
+                changes: ["Find Snowboxer’s Egg in Snowman’s Workshop at Cinderclaw Castle."],
+            },
+            {
+                title: "Veloros Evolution",
+                changes: [
+                    "Veloros now evolves into Vampbloom.",
+                    "Crimson Siphon restores HP equal to 25% of damage dealt and grants +40% damage against burning or poisoned enemies.",
+                ],
+            },
+            {
+                title: "Path of Progress",
+                changes: ["Complete all three Starfall Outpost objectives and claim the group reward for +2% HP."],
+            },
+            {
+                title: "Admin Abuse",
+                changes: ["Two Admin Abuse sessions will run for players in different time zones."],
+            },
+            {
+                title: "Redeem Codes",
+                changes: ["xmas1", "xmas2"],
+            },
+        ],
+    },
+    {
         version: "Update 0.62",
         date: "December 18, 2026",
-        label: "Latest",
         sections: [
             {
                 title: "Christmas Event Part 1",

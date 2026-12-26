@@ -446,8 +446,6 @@ function DetailPanel({
     desktopInspector?: boolean;
 }) {
     const skills = monster.skillIds.map((id) => getSkill(id)).filter(Boolean);
-    const passive = monster.passives?.[0] ?? null;
-    const passiveImage = passive ? getPassiveImagePath(passive) : null;
     const exclusiveTraits = getMonsterExclusiveTraits(monster.id);
 
     async function copyMonsterLink() {
@@ -577,35 +575,38 @@ function DetailPanel({
                     </section>
 
                     <section className="mt-4 border-t border-[#293443] pt-4">
-                        <h3 className="text-xs font-black uppercase tracking-[0.14em] text-[#8290ff]">Passive</h3>
-                        {passive ? (
-                            <div className="mt-3 flex items-center gap-3 rounded-lg border border-[#293443] bg-[#0d141e] p-3">
-                                {passiveImage ? (
-                                    <img
-                                        src={assetPath(passiveImage)}
-                                        alt=""
-                                        className="size-10 shrink-0 object-contain"
-                                    />
-                                ) : null}
-                                <div className="min-w-0 flex-1">
-                                    <div className="flex flex-wrap items-center gap-2">
-                                        <p className="text-sm font-bold text-[#f4f6fa]">{getPassiveUiName(passive)}</p>
-                                        {getPassiveConditionDescription(passive) ? (
-                                            <span className="rounded border border-[#8b6b38] bg-[#2b2112] px-1.5 py-0.5 text-[9px] font-bold text-[#e9b968]">
-                                                {getPassiveConditionDescription(passive)}
-                                            </span>
-                                        ) : (
-                                            <span className="rounded border border-[#315f4c] bg-[#10241c] px-1.5 py-0.5 text-[9px] font-bold text-[#69d99f]">
-                                                Always active
-                                            </span>
-                                        )}
+                        <h3 className="text-xs font-black uppercase tracking-[0.14em] text-[#8290ff]">Passives</h3>
+                        {monster.passives?.length ? monster.passives.map((passive) => {
+                            const passiveImage = getPassiveImagePath(passive);
+                            return (
+                                <div key={passive.id} className="mt-3 flex items-center gap-3 rounded-lg border border-[#293443] bg-[#0d141e] p-3">
+                                    {passiveImage ? (
+                                        <img
+                                            src={assetPath(passiveImage)}
+                                            alt=""
+                                            className="size-10 shrink-0 object-contain"
+                                        />
+                                    ) : null}
+                                    <div className="min-w-0 flex-1">
+                                        <div className="flex flex-wrap items-center gap-2">
+                                            <p className="text-sm font-bold text-[#f4f6fa]">{getPassiveUiName(passive)}</p>
+                                            {getPassiveConditionDescription(passive) ? (
+                                                <span className="rounded border border-[#8b6b38] bg-[#2b2112] px-1.5 py-0.5 text-[9px] font-bold text-[#e9b968]">
+                                                    {getPassiveConditionDescription(passive)}
+                                                </span>
+                                            ) : (
+                                                <span className="rounded border border-[#315f4c] bg-[#10241c] px-1.5 py-0.5 text-[9px] font-bold text-[#69d99f]">
+                                                    Always active
+                                                </span>
+                                            )}
+                                        </div>
+                                        <p className="mt-1.5 text-xs leading-5 text-[#aab5c6]">
+                                            {getPassiveDescription(passive)}
+                                        </p>
                                     </div>
-                                    <p className="mt-1.5 text-xs leading-5 text-[#aab5c6]">
-                                        {getPassiveDescription(passive)}
-                                    </p>
                                 </div>
-                            </div>
-                        ) : (
+                            );
+                        }) : (
                             <p className="mt-3 text-xs text-[#6f7c90]">No passive.</p>
                         )}
                     </section>
@@ -1441,7 +1442,7 @@ export function MonsterDatabase() {
                                         onClick={() => setPassiveCompareMode("conditional")}
                                         aria-pressed={passiveCompareMode === "conditional"}
                                         className={`${styles.passiveButton} ${passiveCompareMode === "conditional" ? styles.passiveSelected : ""}`}
-                                        title="Include always-active self passives plus supported conditional self passives such as Vital Surge"
+                                        title="Include always-active self passives plus conditional effects such as Vital Surge and Crimson Siphon"
                                     >Conditional</button>
                                 </div>
                             </div>
