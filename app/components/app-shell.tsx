@@ -580,6 +580,10 @@ export function AppShell() {
                 currentHpPercent: typeof parsed.currentHpPercent === "number" ? parsed.currentHpPercent : 100,
                 accountMultipliers: current.accountMultipliers,
             }));
+            // A previous monster or share link would override the loaded slot on refresh.
+            if (window.location.hash && (getMonsterFromLocationHash() || getSharedBuildFromLocation())) {
+                window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+            }
             return true;
         } catch {
             return false;

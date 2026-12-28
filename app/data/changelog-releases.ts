@@ -8,9 +8,19 @@ export type ChangelogRelease = {
 
 export const releases: readonly ChangelogRelease[] = [
     {
-        version: "v1.0.52",
+        version: "v1.0.53",
         date: "December 27, 2026",
         label: "Latest",
+        title: "Saved build fixes",
+        changes: [
+            "Build previews now use your current account bonuses and PvE or PvP mode.",
+            "After you load a saved build, refreshing the page keeps that build instead of reopening a previous monster or shared link.",
+            "If your browser cannot save a build, the save panel now shows an error.",
+        ],
+    },
+    {
+        version: "v1.0.52",
+        date: "December 27, 2026",
         title: "Dominance skill damage fix",
         changes: [
             "The calculator now adds active Dominance and All Damage bonuses together. For example, +30% and +10% give +40% skill damage. Elemental bonuses still multiply separately.",

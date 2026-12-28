@@ -6,6 +6,8 @@ import { getEquipment } from "../data/equipments";
 import { getMonsterStatData } from "../data/monster-stats";
 import { mergeUniquePassives } from "../data/passives";
 import { getTrait } from "../data/traits";
+import { useCombatMode } from "../lib/combat-mode";
+import { buildForCombatMode } from "../lib/combat-mode-build";
 import { calculateStats } from "../lib/calculations/stats";
 import { assetPath } from "../lib/asset-path";
 import { formatStatNumber } from "../lib/format-numbers";
@@ -315,6 +317,8 @@ export function SavedBuildsPanel({
                                      onToggleFavoriteAction,
                                      onCompareBuildsAction,
                                  }: SavedBuildsPanelProps) {
+    const [combatMode] = useCombatMode();
+    const [saveFailed, setSaveFailed] = useState(false);
     const [search, setSearch] = useState("");
     const [selectedCompare, setSelectedCompare] = useState<number[]>([]);
     const [editingIndex, setEditingIndex] = useState<number | null>(null);
@@ -384,9 +388,19 @@ export function SavedBuildsPanel({
         });
     };
 
+    // Slots contain monster settings. Preview them with the same account and
+    // combat mode that Calculator Results will use immediately after loading.
+    function previewBuild(source: Build): Build {
+        return buildForCombatMode(
+            { ...source, accountMultipliers: currentBuild.accountMultipliers },
+            combatMode,
+        );
+    }
+
     const saveInto = (index: number, fallbackName?: string) => {
         const name = (saveName.trim() || fallbackName || `${currentMonster?.name ?? "Monster"} Build`).slice(0, 40);
         if (onSaveSlotAction(index, name)) onCloseAction();
+        else setSaveFailed(true);
     };
 
     return (
@@ -457,6 +471,12 @@ export function SavedBuildsPanel({
                             </div>
                         )}
 
+                        {saveFailed && (
+                            <p role="alert" className="text-xs text-[#ff9a7f]">
+                                Couldn’t save this build. Check browser storage permissions and available space, then try again.
+                            </p>
+                        )}
+
                         <div className="flex flex-col gap-2 lg:flex-row lg:items-end">
                             <label className="min-w-0 flex-1">
                                 <span className="mb-1 block text-[9px] font-bold uppercase tracking-[0.12em] text-[#7f8b9e]">Search saved builds</span>
@@ -507,7 +527,7 @@ export function SavedBuildsPanel({
                     {mode === "save" && currentMonster && (
                         <div className="mb-4 rounded-xl border border-[#7585ff]/30 bg-[#202846]/28 p-3">
                             <p className="mb-2 text-[9px] font-bold uppercase tracking-[0.12em] text-[#aeb8ff]">Current build preview</p>
-                            <BuildSnapshot build={currentBuild} monster={currentMonster} monsterById={monsterById} compact />
+                            <BuildSnapshot build={previewBuild(currentBuild)} monster={currentMonster} monsterById={monsterById} compact />
                         </div>
                     )}
 
@@ -593,7 +613,7 @@ export function SavedBuildsPanel({
                                     </div>
 
                                     <div className="mt-3">
-                                        <BuildSnapshot build={slot.build} monster={savedMonster} monsterById={monsterById} compact />
+                                        <BuildSnapshot build={previewBuild(slot.build)} monster={savedMonster} monsterById={monsterById} compact />
                                     </div>
 
                                     <div className="mt-3 grid grid-cols-2 gap-2 border-t border-[#293647] pt-3">
@@ -659,7 +679,7 @@ export function SavedBuildsPanel({
                     )}
 
                     <p className="mt-4 text-center text-[10px] text-[#69768a]">
-                        Builds are stored in this browser. Account multipliers remain global and are not overwritten when a build is loaded.
+                        Builds are stored in this browser. Previews use your current account bonuses and {combatMode === "pvp" ? "PvP" : "PvE"} mode. Loading a build keeps both settings.
                     </p>
                 </div>
             </div>
