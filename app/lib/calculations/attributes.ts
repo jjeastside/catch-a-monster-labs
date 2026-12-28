@@ -68,13 +68,20 @@ export function calculateSkillAttributeEffects(
         .filter((attribute) => attribute.effectType === effectType)
         .reduce((sum, attribute) => sum + attribute.value, 0);
 
-    const skillDamageAttributes = applicable.filter(
-        (attribute) => attribute.effectType === "skill_damage",
-    );
-    const skillDamageMultiplier = skillDamageAttributes.reduce(
-        (multiplier, attribute) => multiplier * (1 + attribute.value / 100),
-        1,
-    );
+    // Active Dominance adds to All Damage (30% + 10% = 40%). Keep other
+    // combinations multiplicative, including Water III × All Damage II.
+    const hasDominance = applicable.some(attribute => attribute.id === "dominance");
+    let dominanceGroupPercent = 0;
+    let otherDamageMultiplier = 1;
+    for (const attribute of applicable) {
+        if (attribute.effectType !== "skill_damage") continue;
+        if (hasDominance && (attribute.id === "dominance" || attribute.id.startsWith("all-damage-"))) {
+            dominanceGroupPercent += attribute.value;
+        } else {
+            otherDamageMultiplier *= 1 + attribute.value / 100;
+        }
+    }
+    const skillDamageMultiplier = (1 + dominanceGroupPercent / 100) * otherDamageMultiplier;
 
     const rudeAwakeningActive = build.weaponId === "block-buster" && build.rudeAwakeningActive === true && total("damage_double") > 0;
     const triggeredDamageMultiplier = rudeAwakeningActive ? 2 : 1;
@@ -84,9 +91,6 @@ export function calculateSkillAttributeEffects(
         triggeredDamageMultiplier,
         active,
         applicable,
-        // Skill-damage attributes stack multiplicatively in-game. For example,
-        // Water Damage III (+18%) and All Damage II (+15%) combine to
-        // 1.18 * 1.15 = 1.357x, not 1 + (18 + 15)% = 1.33x.
         skillDamageBonus: (skillDamageMultiplier - 1) * 100,
         skillDamageMultiplier: skillDamageMultiplier * triggeredDamageMultiplier,
         damageDoubleChance: total("damage_double"),
