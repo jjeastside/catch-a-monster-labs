@@ -8,9 +8,17 @@ export type ChangelogRelease = {
 
 export const releases: readonly ChangelogRelease[] = [
     {
+        version: "v1.0.52",
+        date: "December 27, 2026",
+        label: "Latest",
+        title: "Dominance skill damage fix",
+        changes: [
+            "The calculator now adds active Dominance and All Damage bonuses together. For example, +30% and +10% give +40% skill damage. Elemental bonuses still multiply separately.",
+        ],
+    },
+    {
         version: "v1.0.51",
         date: "December 26, 2026",
-        label: "Latest",
         title: "Update 0.63 · Christmas Event Part 2",
         changes: [
             "Added Starfall Outpost and the missing Pumpkin Mirage reward to Path of Progress. Each grants +2% HP, bringing the total to +34% HP for all 17 islands.",
