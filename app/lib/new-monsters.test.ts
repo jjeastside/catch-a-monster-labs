@@ -75,7 +75,7 @@ describe("Explore New Monsters URL", () => {
         expect(previous?.sections.find(section => section.title === "Redeem Codes")?.changes)
             .toEqual(["clockward", "frostag", "gingolem", "xmasgift"]);
         expect(gamePatches.filter(patch => patch.label === "Latest")).toHaveLength(1);
-        expect(releases[0]).toMatchObject({ version: "v1.0.52", label: "Latest" });
+        expect(releases[0]).toMatchObject({ version: "v1.0.53", label: "Latest" });
         expect(releases.some(release => release.version === "v1.0.48")).toBe(true);
         expect(releases.filter(release => release.label === "Latest")).toHaveLength(1);
     });
