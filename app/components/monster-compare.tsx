@@ -1051,7 +1051,7 @@ export function MonsterCompare() {
       </PageHeading>
       {combatMode === "pvp" && (
         <p role="note" className="rounded-md border border-[#ff91ad]/40 bg-[#301a2b]/50 px-3 py-2 text-xs text-[#ffb5c7]">
-          PvP mode: using PvP base Damage and Health. Evolved monsters use only 50% of the selected EM value; PvE combat conditions are disabled.
+          PvP estimates use 25% of the selected EM for evolved monsters’ damage and HP. PvE combat conditions are disabled.
         </p>
       )}
       <AccountMultipliers build={build} onBuildChangeAction={setBuild} />

@@ -17,12 +17,21 @@ export function clampEvolutionPercent(
   return Math.round(clamped * 100) / 100;
 }
 
+// The stored evolved PvP bases are normalized from Index readings at half EM.
+// Owned Kitsuwraith and Vampbloom showed half of those predictions again.
+// Apply this estimate only to combat stats, never to the CSV or transfer power.
+const PVP_INDEX_EM_FACTOR = 0.5;
+const PVP_OWNED_EVOLUTION_FACTOR = 0.5;
+
 export function getEvolutionMultiplier(
   evolutionPercent: number,
   combatMode: "pve" | "pvp" = "pve",
 ): number {
   const validPercent = clampEvolutionPercent(evolutionPercent);
-  return validPercent / (combatMode === "pvp" ? 200 : 100);
+  const selected = validPercent / 100;
+  return combatMode === "pvp"
+    ? selected * PVP_INDEX_EM_FACTOR * PVP_OWNED_EVOLUTION_FACTOR
+    : selected;
 }
 
 export function getEvolutionBarFill(

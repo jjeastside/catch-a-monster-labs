@@ -1,6 +1,7 @@
 "use client";
 import { matchesMonsterSkillEffect as monsterHasSkillEffect } from "../lib/skill-effect-filter";
 
+import { compactNumber, sortDatabaseMonsters } from "../lib/database-rankings";
 import { useCombatMode } from "../lib/combat-mode";
 import { EvolutionPvpNotice } from "./evolution-pvp-notice";
 import { NewMonsterBadge } from "./new-monster-badge";
@@ -100,13 +101,6 @@ type SkillEffectFilter = "all" | DatabaseSkillEffect;
 type EvolutionFilter = "all" | "can-evolve" | "evolved" | "no-evolution";
 type ExclusiveTraitFilter = "all" | "has" | "none" | string;
 
-
-function compactNumber(value: number): string {
-    return new Intl.NumberFormat("en-US", {
-        notation: value >= 100_000 ? "compact" : "standard",
-        maximumFractionDigits: value >= 100_000 ? 2 : 1,
-    }).format(value);
-}
 
 function isObtainable(monster: GeneratedMonster): boolean {
     return monster.sources.some((source) => source.status === "Current");
@@ -297,6 +291,7 @@ function MonsterCard({
                          monster,
                          selected,
                          rank,
+                         fullRosterRank,
                          onSelect,
                          comparisonStats,
                          sortBy,
@@ -305,6 +300,7 @@ function MonsterCard({
     monster: GeneratedMonster;
     selected: boolean;
     rank: number;
+    fullRosterRank: boolean;
     onSelect: () => void;
     comparisonStats: MonsterComparisonStats;
     presetDescription: string;
@@ -342,7 +338,7 @@ function MonsterCard({
                     title={sortBy === "index"
                         ? `Index #${monster.indexPosition}`
                         : Number.isFinite(comparisonStats[sortBy])
-                            ? `Rank ${rank} by ${sortBy === "dps" ? "DPS" : sortBy} among ${sortBy === "dps" ? "all monsters" : "filtered monsters"} using current settings`
+                            ? `Rank ${rank} by ${sortBy === "dps" ? "DPS" : sortBy} among ${fullRosterRank ? "all monsters" : "filtered monsters"} using current settings`
                             : "Ranking unavailable: missing stats"}
                     className={`${styles.rankBadge} ${sortBy === "index" ? styles.indexBadge : styles.statRankBadge}`}
                 >
@@ -1125,23 +1121,17 @@ export function MonsterDatabase() {
         );
     }, []);
 
-    const sortedMonsters = useMemo(() => {
-        return [...GENERATED_MONSTERS]
-            .sort((a, b) => {
-                if (sortBy === "index") return a.indexPosition - b.indexPosition;
-                const aValue = statsById.get(a.id)![sortBy];
-                const bValue = statsById.get(b.id)![sortBy];
-                if (!Number.isFinite(aValue)) return Number.isFinite(bValue) ? 1 : a.indexPosition - b.indexPosition;
-                if (!Number.isFinite(bValue)) return -1;
-                return bValue - aValue || a.indexPosition - b.indexPosition;
-            });
-    }, [sortBy, statsById]);
+    const sortedMonsters = useMemo(
+        () => sortDatabaseMonsters(GENERATED_MONSTERS, statsById, sortBy),
+        [sortBy, statsById],
+    );
 
-    const dpsRanksById = useMemo(
-        () => sortBy === "dps"
+    // Preserve the homepage ranks when comparing just the new monsters.
+    const fullRanksById = useMemo(
+        () => sortBy === "dps" || (sortBy === "health" && sourceType === "New")
             ? new Map(sortedMonsters.map((monster, index) => [monster.id, index + 1]))
             : undefined,
-        [sortBy, sortedMonsters],
+        [sortBy, sourceType, sortedMonsters],
     );
 
     const filteredMonsters = useMemo(() => {
@@ -1531,7 +1521,8 @@ export function MonsterDatabase() {
                                     <MonsterCard
                                         key={monster.id}
                                         monster={monster}
-                                        rank={dpsRanksById?.get(monster.id) ?? index + 1}
+                                        rank={fullRanksById?.get(monster.id) ?? index + 1}
+                                        fullRosterRank={!!fullRanksById}
                                         selected={selectedMonster?.id === monster.id}
                                         onSelect={() => {
                                             setFiltersOpen(false);

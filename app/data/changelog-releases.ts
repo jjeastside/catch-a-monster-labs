@@ -8,9 +8,32 @@ export type ChangelogRelease = {
 
 export const releases: readonly ChangelogRelease[] = [
     {
+        version: "v1.0.55",
+        date: "January 1, 2027",
+        label: "Latest",
+        title: "Evolved monster stats in PvP",
+        changes: [
+            "Cam Lab now halves the Index-based damage and HP estimates for owned evolved monsters in PvP. At 160% EM, the calculator uses 40% of the stored PvP base stats.",
+            "The revised estimates match the Pet PvP screens for Kitsuwraith and Vampbloom. Ignisrex matched without the extra reduction. Battle damage still needs verification.",
+            "Monster profiles now follow the PvP toggle. The calculator, team builder, comparisons, and database rankings use the same adjustment.",
+            "PvE stats, non-evolved PvP stats, saved EM values, and breeding transfer calculations stay the same.",
+            "Expanded the patch notes for Updates 0.61–0.64 with the level cap, Yuletide Jammer, Christmas monster sources, traits, and New Year boost times.",
+        ],
+    },
+    {
+        version: "v1.0.54",
+        date: "January 1, 2027",
+        title: "Update 0.64 · Trader Event",
+        changes: [
+            "The homepage now shows live countdowns for Event Coins, Rank Luck, battle XP, and hatching time.",
+            "Added Ignisrex and Kitsuwraith to the Monster Database and Index Tracker. Their homepage cards show DPS and HP ranks across the full roster in PvE and PvP.",
+            "Added NewYear for 2 New Year Eggs and HappyNewYear for 10,000 Event Coins.",
+            "Updated the patch notes with the hourly Ignisrex fight, Bonewraith’s evolution into Kitsuwraith, and both Admin Abuse sessions.",
+        ],
+    },
+    {
         version: "v1.0.53",
         date: "December 27, 2026",
-        label: "Latest",
         title: "Saved build fixes",
         changes: [
             "Build previews now use your current account bonuses and PvE or PvP mode.",

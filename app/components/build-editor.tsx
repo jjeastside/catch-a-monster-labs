@@ -390,7 +390,7 @@ export function EvolutionMultiplierEditor({
                     <HelpTooltip
                         title="Evolution Multiplier (EM)"
                         text={combatMode === "pvp"
-                            ? "In PvP, EM has 50% effectiveness for evolved monsters. 100% selected applies 50% of PvP base Damage and Health; 160% selected applies 80%. Drag upward while adjusting for 0.01% precision."
+                            ? "For owned evolved pets, Cam Lab halves the Index estimate for damage and HP. At 100% EM, use 25% of stored PvP base stats. At 160% EM, use 40%. Drag upward while adjusting for 0.01% precision."
                             : "EM is the percentage of an evolved monster's base Damage and Health used by the game. 100% keeps its normal base stats; for example, 160% gives 1.60× base Damage and Health. Drag normally for quick changes. While dragging, slide upward to open the 0.01% precision range, then release to apply."}
                         align="left"
                     />
