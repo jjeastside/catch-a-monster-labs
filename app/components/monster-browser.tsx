@@ -239,7 +239,7 @@ function BrowserEvolutionMultiplierEditor({ value, onChange }: BrowserEvolutionM
                     <span className="inline-flex h-5 items-center text-[10px] font-medium uppercase tracking-[0.08em] leading-none text-[#8e99ad]">EM</span>
                     <span className="relative -top-px inline-flex h-5 items-center">
                         <InfoTooltip label="About evolution multiplier">
-                            Applied only to evolved forms when comparing DPS, Damage, and Health. In PvP, EM has only 50% effectiveness. Drag the bar normally for quick changes, or drag upward while adjusting for 0.01% precision. It does not affect Index sorting.
+                            Applied only to evolved forms when comparing DPS, Damage, and Health. PvP estimates use 25% of the selected EM for evolved monsters. Drag the bar normally for quick changes, or drag upward while adjusting for 0.01% precision. It does not affect Index sorting.
                         </InfoTooltip>
                     </span>
                 </div>

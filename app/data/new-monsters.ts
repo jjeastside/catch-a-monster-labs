@@ -1,5 +1,5 @@
 // Featured monsters for the latest game update.
-export const NEW_MONSTER_IDS: readonly string[] = ["snowboxer", "starbelle", "santayeti", "vampbloom"];
+export const NEW_MONSTER_IDS: readonly string[] = ["ignisrex", "kitsuwraith"];
 export const NEW_MONSTERS_DATABASE_HREF = "/monster-database/?source=new";
 
 export function isNewMonster(id: string): boolean {

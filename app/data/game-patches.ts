@@ -13,13 +13,55 @@ export type Patch = {
 
 export const gamePatches: readonly Patch[] = [
     {
-        version: "Update 0.63",
-        date: "December 25, 2026",
+        version: "Update 0.64",
+        date: "January 1, 2027",
         label: "Latest",
         sections: [
             {
+                title: "Trader Event",
+                changes: [
+                    "The Trader Event is live.",
+                    "Fight Ignisrex, a Mythical Fire monster, every hour in Starfall Outpost.",
+                    "Bonewraith can now evolve into Kitsuwraith, a Secret Dark monster.",
+                ],
+            },
+            {
+                title: "Event Boosts",
+                changes: [
+                    "Battles grant +100% Event Coins and +100% XP.",
+                    "Rank Luck increases by 50%.",
+                    "Hatching time decreases by 50%.",
+                    "Estimated end times are January 1 at 6 PM CST for hatching and January 4 at 6 PM CST for Event Coins, XP, and Rank Luck.",
+                ],
+            },
+            {
+                title: "Admin Abuse",
+                changes: ["January 1 at 14:00 UTC and January 3 at 02:00 UTC."],
+            },
+            {
+                title: "Redeem Codes",
+                changes: ["NewYear — 2 New Year Eggs", "HappyNewYear — 10,000 Event Coins"],
+            },
+            {
+                title: "Cam Lab research · Evolved pets in PvP",
+                changes: [
+                    "Owned Kitsuwraith and Vampbloom showed half the damage and HP predicted from the Index simulator. Ignisrex, a non-evolved monster, matched the original estimate.",
+                    "For evolved pets in PvP, Cam Lab now applies an extra ×0.5 after the existing ×0.5 EM adjustment. Multiply the stored PvP base stats by the selected EM percentage divided by 400. At 220% EM, that gives 55% of base damage and HP before other bonuses.",
+                    "This estimate comes from the Pet PvP stat screen. The effect in battle remains unverified. PvE, non-evolved pets, and trait transfer are unchanged.",
+                ],
+            },
+        ],
+    },
+    {
+        version: "Update 0.63",
+        date: "December 25, 2026",
+        sections: [
+            {
                 title: "Christmas Event Part 2",
-                changes: ["Hatch Starbelle and Santayeti from the Evergreen Star Egg."],
+                changes: [
+                    "Hatch Starbelle and Santayeti from the Evergreen Star Egg.",
+                    "Starbelle, Santayeti, and Snowboxer can pass on Fortify IV through breeding.",
+                ],
             },
             {
                 title: "New Dungeon",
@@ -34,7 +76,10 @@ export const gamePatches: readonly Patch[] = [
             },
             {
                 title: "Path of Progress",
-                changes: ["Complete all three Starfall Outpost objectives and claim the group reward for +2% HP."],
+                changes: [
+                    "Complete all three Starfall Outpost objectives and claim the group reward for +2% HP.",
+                    "Claiming all 17 island rewards, including Pumpkin Mirage and Starfall Outpost, grants a total of +34% HP.",
+                ],
             },
             {
                 title: "Admin Abuse",
@@ -55,11 +100,19 @@ export const gamePatches: readonly Patch[] = [
                 changes: [
                     "Christmas Event Part 1 is now live.",
                     "The Christmas Boss has arrived.",
+                    "Gingolem, a Mythical Ice monster, appeared as a special spawn on Skyheart Isle during the event.",
                 ],
             },
             {
                 title: "New Rift — Starfall Outpost",
                 changes: ["Starfall Outpost Rift 3 is now available, featuring Clockward and Frostag."],
+            },
+            {
+                title: "Memory Chest 1 and breeding traits",
+                changes: [
+                    "Twirly Bird is available from Memory Chest 1 in the Abyss Shop.",
+                    "Cam Lab lists Rookshade as a source of Fortify IV, Seraphion as a source of Fragility against burning or poisoned enemies, and Tempestrum as a source of Scorch.",
+                ],
             },
             {
                 title: "Admin Abuse",
@@ -79,6 +132,14 @@ export const gamePatches: readonly Patch[] = [
                 changes: [
                     "Solarius is the new Starfall Outpost boss.",
                     "The Christmas Battle Pass is live.",
+                ],
+            },
+            {
+                title: "Level cap and Yuletide Jammer",
+                changes: [
+                    "The maximum monster level increased to 125.",
+                    "Yuletide Jammer is a Secret weapon with +30% damage, two rollable attributes, and Interference Pulse.",
+                    "On cast, Interference Pulse has a 25% chance to increase engaged monsters’ skill cooldowns by 20% for 4 seconds.",
                 ],
             },
             {

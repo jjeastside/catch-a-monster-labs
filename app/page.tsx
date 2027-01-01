@@ -2,13 +2,15 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
+import { NewMonsterCards } from "./components/new-monster-cards";
+import { getFeaturedMonsters } from "./lib/featured-monsters";
+import { EventBoosts } from "./components/event-boosts";
 import { LegacyHashRedirect } from "./components/legacy-hash-redirect";
 import { SiteFooter } from "./components/site-footer";
 import { HomePageViews } from "./components/home-page-views";
 import { TopNavigation } from "./components/top-navigation";
 import { releases } from "./data/changelog-releases";
 import { gamePatches } from "./data/game-patches";
-import { NEW_MONSTER_IDS, NEW_MONSTERS_DATABASE_HREF } from "./data/new-monsters";
 import { GENERATED_MONSTERS } from "./data/generated/monsters";
 import { GENERATED_SKILLS } from "./data/generated/skills";
 import { assetPath } from "./lib/asset-path";
@@ -77,7 +79,6 @@ const sourceRecordCount = GENERATED_MONSTERS.reduce((total, monster) => total + 
 const latestGamePatch = gamePatches[0];
 const exampleTrackedMonsterCount = 95;
 const exampleIndexCompletion = Math.round((exampleTrackedMonsterCount / GENERATED_MONSTERS.length) * 100);
-const featuredMonsters = NEW_MONSTER_IDS.flatMap(id => GENERATED_MONSTERS.filter(monster => monster.id === id));
 const latestGamePatchTitle = latestGamePatch.sections[0].title;
 const patchPreviewHighlights = latestGamePatch.sections
     .filter((section) => !/code/i.test(section.title))
@@ -85,7 +86,11 @@ const patchPreviewHighlights = latestGamePatch.sections
     .slice(0, 4);
 const latestPatchCodes = latestGamePatch.sections
     .filter((section) => /code/i.test(section.title))
-    .flatMap((section) => section.changes);
+    .flatMap((section) => section.changes)
+    .map((entry) => {
+        const [code, reward] = entry.split(" — ");
+        return { code, reward };
+    });
 
 const featureCards = [
     {
@@ -396,7 +401,7 @@ function PatchPreview() {
             {latestPatchCodes.length > 0 ? (
                 <div className="mt-auto flex flex-wrap items-center gap-x-2 gap-y-1 border-t border-[#1d3859] pt-1.5 text-[9px]">
                     <span className="font-bold text-[#a2b4cd]">Codes</span>
-                    {latestPatchCodes.map((code) => (
+                    {latestPatchCodes.map(({ code }) => (
                         <code key={code} className="rounded bg-[#172c3f] px-1.5 py-0.5 font-black text-[#ffd764]">{code}</code>
                     ))}
                 </div>
@@ -470,47 +475,25 @@ export default function HomePage() {
                         <div>
                             <p className="text-xs font-black uppercase tracking-[0.14em] text-[#66d3ff]">Latest game update</p>
                             <h2 id="latest-update-title" className="mt-2 text-balance text-2xl font-black tracking-tight text-white sm:text-3xl">{latestGamePatch.version} · {latestGamePatchTitle}</h2>
-                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">Explore Snowman’s Workshop, evolve Veloros into Vampbloom, and claim the Starfall Outpost group reward for +2% HP. Select it under Account Multipliers → Path of Progress after you claim it.</p>
-                            <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-[#bcd0e5]">
-                                <span className="font-bold">Redeem codes</span>
-                                {latestPatchCodes.map((code) => (
-                                    <code key={code} className="rounded bg-[#172c3f] px-2 py-1 font-bold text-[#ffd764]">{code}</code>
-                                ))}
-                            </div>
-                            <div className="mt-4 flex flex-wrap gap-3">
-                                <Link href="/updates" className="inline-flex items-center gap-2 rounded-lg bg-[#169cf5] px-4 py-2.5 text-xs font-black text-[#061424] transition hover:bg-[#54c4ff]">Read Patch Notes <Icon name="arrow" className="size-4" /></Link>
-                                <a href={assetPath(NEW_MONSTERS_DATABASE_HREF)} className="inline-flex items-center gap-2 rounded-lg border border-[#4678aa] px-4 py-2.5 text-xs font-bold text-[#dcefff] transition hover:bg-[#153859]">Explore New Monsters <Icon name="arrow" className="size-4" /></a>
-                            </div>
-                        </div>
-                        <section aria-labelledby="new-monsters-title">
-                            <h3 id="new-monsters-title" className="text-base font-black text-white">New Monsters</h3>
-                            <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
-                                {featuredMonsters.map(monster => (
-                                    <Link key={monster.id} href={`/monster-database/${monster.id}`} className="min-w-0 rounded-xl border border-[#295379] bg-[#07172d]/90 p-2 text-center transition hover:border-[#60c8ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#60c8ff] sm:p-3">
-                                        <div className="mx-auto grid aspect-square max-w-28 place-items-center overflow-hidden rounded-lg bg-[#102b43]">
-                                            {monster.image && <Image src={assetPath(monster.image)} alt="" width={124} height={124} unoptimized className="h-full w-full object-contain" />}
+                            <p className="mt-3 max-w-[660px] text-sm leading-6 text-[#bcd0e5]">{latestGamePatch.sections[0].changes.slice(1).join(" ")}</p>
+                            <div className="mt-3 text-xs text-[#bcd0e5]">
+                                <p className="font-bold">Redeem codes</p>
+                                <dl className="mt-1.5 grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-1.5">
+                                    {latestPatchCodes.map(({ code, reward }) => (
+                                        <div key={code} className="contents">
+                                            <dt><code className="inline-block rounded bg-[#172c3f] px-2 py-1 font-bold text-[#ffd764]">{code}</code></dt>
+                                            <dd>{reward}</dd>
                                         </div>
-                                        <p className="mt-2 text-xs font-black leading-4 text-white sm:text-sm">{monster.name}</p>
-                                        <p className="mt-1 text-xs text-[#90afd2]">{monster.rarity} · {monster.element}</p>
-                                        <p className="mt-1 text-xs text-[#90afd2]">Index {monster.indexPosition}</p>
-                                    </Link>
-                                ))}
+                                    ))}
+                                </dl>
                             </div>
-                        </section>
-                    </div>
-                </section>
-
-                <section aria-labelledby="latest-cam-lab-title" className="border-b border-[#17345b] bg-[#071426] px-4 py-5 sm:px-6 lg:px-8">
-                    <div className="mx-auto flex w-full max-w-[1480px] flex-wrap items-center justify-between gap-4 rounded-xl border border-[#214a79] bg-[#0b1e34] px-4 py-4 sm:px-5">
-                        <div>
-                            <p className="text-[10px] font-black uppercase tracking-[0.14em] text-[#66d3ff]">Cam Lab {releases[0].version}</p>
-                            <h2 id="latest-cam-lab-title" className="mt-1 text-lg font-black text-white">{releases[0].title}</h2>
-                            <p className="mt-1 max-w-2xl text-sm leading-5 text-[#bcd0e5]">{releases[0].changes[0]}</p>
+                            <div className="mt-4 flex flex-wrap gap-2 sm:gap-3">
+                                <Link href="/updates" className="inline-flex items-center gap-2 rounded-lg bg-[#169cf5] px-2.5 py-2.5 text-xs font-black text-[#061424] sm:px-4 transition hover:bg-[#54c4ff]">Read Patch Notes <Icon name="arrow" className="size-4" /></Link>
+                                <Link href="/changelog" className="inline-flex items-center gap-2 rounded-lg border border-[#4678aa] px-2.5 py-2.5 text-xs font-bold text-[#dcefff] sm:px-4 transition hover:bg-[#153859]">Read Changelog <Icon name="arrow" className="size-4" /></Link>
+                            </div>
                         </div>
-                        <div className="flex flex-wrap gap-2 text-xs font-bold">
-                            <Link href="/monster-database" className="rounded-lg bg-[#169cf5] px-4 py-2.5 text-[#061424] hover:bg-[#54c4ff]">Open Monster Database</Link>
-                            <Link href="/changelog" className="rounded-lg border border-[#4678aa] px-4 py-2.5 text-[#dcefff] hover:bg-[#153859]">Read Changelog</Link>
-                        </div>
+                        <EventBoosts />
+                        <NewMonsterCards monsters={getFeaturedMonsters()} total={GENERATED_MONSTERS.length} />
                     </div>
                 </section>
 

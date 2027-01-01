@@ -1,4 +1,6 @@
 "use client";
+import { useCombatMode } from "../lib/combat-mode";
+import { EvolutionPvpNotice } from "./evolution-pvp-notice";
 import { NewMonsterBadge } from "./new-monster-badge";
 
 import Link from "next/link";
@@ -160,6 +162,7 @@ export function MonsterProfile({ monsterId }: { monsterId: string }) {
         [monsterId],
     );
 
+    const [combatMode] = useCombatMode();
     const [evolutionPercent, setEvolutionPercent] = useState(MIN_EVOLUTION_PERCENT);
     const [passiveCompareMode, setPassiveCompareMode] =
         useState<PassiveCompareMode>("always");
@@ -184,6 +187,7 @@ export function MonsterProfile({ monsterId }: { monsterId: string }) {
         monster,
         evolutionPercent,
         passiveCompareMode,
+        combatMode,
     );
     const evolutionBarFill = getEvolutionBarFill(evolutionPercent);
     const evolutionFamily = getEvolutionFamily(monster);
@@ -359,6 +363,7 @@ export function MonsterProfile({ monsterId }: { monsterId: string }) {
                                                 aria-label="Evolution Multiplier percent"
                                             />
                                         </div>
+                                        <EvolutionPvpNotice value={evolutionPercent} />
                                     </div>
                                 ) : (
                                     <div className="flex items-end">
@@ -594,7 +599,7 @@ export function MonsterProfile({ monsterId }: { monsterId: string }) {
                                 Reference Preset
                             </p>
                             <p className="mt-3 text-[10px] leading-5 text-[#7f8b9e]">
-                                E Rank · Level 1 · {monster.isEvolved ? `${evolutionPercent.toFixed(2)}% EM · ` : ""}
+                                {combatMode === "pvp" ? "PvP" : "PvE"} · E Rank · Level 1 · {monster.isEvolved ? `${evolutionPercent.toFixed(2)}% EM · ` : ""}
                                 {passiveCompareMode === "none"
                                     ? "No passives"
                                     : passiveCompareMode === "conditional"

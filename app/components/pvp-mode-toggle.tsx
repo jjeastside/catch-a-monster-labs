@@ -12,7 +12,7 @@ export function PvpModeToggle({ mobile = false }: { mobile?: boolean }) {
             role="switch"
             aria-checked={enabled}
             aria-label="PvP Mode"
-            title="Switch between PvE and PvP base stats. PvP halves the full EM value for evolved monsters."
+            title="Switch between PvE and PvP base stats. PvP estimates use 25% of the selected EM for evolved monsters."
             onClick={() => setMode(enabled ? "pve" : "pvp")}
             className={`flex shrink-0 items-center justify-between gap-2 rounded-lg border px-2.5 py-2 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#72b7ff] ${
                 enabled
